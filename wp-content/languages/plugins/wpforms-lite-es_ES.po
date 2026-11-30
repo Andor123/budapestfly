@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WPForms &#8211; AI Form Builder for WordPress &#8211; Contact Forms, Payment Forms, Survey Form, Quiz &amp; More - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-26 22:27:23+0000\n"
+"PO-Revision-Date: 2026-11-29 13:28:35+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -104,9 +104,412 @@ msgstr "Seleccionar campaña"
 msgid "Custom Value"
 msgstr "Valor personalizado"
 
+#: templates/integrations/drip/builder/subscriber-subscribe.php:94
+msgid "Lead scoring must be enabled in Drip and is only available to users who joined prior to June 2020."
+msgstr "La puntuación de clientes potenciales debe estar activada en Drip y solo está disponible para los usuarios que se unieron antes de junio de 2020."
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:86
+msgid "Starting Lead Score Value"
+msgstr "Valor inicial de la puntuación de clientes potenciales"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:59
+msgid "Send user IP address to Drip"
+msgstr "Enviar la dirección IP del usuario a Drip"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:42
+msgid "Make sure that users can submit this form only once. All repeated submissions will be ignored by Drip."
+msgstr "Asegúrate de que los usuarios solo puedan enviar este formulario una vez. Drip ignorará todos los envíos repetidos."
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:41
+msgid "Send user ID to Drip (if the user was logged in)"
+msgstr "Enviar el ID del usuario a Drip (si el usuario estaba conectado)"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:20
+msgid "Create or Update Subscriber"
+msgstr "Crear o actualizar suscriptor"
+
+#: templates/integrations/drip/builder/subscriber-delete.php:21
+msgid "This action is irreversible, you will lose all the data in Drip about the subscriber."
+msgstr "Esta acción es irreversible: perderás todos los datos que Drip tiene sobre el suscriptor."
+
+#: templates/integrations/drip/builder/subscriber-delete.php:20
+msgid "Sometimes you may want to give your users the option to remove themselves from your subscribers using your own form."
+msgstr "A veces puede que quieras dar a tus usuarios la opción de darse de baja de tu lista de suscriptores mediante tu propio formulario."
+
+#: templates/integrations/drip/builder/events.php:58
+msgid "Example: Submitted Drip form"
+msgstr "Ejemplo: envío del formulario de Drip"
+
+#: templates/integrations/drip/builder/campaigns-delete.php:21
+msgid "Sometimes you may want to give your users the option to unsubscribe themselves from your campaign(s) using your own form."
+msgstr "A veces puede que quieras dar a tus usuarios la opción de darse de baja de tu(s) campaña(s) mediante tu propio formulario."
+
+#. translators: %s - URL to the Drip documentation article.
+#: templates/integrations/drip/builder/campaigns-add.php:17
+msgid "You have no campaigns yet. Consider creating at least one. Here is <a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">how to do it</a>."
+msgstr "Todavía no tienes campañas. Considera crear al menos una. Aquí tienes <a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">cómo hacerlo</a>."
+
+#: templates/frontend/themes-editor.php:125
+msgid "Change background image"
+msgstr "Cambiar la imagen de fondo"
+
+#. translators: %s - custom theme name.
+#: src/Integrations/Gutenberg/ThemesData.php:185
+msgid "%s – Elementor"
+msgstr "%s – Elementor"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:636
+msgid "New Subscriber Email"
+msgstr "Correo electrónico del nuevo suscriptor"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:636
+msgid "Subscriber Email"
+msgstr "Correo electrónico del suscriptor"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:622
+msgid "--- Select New Email Field ---"
+msgstr "--- Seleccionar nuevo campo de correo electrónico ---"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:621
+msgid "--- Select Email Field ---"
+msgstr "--- Seleccionar campo de correo electrónico ---"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:576
+msgid "Try Drip for Free"
+msgstr "Prueba Drip gratis"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:504
+msgid "New Drip Account"
+msgstr "Nueva cuenta de Drip"
+
+#. translators: %1$s - WPForms version that includes Drip, %2$s - documentation
+#. URL.
+#: src/Integrations/Drip/RetiredAddon.php:118
+msgid "The Drip addon was deactivated: Drip is built into WPForms %1$s now. Please delete the addon, your Drip connections keep working. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more</a>"
+msgstr "La extensión de Drip se ha desactivado: Drip ya está integrado en WPForms %1$s. Elimina la extensión; tus conexiones con Drip siguen funcionando. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Más información</a>"
+
 #: src/Integrations/Drip/Account.php:84
 msgid "This account is already connected."
 msgstr "Esta cuenta ya está conectada."
+
+#. translators: %1$s - WPForms version that includes Drip, %2$s - documentation
+#. URL.
+#: src/Integrations/Drip/RetiredAddon.php:115
+msgid "The Drip addon is outdated and must be deactivated: Drip is built into WPForms %1$s now. Please deactivate and delete the addon, your Drip connections keep working. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more</a>"
+msgstr "La extensión de Drip está obsoleta y debe desactivarse: Drip ya está integrado en WPForms %1$s. Desactiva y elimina la extensión; tus conexiones con Drip siguen funcionando. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Más información</a>"
+
+#: src/Integrations/Drip/Helpers.php:62
+msgid "SMS number"
+msgstr "Número de SMS"
+
+#: src/Integrations/Drip/Helpers.php:59
+msgid "ZIP"
+msgstr "Código postal"
+
+#: src/Integrations/Drip/Helpers.php:56
+msgid "Address line 2"
+msgstr "Línea 2 de la dirección"
+
+#: src/Integrations/Drip/Helpers.php:55
+msgid "Address line 1"
+msgstr "Línea 1 de la dirección"
+
+#: src/Integrations/Drip/Helpers.php:54
+msgid "Last name"
+msgstr "Apellidos"
+
+#: src/Integrations/Drip/Helpers.php:53
+msgid "First name"
+msgstr "Nombre"
+
+#: src/Integrations/Drip/Account.php:95
+msgid "Invalid Drip API credentials. Please check your information and try again."
+msgstr "Las credenciales de la API de Drip no son válidas. Revisa tus datos e inténtalo de nuevo."
+
+#: src/Integrations/Drip/Account.php:57 src/Integrations/Drip/Account.php:79
+msgid "Drip API Token is required."
+msgstr "El token de API de Drip es obligatorio."
+
+#. translators: %s - provider name.
+#: src/Integrations/Drip/Account.php:54
+msgid "%s API Token *"
+msgstr "Token de API de %s *"
+
+#. translators: %s - provider name.
+#: src/Integrations/Drip/Account.php:48
+msgid "%s Account Name"
+msgstr "Nombre de la cuenta de %s"
+
+#. translators: %1$s - documentation URL, %2$s - provider name.
+#: src/Integrations/Drip/Account.php:32
+msgid "If you need help connecting WPForms to %2$s, <a href=\"%1$s\" rel=\"noopener noreferrer\" target=\"_blank\">read our documentation</a>."
+msgstr "Si necesitas ayuda para conectar WPForms con %2$s, <a href=\"%1$s\" rel=\"noopener noreferrer\" target=\"_blank\">lee nuestra documentación</a>."
+
+#: src/Frontend/ThemesEditor/Support.php:228
+msgid "You don’t have permission to edit this form’s theme."
+msgstr "No tienes permisos para editar el tema de este formulario."
+
+#: src/Frontend/ThemesEditor/Support.php:225
+msgid "Enable modern markup in your WPForms settings to style this form in the themes editor."
+msgstr "Activa el marcado moderno en los ajustes de WPForms para dar estilo a este formulario en el editor de temas."
+
+#: src/Frontend/ThemesEditor/Support.php:221
+msgid "Open a page that shows this form and use Edit Form Theme in the admin bar."
+msgstr "Abre una página que muestre este formulario y usa Editar tema del formulario en la barra de administración."
+
+#: src/Frontend/ThemesEditor/Support.php:219
+msgid "Save & Continue"
+msgstr "Guardar y continuar"
+
+#: src/Frontend/ThemesEditor/Support.php:218
+msgid "The page has unsaved changes. Save them and open the theme editor?"
+msgstr "La página tiene cambios sin guardar. ¿Guardarlos y abrir el editor de temas?"
+
+#: src/Frontend/ThemesEditor/Support.php:217
+msgid "Save Changes?"
+msgstr "¿Guardar cambios?"
+
+#: src/Frontend/ThemesEditor/Support.php:215
+msgid "Save the page first if you just added this form."
+msgstr "Guarda antes la página si acabas de añadir este formulario."
+
+#: src/Frontend/ThemesEditor/Support.php:213
+#: src/Integrations/Divi/WPFormsSelector.php:66
+#: src/Integrations/Elementor/WidgetModern.php:171
+#: templates/frontend/themes-editor.php:23
+msgid "Form Theme"
+msgstr "Tema del formulario"
+
+#: src/Frontend/ThemesEditor/RestApi.php:277
+msgid "One of these forms is not embedded where the save says."
+msgstr "Uno de estos formularios no está incrustado donde indica el guardado."
+
+#: src/Frontend/ThemesEditor/RestApi.php:273
+msgid "You cannot edit the page of one of these embeds."
+msgstr "No puedes editar la página de una de estas incrustaciones."
+
+#: src/Frontend/ThemesEditor/RestApi.php:269
+msgid "This embed is not valid."
+msgstr "Esta incrustación no es válida."
+
+#: src/Frontend/ThemesEditor/RestApi.php:237
+msgid "Themes are not supported for one of these forms."
+msgstr "Los temas no son compatibles con uno de estos formularios."
+
+#: src/Frontend/ThemesEditor/RestApi.php:233
+msgid "One of these forms does not exist."
+msgstr "Uno de estos formularios no existe."
+
+#: src/Frontend/ThemesEditor/RestApi.php:226
+msgid "You cannot edit one of these forms."
+msgstr "No puedes editar uno de estos formularios."
+
+#: src/Frontend/ThemesEditor/RestApi.php:221
+msgid "Themes are not supported with the current settings."
+msgstr "Los temas no son compatibles con los ajustes actuales."
+
+#: src/Frontend/ThemesEditor/RestApi.php:126
+msgid "You cannot edit forms."
+msgstr "No puedes editar formularios."
+
+#. translators: %1$s - form selector label, %2$d - number of the embed among
+#. those with the same label.
+#: src/Frontend/ThemesEditor/Data.php:558
+msgid "%1$s #%2$d"
+msgstr "%1$s #%2$d"
+
+#: src/Frontend/ThemesEditor/Data.php:556
+#: templates/frontend/themes-editor.php:25
+msgid "Expand"
+msgstr "Desplegar"
+
+#: src/Frontend/ThemesEditor/Data.php:555
+msgid "Collapse"
+msgstr "Plegar"
+
+#: src/Frontend/ThemesEditor/Data.php:545
+msgid "You have unsaved changes. Are you sure you want to leave?"
+msgstr "Tienes cambios sin guardar. ¿Seguro que quieres salir?"
+
+#: src/Frontend/ThemesEditor/Data.php:544
+msgid "Could not save the changes. Please try again."
+msgstr "No se han podido guardar los cambios. Inténtalo de nuevo."
+
+#: src/Frontend/ThemesEditor/Data.php:525
+msgid "Widget"
+msgstr "Widget"
+
+#: src/Frontend/ThemesEditor/Data.php:522
+msgid "Block"
+msgstr "Bloque"
+
+#. translators: %1$s - form title, %2$s - embed type name.
+#: src/Frontend/ThemesEditor/Data.php:504
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: src/Frontend/ThemesEditor/AdminBar.php:74
+#: src/Frontend/ThemesEditor/AdminBar.php:87
+msgid "Edit Form Theme"
+msgstr "Editar tema del formulario"
+
+#: src/Frontend/Themes/Schema.php:1072
+msgid "Color End"
+msgstr "Color final"
+
+#: src/Frontend/Themes/Schema.php:1064
+msgid "Color Start"
+msgstr "Color inicial"
+
+#: src/Frontend/Themes/Schema.php:1057
+msgid "Radial"
+msgstr "Radial"
+
+#: src/Frontend/Themes/Schema.php:1056
+msgid "Diagonal"
+msgstr "Diagonal"
+
+#: src/Frontend/Themes/Schema.php:1055
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: src/Frontend/Themes/Schema.php:1054
+msgid "Vertical"
+msgstr "Vertical"
+
+#: src/Frontend/Themes/Schema.php:1050
+msgid "Direction"
+msgstr "Dirección"
+
+#: src/Frontend/Themes/Schema.php:948
+msgid "Gradient"
+msgstr "Degradado"
+
+#: src/Forms/Preview.php:359 src/Frontend/ThemesEditor/Support.php:216
+msgid "Edit Theme"
+msgstr "Editar tema"
+
+#: src/Forms/Preview.php:315
+msgid "Close this Tab"
+msgstr "Cerrar esta pestaña"
+
+#. translators: %s - WPForms doc link.
+#: src/Forms/Preview.php:223
+msgid "For form testing tips, <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">check out our complete guide</a>!"
+msgstr "Para consejos sobre cómo probar formularios, <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">consulta nuestra guía completa</a>!"
+
+#: src/Forms/Fields/FileUpload/Field.php:666
+msgid "Min Dimensions can't be larger than Max Dimensions for the following fields: {fields}"
+msgstr "Las dimensiones mínimas no pueden ser mayores que las máximas en los siguientes campos: {fields}"
+
+#: src/Forms/Fields/FileUpload/Field.php:665
+msgid "Invalid Image Dimensions"
+msgstr "Dimensiones de imagen no válidas"
+
+#: src/Forms/Fields/FileUpload/Field.php:476
+msgid "Dimension limits don’t apply to photos taken with a camera, since users can’t control the image size their device captures."
+msgstr "Los límites de dimensiones no se aplican a las fotos hechas con una cámara, ya que los usuarios no pueden controlar el tamaño de imagen que captura su dispositivo."
+
+#: src/Forms/Fields/FileUpload/Field.php:446
+msgid "Min Dimensions can't be larger than Max Dimensions."
+msgstr "Las dimensiones mínimas no pueden ser mayores que las máximas."
+
+#: src/Forms/Fields/FileUpload/Field.php:252
+msgid "Max Dimensions"
+msgstr "Dimensiones máximas"
+
+#: src/Forms/Fields/FileUpload/Field.php:251
+msgid "Min Dimensions"
+msgstr "Dimensiones mínimas"
+
+#: src/Forms/Fields/FileUpload/Field.php:250
+msgid "Exact Dimensions"
+msgstr "Dimensiones exactas"
+
+#: src/Forms/Fields/FileUpload/Field.php:235
+msgid "Reject images whose width or height in pixels is outside the limits below."
+msgstr "Rechaza las imágenes cuyo ancho o alto en píxeles esté fuera de los límites indicados a continuación."
+
+#: src/Forms/Fields/FileUpload/Field.php:234
+msgid "Restrict Dimensions"
+msgstr "Restringir dimensiones"
+
+#: src/Emails/Summaries.php:288
+msgid "The From Email address for Email Summaries is not valid. The previous address was kept."
+msgstr "La dirección del remitente de los resúmenes por correo electrónico no es válida. Se ha mantenido la anterior."
+
+#. translators: %s - comma-separated list of the invalid email addresses that
+#. were removed.
+#: src/Emails/Summaries.php:253
+msgid "These Recipients addresses are not valid and were removed: %s"
+msgstr "Estas direcciones de destinatarios no son válidas y se han eliminado: %s"
+
+#: src/Emails/Summaries.php:216
+msgid "The email address Email Summaries are sent from. Leave empty to use the site admin email. For best deliverability, use an address on your site's domain."
+msgstr "La dirección de correo electrónico desde la que se envían los resúmenes. Déjala vacía para usar el correo electrónico del administrador del sitio. Para que los mensajes lleguen mejor, usa una dirección del dominio de tu sitio."
+
+#. translators: %s - site admin email address.
+#: src/Emails/Summaries.php:206
+msgid "Separate multiple addresses with commas. Leave empty to send to the site admin email (%s)."
+msgstr "Separa varias direcciones con comas. Déjalo vacío para enviar al correo electrónico del administrador del sitio (%s)."
+
+#: src/Emails/Summaries.php:203
+msgid "Recipients"
+msgstr "Destinatarios"
+
+#: src/Emails/Summaries.php:189
+msgid "Email Summary"
+msgstr "Resumen por correo"
+
+#: src/Emails/Summaries.php:178
+msgid "Turn off the weekly email that recaps your form entries and performance."
+msgstr "Desactiva el correo semanal que resume los registros de tus formularios y su rendimiento."
+
+#: src/Admin/Builder/Settings/Themes.php:300
+msgid "To change the styling for this form, edit the options in the <a href=\"#\">Form Pages settings</a>."
+msgstr "Para cambiar el estilo de este formulario, edita las opciones de los <a href=\"#\">ajustes de Páginas de formulario</a>."
+
+#: src/Admin/Builder/Settings/Themes.php:296
+msgid "Form Styles are disabled because Form Pages addon is turned on."
+msgstr "Los estilos del formulario están desactivados porque la extensión Páginas de formulario está activada."
+
+#: src/Admin/Builder/Settings/Themes.php:271
+msgid "To change the styling for this form, edit the options in the <a href=\"#\">Conversational Forms settings</a>."
+msgstr "Para cambiar el estilo de este formulario, edita las opciones de los <a href=\"#\">ajustes de Formularios conversacionales</a>."
+
+#: src/Admin/Builder/Settings/Themes.php:267
+msgid "Form Styles are disabled because Conversational Forms addon is turned on."
+msgstr "Los estilos del formulario están desactivados porque la extensión Formularios conversacionales está activada."
+
+#: src/Admin/Builder/Settings/Themes.php:242
+msgid "To change the styling for this form, edit the options in the <a href=\"#\">Lead Forms settings</a>."
+msgstr "Para cambiar el estilo de este formulario, edita las opciones de los <a href=\"#\">ajustes de Formularios de clientes potenciales</a>."
+
+#: src/Admin/Builder/Settings/Themes.php:220
+msgid "Go to Settings"
+msgstr "Ir a Ajustes"
+
+#. translators: %s - URL to the documentation.
+#: src/Admin/Builder/Settings/Themes.php:209
+msgid "Customize the look and feel of your form with premade themes or simple style settings that allow you to use your own colors to match your brand. <a href=\"%s\" target=\"_blank\">Learn more about styling your forms</a>."
+msgstr "Personaliza el aspecto de tu formulario con temas prediseñados o con ajustes de estilo sencillos que te permiten usar tus propios colores para que encajen con tu marca. <a href=\"%s\" target=\"_blank\">Más información sobre cómo dar estilo a tus formularios</a>."
+
+#: src/Admin/Builder/Settings/Themes.php:200
+msgid "The front-end theme editor is not available on this site."
+msgstr "El editor de temas de la vista pública no está disponible en este sitio."
+
+#: src/Admin/Builder/Settings/Themes.php:138
+msgid "Edit Your Theme"
+msgstr "Editar tu tema"
+
+#: src/Admin/Builder/Settings/Themes.php:134
+#: src/Frontend/ThemesEditor/Support.php:214
+msgid "Themes are edited live on your site with the front-end theme editor."
+msgstr "Los temas se editan en directo en tu sitio con el editor de temas de la vista pública."
+
+#: includes/admin/class-about.php:1308 includes/admin/class-about.php:1315
+msgid "Constant Contact and Drip only"
+msgstr "Solo Constant Contact y Drip"
 
 #: src/SmartTags/SmartTags.php:248
 msgid "Trial End Date"

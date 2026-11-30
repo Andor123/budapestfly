@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WPForms &#8211; AI Form Builder for WordPress &#8211; Contact Forms, Payment Forms, Survey Form, Quiz &amp; More - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-19 15:08:49+0000\n"
+"PO-Revision-Date: 2026-11-29 23:42:05+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,506 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "Language: en_GB\n"
 "Project-Id-Version: Plugins - WPForms &#8211; AI Form Builder for WordPress &#8211; Contact Forms, Payment Forms, Survey Form, Quiz &amp; More - Stable (latest release)\n"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:126
+msgid "Comma-separated list of tags is accepted."
+msgstr "Comma-separated list of tags is accepted."
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:105
+msgid "Tags To Add"
+msgstr "Tags To Add"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:110
+msgid "Tags To Delete"
+msgstr "Tags To Delete"
+
+#: templates/integrations/drip/builder/subscriber-unsubscribe.php:16
+msgid "Unsubscribe Subscriber"
+msgstr "Unsubscribe Subscriber"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:94
+msgid "Lead scoring must be enabled in Drip and is only available to users who joined prior to June 2020."
+msgstr "Lead scoring must be enabled in Drip and is only available to users who joined prior to June 2020."
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:86
+msgid "Starting Lead Score Value"
+msgstr "Starting Lead Score Value"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:59
+msgid "Send user IP address to Drip"
+msgstr "Send user IP address to Drip"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:42
+msgid "Make sure that users can submit this form only once. All repeated submissions will be ignored by Drip."
+msgstr "Make sure that users can submit this form only once. All repeated submissions will be ignored by Drip."
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:41
+msgid "Send user ID to Drip (if the user was logged in)"
+msgstr "Send user ID to Drip (if the user was logged in)"
+
+#: templates/integrations/drip/builder/subscriber-subscribe.php:20
+msgid "Create or Update Subscriber"
+msgstr "Create or Update Subscriber"
+
+#: templates/integrations/drip/builder/subscriber-delete.php:21
+msgid "This action is irreversible, you will lose all the data in Drip about the subscriber."
+msgstr "This action is irreversible, you will lose all the data in Drip about the subscriber."
+
+#: templates/integrations/drip/builder/subscriber-delete.php:20
+msgid "Sometimes you may want to give your users the option to remove themselves from your subscribers using your own form."
+msgstr "Sometimes you may want to give your users the option to remove themselves from your subscribers using your own form."
+
+#: templates/integrations/drip/builder/subscriber-delete.php:16
+msgid "Delete a Subscriber"
+msgstr "Delete a Subscriber"
+
+#: templates/integrations/drip/builder/partials/campaign-select.php:31
+msgid "All Campaigns"
+msgstr "All Campaigns"
+
+#: templates/integrations/drip/builder/partials/campaign-select.php:22
+msgid "--- Select Campaign ---"
+msgstr "--- Select Campaign ---"
+
+#: templates/integrations/drip/builder/events.php:72
+#: templates/integrations/drip/builder/subscriber-subscribe.php:77
+msgid "Mark user as a prospect"
+msgstr "Mark user as a prospect"
+
+#: templates/integrations/drip/builder/events.php:58
+msgid "Example: Submitted Drip form"
+msgstr "Example: Submitted Drip form"
+
+#: templates/integrations/drip/builder/events.php:55
+msgid "Your new custom event name"
+msgstr "Your new custom event name"
+
+#: templates/integrations/drip/builder/events.php:32
+msgid "--- Select Saved Event ---"
+msgstr "--- Select Saved Event ---"
+
+#: templates/integrations/drip/builder/events.php:24
+msgid "Select one of the existing events:"
+msgstr "Select one of the existing events:"
+
+#: templates/integrations/drip/builder/connection.php:68
+msgid "Campaign: Unsubscribe"
+msgstr "Campaign: Unsubscribe"
+
+#: templates/integrations/drip/builder/connection.php:69
+msgid "Record Event"
+msgstr "Record Event"
+
+#: templates/integrations/drip/builder/events.php:22
+msgid "Custom Events"
+msgstr "Custom Events"
+
+#: templates/integrations/drip/builder/connection.php:67
+msgid "Campaign: Subscribe"
+msgstr "Campaign: Subscribe"
+
+#: templates/integrations/drip/builder/connection.php:66
+msgid "Subscriber: Delete"
+msgstr "Subscriber: Delete"
+
+#: templates/integrations/drip/builder/connection.php:65
+msgid "Subscriber: Unsubscribe"
+msgstr "Subscriber: Unsubscribe"
+
+#: templates/integrations/drip/builder/connection.php:64
+msgid "Subscriber: Create or Update"
+msgstr "Subscriber: Create or Update"
+
+#: templates/integrations/drip/builder/connection.php:39
+msgid "--- Select Account ---"
+msgstr "--- Select Account ---"
+
+#: templates/integrations/drip/builder/campaigns-delete.php:21
+msgid "Sometimes you may want to give your users the option to unsubscribe themselves from your campaign(s) using your own form."
+msgstr "Sometimes you may want to give your users the option to unsubscribe themselves from your campaign(s) using your own form."
+
+#: templates/integrations/drip/builder/campaigns-delete.php:30
+msgid "You have no campaigns yet. Consider creating at least one."
+msgstr "You have no campaigns yet. Consider creating at least one."
+
+#: templates/integrations/drip/builder/campaigns-delete.php:17
+msgid "Unsubscribe From Campaign(s)"
+msgstr "Unsubscribe From Campaign(s)"
+
+#: templates/integrations/drip/builder/campaigns-add.php:30
+msgid "Select Campaign"
+msgstr "Select Campaign"
+
+#: templates/frontend/themes-editor.php:125
+msgid "Change background image"
+msgstr "Change background image"
+
+#. translators: %s - URL to the Drip documentation article.
+#: templates/integrations/drip/builder/campaigns-add.php:17
+msgid "You have no campaigns yet. Consider creating at least one. Here is <a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">how to do it</a>."
+msgstr "You have no campaigns yet. Consider creating at least one. Here is <a href=\"%s\" rel=\"noopener noreferrer\" target=\"_blank\">how to do it</a>."
+
+#. translators: %s - custom theme name.
+#: src/Integrations/Gutenberg/ThemesData.php:185
+msgid "%s – Elementor"
+msgstr "%s – Elementor"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:636
+msgid "New Subscriber Email"
+msgstr "New Subscriber Email"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:636
+msgid "Subscriber Email"
+msgstr "Subscriber Email"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:622
+msgid "--- Select New Email Field ---"
+msgstr "--- Select New Email Field ---"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:621
+msgid "--- Select Email Field ---"
+msgstr "--- Select Email Field ---"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:576
+msgid "Try Drip for Free"
+msgstr "Try Drip for Free"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:504
+msgid "New Drip Account"
+msgstr "New Drip Account"
+
+#: src/Integrations/Drip/Settings/FormBuilder.php:89
+msgid "Custom Value"
+msgstr "Custom Value"
+
+#. translators: %1$s - WPForms version that includes Drip, %2$s - documentation
+#. URL.
+#: src/Integrations/Drip/RetiredAddon.php:118
+msgid "The Drip addon was deactivated: Drip is built into WPForms %1$s now. Please delete the addon, your Drip connections keep working. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more</a>"
+msgstr "The Drip add-on was deactivated: Drip is built into WPForms %1$s now. Please delete the add-on, your Drip connections keep working. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more</a>"
+
+#: src/Integrations/Drip/Helpers.php:62
+msgid "SMS number"
+msgstr "SMS number"
+
+#: src/Integrations/Drip/Helpers.php:59
+msgid "ZIP"
+msgstr "ZIP"
+
+#: src/Integrations/Drip/Helpers.php:56
+msgid "Address line 2"
+msgstr "Address line 2"
+
+#: src/Integrations/Drip/Helpers.php:55
+msgid "Address line 1"
+msgstr "Address line 1"
+
+#: src/Integrations/Drip/Helpers.php:54
+msgid "Last name"
+msgstr "Last name"
+
+#: src/Integrations/Drip/Helpers.php:53
+msgid "First name"
+msgstr "First name"
+
+#: src/Forms/Fields/FileUpload/Field.php:446
+msgid "Min Dimensions can't be larger than Max Dimensions."
+msgstr "Min Dimensions can't be larger than Max Dimensions."
+
+#: src/Forms/Fields/FileUpload/Field.php:665
+msgid "Invalid Image Dimensions"
+msgstr "Invalid Image Dimensions"
+
+#: src/Forms/Fields/FileUpload/Field.php:476
+msgid "Dimension limits don’t apply to photos taken with a camera, since users can’t control the image size their device captures."
+msgstr "Dimension limits don’t apply to photos taken with a camera, since users can’t control the image size their device captures."
+
+#: src/Forms/Fields/FileUpload/Field.php:252
+msgid "Max Dimensions"
+msgstr "Max Dimensions"
+
+#: src/Forms/Fields/FileUpload/Field.php:251
+msgid "Min Dimensions"
+msgstr "Min Dimensions"
+
+#: src/Forms/Fields/FileUpload/Field.php:250
+msgid "Exact Dimensions"
+msgstr "Exact Dimensions"
+
+#: src/Forms/Fields/FileUpload/Field.php:235
+msgid "Reject images whose width or height in pixels is outside the limits below."
+msgstr "Reject images whose width or height in pixels is outside the limits below."
+
+#: src/Forms/Fields/FileUpload/Field.php:234
+msgid "Restrict Dimensions"
+msgstr "Restrict Dimensions"
+
+#: src/Emails/Summaries.php:288
+msgid "The From Email address for Email Summaries is not valid. The previous address was kept."
+msgstr "The From Email address for Email Summaries is not valid. The previous address was kept."
+
+#. translators: %s - comma-separated list of the invalid email addresses that
+#. were removed.
+#: src/Emails/Summaries.php:253
+msgid "These Recipients addresses are not valid and were removed: %s"
+msgstr "These Recipients addresses are not valid and were removed: %s"
+
+#: src/Emails/Summaries.php:216
+msgid "The email address Email Summaries are sent from. Leave empty to use the site admin email. For best deliverability, use an address on your site's domain."
+msgstr "The email address Email Summaries are sent from. Leave empty to use the site admin email. For best deliverability, use an address on your site's domain."
+
+#. translators: %s - site admin email address.
+#: src/Emails/Summaries.php:206
+msgid "Separate multiple addresses with commas. Leave empty to send to the site admin email (%s)."
+msgstr "Separate multiple addresses with commas. Leave empty to send to the site admin email (%s)."
+
+#: src/Emails/Summaries.php:203
+msgid "Recipients"
+msgstr "Recipients"
+
+#: src/Emails/Summaries.php:178
+msgid "Turn off the weekly email that recaps your form entries and performance."
+msgstr "Turn off the weekly email that recaps your form entries and performance."
+
+#: src/Emails/Summaries.php:189
+msgid "Email Summary"
+msgstr "Email Summary"
+
+#: src/Admin/Builder/Settings/Themes.php:300
+msgid "To change the styling for this form, edit the options in the <a href=\"#\">Form Pages settings</a>."
+msgstr "To change the styling for this form, edit the options in the <a href=\"#\">Form Pages settings</a>."
+
+#: src/Admin/Builder/Settings/Themes.php:271
+msgid "To change the styling for this form, edit the options in the <a href=\"#\">Conversational Forms settings</a>."
+msgstr "To change the styling for this form, edit the options in the <a href=\"#\">Conversational Forms settings</a>."
+
+#: src/Admin/Builder/Settings/Themes.php:242
+msgid "To change the styling for this form, edit the options in the <a href=\"#\">Lead Forms settings</a>."
+msgstr "To change the styling for this form, edit the options in the <a href=\"#\">Lead Forms settings</a>."
+
+#: src/Admin/Builder/Settings/Themes.php:220
+msgid "Go to Settings"
+msgstr "Go to Settings"
+
+#: src/Admin/Builder/Settings/Themes.php:200
+msgid "The front-end theme editor is not available on this site."
+msgstr "The front-end theme editor is not available on this site."
+
+#: src/Admin/Builder/Settings/Themes.php:138
+msgid "Edit Your Theme"
+msgstr "Edit Your Theme"
+
+#: includes/admin/class-about.php:1308 includes/admin/class-about.php:1315
+msgid "Constant Contact and Drip only"
+msgstr "Constant Contact and Drip only"
+
+#: src/Admin/Builder/Settings/Themes.php:134
+#: src/Frontend/ThemesEditor/Support.php:214
+msgid "Themes are edited live on your site with the front-end theme editor."
+msgstr "Themes are edited live on your site with the front-end theme editor."
+
+#. translators: %s - provider name.
+#: src/Integrations/Drip/Account.php:54
+msgid "%s API Token *"
+msgstr "%s API Token *"
+
+#: src/Integrations/Drip/Account.php:84
+msgid "This account is already connected."
+msgstr "This account is already connected."
+
+#: src/Integrations/Drip/Account.php:95
+msgid "Invalid Drip API credentials. Please check your information and try again."
+msgstr "Invalid Drip API credentials. Please check your information and try again."
+
+#: src/Integrations/Drip/Account.php:57 src/Integrations/Drip/Account.php:79
+msgid "Drip API Token is required."
+msgstr "Drip API Token is required."
+
+#. translators: %s - provider name.
+#: src/Integrations/Drip/Account.php:48
+msgid "%s Account Name"
+msgstr "%s Account Name"
+
+#. translators: %1$s - documentation URL, %2$s - provider name.
+#: src/Integrations/Drip/Account.php:32
+msgid "If you need help connecting WPForms to %2$s, <a href=\"%1$s\" rel=\"noopener noreferrer\" target=\"_blank\">read our documentation</a>."
+msgstr "If you need help connecting WPForms to %2$s, <a href=\"%1$s\" rel=\"noopener noreferrer\" target=\"_blank\">read our documentation</a>."
+
+#: src/Frontend/ThemesEditor/Support.php:228
+msgid "You don’t have permission to edit this form’s theme."
+msgstr "You don’t have permission to edit this form’s theme."
+
+#: src/Frontend/ThemesEditor/Support.php:225
+msgid "Enable modern markup in your WPForms settings to style this form in the themes editor."
+msgstr "Enable modern markup in your WPForms settings to style this form in the themes editor."
+
+#: src/Frontend/ThemesEditor/Support.php:219
+msgid "Save & Continue"
+msgstr "Save & Continue"
+
+#: src/Frontend/ThemesEditor/Support.php:218
+msgid "The page has unsaved changes. Save them and open the theme editor?"
+msgstr "The page has unsaved changes. Save them and open the theme editor?"
+
+#: src/Frontend/ThemesEditor/Support.php:217
+msgid "Save Changes?"
+msgstr "Save Changes?"
+
+#: src/Frontend/ThemesEditor/Support.php:215
+msgid "Save the page first if you just added this form."
+msgstr "Save the page first if you just added this form."
+
+#: src/Frontend/ThemesEditor/Support.php:213
+#: src/Integrations/Divi/WPFormsSelector.php:66
+#: src/Integrations/Elementor/WidgetModern.php:171
+#: templates/frontend/themes-editor.php:23
+msgid "Form Theme"
+msgstr "Form Theme"
+
+#: src/Frontend/ThemesEditor/RestApi.php:277
+msgid "One of these forms is not embedded where the save says."
+msgstr "One of these forms is not embedded where the save says."
+
+#: src/Frontend/ThemesEditor/RestApi.php:273
+msgid "You cannot edit the page of one of these embeds."
+msgstr "You cannot edit the page of one of these embeds."
+
+#: src/Frontend/ThemesEditor/RestApi.php:269
+msgid "This embed is not valid."
+msgstr "This embed is not valid."
+
+#: src/Frontend/ThemesEditor/RestApi.php:237
+msgid "Themes are not supported for one of these forms."
+msgstr "Themes are not supported for one of these forms."
+
+#: src/Frontend/ThemesEditor/RestApi.php:233
+msgid "One of these forms does not exist."
+msgstr "One of these forms does not exist."
+
+#: src/Frontend/ThemesEditor/RestApi.php:226
+msgid "You cannot edit one of these forms."
+msgstr "You cannot edit one of these forms."
+
+#: src/Frontend/ThemesEditor/RestApi.php:221
+msgid "Themes are not supported with the current settings."
+msgstr "Themes are not supported with the current settings."
+
+#: src/Frontend/ThemesEditor/RestApi.php:126
+msgid "You cannot edit forms."
+msgstr "You cannot edit forms."
+
+#. translators: %1$s - form selector label, %2$d - number of the embed among
+#. those with the same label.
+#: src/Frontend/ThemesEditor/Data.php:558
+msgid "%1$s #%2$d"
+msgstr "%1$s #%2$d"
+
+#: src/Frontend/ThemesEditor/Data.php:556
+#: templates/frontend/themes-editor.php:25
+msgid "Expand"
+msgstr "Expand"
+
+#: src/Frontend/ThemesEditor/Data.php:555
+msgid "Collapse"
+msgstr "Collapse"
+
+#: src/Frontend/ThemesEditor/Data.php:545
+msgid "You have unsaved changes. Are you sure you want to leave?"
+msgstr "You have unsaved changes. Are you sure you want to leave?"
+
+#: src/Frontend/ThemesEditor/Data.php:544
+msgid "Could not save the changes. Please try again."
+msgstr "Could not save the changes. Please try again."
+
+#: src/Frontend/ThemesEditor/Data.php:525
+msgid "Widget"
+msgstr "Widget"
+
+#: src/Frontend/ThemesEditor/Data.php:522
+msgid "Block"
+msgstr "Block"
+
+#: src/Frontend/ThemesEditor/AdminBar.php:74
+#: src/Frontend/ThemesEditor/AdminBar.php:87
+msgid "Edit Form Theme"
+msgstr "Edit Form Theme"
+
+#. translators: %1$s - form title, %2$s - embed type name.
+#: src/Frontend/ThemesEditor/Data.php:504
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#: src/Frontend/Themes/Schema.php:1057
+msgid "Radial"
+msgstr "Radial"
+
+#: src/Frontend/Themes/Schema.php:1056
+msgid "Diagonal"
+msgstr "Diagonal"
+
+#: src/Frontend/Themes/Schema.php:1055
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: src/Frontend/Themes/Schema.php:1054
+msgid "Vertical"
+msgstr "Vertical"
+
+#: src/Frontend/Themes/Schema.php:1050
+msgid "Direction"
+msgstr "Direction"
+
+#: src/Frontend/Themes/Schema.php:948
+msgid "Gradient"
+msgstr "Gradient"
+
+#: src/Forms/Preview.php:359 src/Frontend/ThemesEditor/Support.php:216
+msgid "Edit Theme"
+msgstr "Edit Theme"
+
+#: src/Forms/Preview.php:315
+msgid "Close this Tab"
+msgstr "Close this Tab"
+
+#. translators: %s - WPForms doc link.
+#: src/Forms/Preview.php:223
+msgid "For form testing tips, <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">check out our complete guide</a>!"
+msgstr "For form testing tips, <a href=\"%s\" target=\"_blank\" rel=\"noopener noreferrer\">check out our complete guide</a>!"
+
+#: src/Forms/Fields/FileUpload/Field.php:666
+msgid "Min Dimensions can't be larger than Max Dimensions for the following fields: {fields}"
+msgstr "Min Dimensions can't be larger than Max Dimensions for the following fields: {fields}"
+
+#. translators: %1$s - WPForms version that includes Drip, %2$s - documentation
+#. URL.
+#: src/Integrations/Drip/RetiredAddon.php:115
+msgid "The Drip addon is outdated and must be deactivated: Drip is built into WPForms %1$s now. Please deactivate and delete the addon, your Drip connections keep working. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more</a>"
+msgstr "The Drip add-on is outdated and must be deactivated: Drip is built into WPForms %1$s now. Please deactivate and delete the add-on, your Drip connections keep working. <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">Learn more</a>"
+
+#: src/Frontend/ThemesEditor/Support.php:221
+msgid "Open a page that shows this form and use Edit Form Theme in the admin bar."
+msgstr "Open a page that shows this form and use Edit Form Theme in the Admin Bar."
+
+#: src/Frontend/Themes/Schema.php:1072
+msgid "Color End"
+msgstr "Colour End"
+
+#: src/Frontend/Themes/Schema.php:1064
+msgid "Color Start"
+msgstr "Colour Start"
+
+#: src/Admin/Builder/Settings/Themes.php:296
+msgid "Form Styles are disabled because Form Pages addon is turned on."
+msgstr "Form Styles are disabled because Form Pages add-on is turned on."
+
+#: src/Admin/Builder/Settings/Themes.php:267
+msgid "Form Styles are disabled because Conversational Forms addon is turned on."
+msgstr "Form Styles are disabled because Conversational Forms add-on is turned on."
+
+#. translators: %s - URL to the documentation.
+#: src/Admin/Builder/Settings/Themes.php:209
+msgid "Customize the look and feel of your form with premade themes or simple style settings that allow you to use your own colors to match your brand. <a href=\"%s\" target=\"_blank\">Learn more about styling your forms</a>."
+msgstr "Customise the look and feel of your form with premade themes or simple style settings that allow you to use your own colours to match your brand. <a href=\"%s\" target=\"_blank\">Learn more about styling your forms</a>."
 
 #: src/SmartTags/SmartTags.php:249
 msgid "Trial First Payment"
@@ -7025,7 +7525,7 @@ msgid_plural "%1$d forms were successfully moved to Trash."
 msgstr[0] "%1$d form was successfully moved to bin."
 msgstr[1] "%1$d forms were successfully moved to bin."
 
-#: src/Integrations/ConstantContact/V3/Migration/Migration.php:756
+#: src/Integrations/ConstantContact/V3/Migration/Migration.php:758
 msgid "Can't receive v2 lists and finish migration."
 msgstr "Can't receive v2 lists and finish migration."
 
@@ -9285,7 +9785,7 @@ msgstr "Please enter a valid value or change the Increment. The nearest valid va
 msgid "Something went wrong. Please try again, and if the problem persists, <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">contact our support team</a>."
 msgstr "Something went wrong. Please try again, and if the problem persists, <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">contact our support team</a>."
 
-#: src/Integrations/Elementor/WidgetModern.php:326
+#: src/Integrations/Elementor/WidgetModern.php:327
 msgid "Additional Classes"
 msgstr "Additional Classes"
 
@@ -9360,7 +9860,7 @@ msgstr "Search fields:"
 msgid "seconds"
 msgstr "seconds"
 
-#: src/Integrations/Elementor/WidgetModern.php:328
+#: src/Integrations/Elementor/WidgetModern.php:329
 msgid "Separate multiple classes with spaces."
 msgstr "Separate multiple classes with spaces."
 
@@ -11490,11 +11990,11 @@ msgid "Manage Tags"
 msgstr "Manage Tags"
 
 #: src/Admin/Builder/Ajax/PanelLoader.php:129
-#: src/Admin/Forms/Ajax/Columns.php:96 src/Admin/Forms/Ajax/Tags.php:195
+#: src/Admin/Forms/Ajax/Columns.php:96 src/Admin/Forms/Ajax/Tags.php:196
 msgid "Most likely, your session expired. Please reload the page."
 msgstr "Most likely, your session expired. Please reload the page."
 
-#: src/Admin/Forms/Ajax/Tags.php:226
+#: src/Admin/Forms/Ajax/Tags.php:227
 msgid "No forms selected when trying to add a tag to them."
 msgstr "No forms selected when trying to add a tag to them."
 
@@ -12492,7 +12992,7 @@ msgstr "Search Templates"
 
 #: includes/admin/builder/panels/class-settings.php:391
 #: includes/fields/class-base.php:2422 src/Frontend/Themes/Schema.php:681
-#: src/Integrations/Elementor/WidgetModern.php:318
+#: src/Integrations/Elementor/WidgetModern.php:319
 #: src/Lite/Admin/Education/Builder/Notifications.php:130
 msgid "Advanced"
 msgstr "Advanced"
@@ -13226,8 +13726,8 @@ msgstr "Writable"
 #: includes/admin/ajax-actions.php:28 includes/admin/ajax-actions.php:396
 #: includes/fields/class-base.php:3500
 #: src/Admin/Builder/Ajax/PanelLoader.php:134 src/Admin/FormEmbedWizard.php:290
-#: src/Admin/FormEmbedWizard.php:610 src/Admin/Forms/Ajax/Tags.php:200
-#: src/Admin/Forms/Ajax/Tags.php:240
+#: src/Admin/FormEmbedWizard.php:610 src/Admin/Forms/Ajax/Tags.php:201
+#: src/Admin/Forms/Ajax/Tags.php:241
 #: src/Admin/Payments/Views/Overview/Ajax.php:52
 #: src/Admin/Payments/Views/Overview/Ajax.php:117
 #: src/Integrations/Elementor/Elementor.php:359

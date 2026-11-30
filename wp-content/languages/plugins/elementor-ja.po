@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Elementor Agent Ready Website Builder - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-27 00:54:38+0000\n"
+"PO-Revision-Date: 2026-11-27 13:56:04+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -36,6 +36,18 @@ msgstr "%1$d/100 · %2$s"
 msgid "Scan & Fix"
 msgstr "スキャン & 修正"
 
+#: modules/agents/classes/dashboard-overview-block.php:114
+msgid "Your site might not be visible to AI agents."
+msgstr "サイトが AI エージェントから見えていない可能性があります。"
+
+#: modules/agents/classes/dashboard-overview-block.php:91
+msgid "Agent Readiness"
+msgstr "エージェント対応度"
+
+#: modules/agents/admin-notices/agent-ready-notice.php:54
+msgid "Can AI agents find your site? Check how AI agents find, read and act on your site, free."
+msgstr "AI エージェントはサイトを見つけられていますか ? AI エージェントがサイトをどのように見つけ、読み取り、操作するかを無料で確認できます。"
+
 #: modules/mcp/utils/editor-sync-state.php:144
 msgid "The Elementor editor is open on this page in the user's browser. Tell the user to choose Reload when it prompts them, before editing there again, or its next save will overwrite this change."
 msgstr "ユーザーのブラウザーでこのページに Elementor エディターが開いています。再度編集する前に、プロンプトが表示されたら「再読み込み」を選択するようにユーザーに伝えてください。そうしないと、次回の保存時にこの変更が上書きされてしまいます。"
@@ -43,6 +55,19 @@ msgstr "ユーザーのブラウザーでこのページに Elementor エディ�
 #: modules/mcp/utils/editor-sync-state.php:112
 msgid "This page was changed by AI after you opened it. Your changes were not saved."
 msgstr "このページは、お客様が開いた後に AI によって変更されました。お客様の変更内容は保存されませんでした。"
+
+#: modules/agents/classes/dashboard-overview-block.php:129
+#: assets/js/agents-dashboard-widget.strings.js:276
+#: assets/js/agents-ready.strings.js:276
+msgid "Strong"
+msgstr "良好"
+
+#: modules/agents/classes/dashboard-overview-block.php:128
+#: assets/js/agents-dashboard-widget.strings.js:247
+#: assets/js/agents-dashboard-widget.strings.js:275
+#: assets/js/agents-ready.strings.js:247 assets/js/agents-ready.strings.js:275
+msgid "Getting there"
+msgstr "あと少し"
 
 #: modules/atomic-widgets/elements/atomic-list/atomic-list/atomic-list.php:141
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.js:6175
@@ -61,6 +86,229 @@ msgstr "画像を最適化"
 #: assets/js/packages/editor-controls/editor-controls.strings.js:204
 msgid "Optimize"
 msgstr "最適化"
+
+#: modules/agents/prompt-injection-sanitizer.php:109
+msgid "[Note: potential AI instruction patterns were removed.]"
+msgstr "[注: AI への指示とみられるパターンを削除しました。]"
+
+#: modules/agents/markdown-manual-content.php:48
+msgid "The markdown content is too large."
+msgstr "Markdown コンテンツが大きすぎます。"
+
+#: modules/agents/markdown-manual-content.php:44
+msgid "The markdown content cannot be empty."
+msgstr "Markdown コンテンツを空にすることはできません。"
+
+#: modules/agents/llms-manual-content.php:49
+msgid "The llms.txt content is too large."
+msgstr "llms.txt の内容が大きすぎます。"
+
+#: modules/agents/llms-manual-content.php:45
+msgid "The llms.txt content cannot be empty."
+msgstr "llms.txt の内容を空にすることはできません。"
+
+#: modules/agents/content-generator.php:286
+msgid "No published posts found — add some posts to populate the Posts section."
+msgstr "公開済みの投稿が見つかりません。「投稿」セクションに表示するには、投稿を追加してください。"
+
+#: modules/agents/content-generator.php:280
+msgid "No published pages found — add some pages to populate the Pages section."
+msgstr "公開済みのページが見つかりません。「ページ」セクションに表示するには、ページを追加してください。"
+
+#: modules/agents/content-generator.php:273
+msgid "A static front page is configured but the page is missing or not published."
+msgstr "フロントページに固定ページが設定されていますが、そのページが存在しないか、公開されていません。"
+
+#: modules/agents/content-generator.php:264
+msgid "Site tagline is empty — add one under Settings → General for a better intro summary."
+msgstr "サイトのキャッチフレーズが空です。紹介文の概要をより良くするには、「設定」→「一般」で追加してください。"
+
+#: modules/agents/components/webmcp/webmcp-run-route.php:70
+msgid "Unknown tool."
+msgstr "不明なツールです。"
+
+#: modules/agents/components/webmcp/webmcp-browser-tools.php:92
+msgid "Read-only tools that AI agents can use while browsing this site."
+msgstr "AI エージェントがこのサイトの閲覧中に使える読み取り専用ツール。"
+
+#: modules/agents/components/webmcp/webmcp-browser-tools.php:91
+msgid "Elementor Agents"
+msgstr "Elementor エージェント"
+
+#: modules/agents/components/webmcp/tools/search-site-content.php:74
+msgid "Maximum number of results."
+msgstr "結果の最大件数。"
+
+#: modules/agents/components/webmcp/tools/search-site-content.php:70
+msgid "Optional post type slug to limit the search to, for example \"post\" or \"page\"."
+msgstr "検索対象を絞り込む投稿タイプのスラッグ (任意)。例: \"post\" や \"page\"。"
+
+#: modules/agents/components/webmcp/tools/search-site-content.php:64
+msgid "Words to look for in titles and content."
+msgstr "タイトルと本文から検索する語句。"
+
+#: modules/agents/components/webmcp/tools/search-site-content.php:55
+msgid "Let agents find relevant pages and posts easily."
+msgstr "エージェントが関連するページや投稿を簡単に見つけられるようにします。"
+
+#: modules/agents/components/webmcp/tools/search-site-content.php:51
+msgid "Search the public pages and posts of this site. Returns structured results with id, title, url, publish date and excerpt, so there is no need to parse HTML."
+msgstr "このサイトの公開ページと投稿を検索します。ID、タイトル、URL、公開日、抜粋を含む構造化された結果を返すため、HTML を解析する必要はありません。"
+
+#: modules/agents/components/webmcp/tools/search-site-content.php:47
+msgid "Search site content"
+msgstr "サイトコンテンツを検索"
+
+#: modules/agents/components/webmcp/tools/read-page-content.php:65
+msgid "Page not found."
+msgstr "ページが見つかりません。"
+
+#: modules/agents/components/webmcp/tools/read-page-content.php:49
+msgid "The id of the page or post to read."
+msgstr "読み取るページまたは投稿の ID。"
+
+#: modules/agents/components/webmcp/tools/read-page-content.php:40
+msgid "Get the main text of a page or post without layout clutter."
+msgstr "余計なレイアウト要素を除いて、ページや投稿の本文を取得します。"
+
+#: modules/agents/components/webmcp/tools/read-page-content.php:36
+msgid "Get the main content of a public page or post as clean Markdown, without layout, scripts or styles. Use the id returned by search_site_content."
+msgstr "公開ページまたは投稿のメインコンテンツを、レイアウト、スクリプト、スタイルを除いたクリーンな Markdown として取得します。search_site_content が返す ID を使用してください。"
+
+#: modules/agents/components/webmcp/tools/read-page-content.php:32
+msgid "Read page content"
+msgstr "ページコンテンツを読み取り"
+
+#: modules/agents/components/webmcp/tools/query-business-info.php:61
+msgid "Business information is being refreshed. Try again in a minute."
+msgstr "ビジネス情報を更新中です。1分後にもう一度お試しください。"
+
+#: modules/agents/components/webmcp/tools/query-business-info.php:44
+msgid "Access business details you wrote yourself or that come from your site’s structured data, including hours and contact information."
+msgstr "自分で入力したビジネス詳細や、サイトの構造化データから取得したビジネス詳細 (営業時間や連絡先など) にアクセスできます。"
+
+#: modules/agents/components/webmcp/tools/query-business-info.php:40
+msgid "Get authoritative business details of this site, such as opening hours, phone number, email, address and social profiles, taken from the structured data of the site (has_structured_data is true) or written by the site owner as free text in the details field. When neither is present the site publishes no such details, so do not infer them from page text."
+msgstr "このサイトの信頼できるビジネス詳細 (営業時間、電話番号、メールアドレス、住所、ソーシャルプロフィールなど) を取得します。これらはサイトの構造化データ (has_structured_data が true の場合) から取得したもの、またはサイト所有者が details フィールドに自由記述で入力したものです。どちらもない場合、サイトはこうした詳細を公開していないため、ページのテキストから推測しないでください。"
+
+#: modules/agents/components/webmcp/tools/query-business-info.php:36
+msgid "Get business information"
+msgstr "ビジネス情報を取得"
+
+#: modules/agents/components/webmcp/tools/get-site-structure.php:49
+msgid "Get a map of your site’s main pages, navigation, and key links."
+msgstr "サイトの主要ページ、ナビゲーション、重要なリンクのマップを取得します。"
+
+#: modules/agents/components/webmcp/tools/get-site-structure.php:45
+msgid "Get a lightweight map of this site: a short overview, the main navigation menus, key pages such as the home, privacy policy, terms and contact pages, and the available content types."
+msgstr "このサイトの簡易マップを取得します。内容は、短い概要、メインのナビゲーションメニュー、主要ページ (ホーム、プライバシーポリシー、利用規約、お問い合わせページなど)、利用可能なコンテンツタイプです。"
+
+#: modules/agents/components/webmcp/tools/get-site-structure.php:41
+msgid "Explore site structure"
+msgstr "サイト構造を確認"
+
+#: modules/agents/classes/scanner-orchestrator.php:65
+msgid "Your site was scanned a moment ago. Please try again later."
+msgstr "サイトは先ほどスキャン済みです。しばらくしてからもう一度お試しください。"
+
+#: modules/agents/classes/scanner-client.php:142
+msgid "The scan failed."
+msgstr "スキャンに失敗しました。"
+
+#: modules/agents/classes/scanner-client.php:139
+msgid "The scanner is unavailable right now."
+msgstr "現在スキャナーを利用できません。"
+
+#: modules/agents/classes/scanner-client.php:133
+msgid "Too many scans. Please try again later."
+msgstr "スキャンの回数が多すぎます。しばらくしてからもう一度お試しください。"
+
+#: modules/agents/classes/scanner-client.php:126
+msgid "This site can't be scanned from outside."
+msgstr "このサイトは外部からスキャンできません。"
+
+#: modules/agents/classes/scanner-client.php:112
+msgid "We couldn't reach the scanner."
+msgstr "スキャナーに接続できませんでした。"
+
+#: modules/agents/classes/scanner-client.php:107
+msgid "The scan took too long to finish."
+msgstr "スキャンの完了に時間がかかりすぎました。"
+
+#: modules/agents/classes/scanner-client.php:70
+msgid "The scanner returned an unexpected response."
+msgstr "スキャナーが予期しない応答を返しました。"
+
+#: modules/agents/classes/module-availability.php:92
+msgid "Browser tools need WordPress 6.9 or later."
+msgstr "ブラウザーツールには WordPress 6.9以降が必要です。"
+
+#: modules/agents/classes/module-availability.php:81
+msgid "A robots.txt file on your server stops WordPress from adding bot rules. Delete it to turn this on."
+msgstr "サーバー上の robots.txt ファイルが原因で、WordPress がボットのルールを追加できません。有効にするには、このファイルを削除してください。"
+
+#: modules/agents/classes/module-availability.php:70
+msgid "An llms.txt file already exists on your server and is served instead. Take it over here to turn this on."
+msgstr "サーバー上に llms.txt ファイルがすでに存在し、そちらが配信されています。有効にするには、ここでそのファイルを引き継いでください。"
+
+#. translators: %s: SEO plugin name
+#: modules/agents/classes/module-availability.php:61
+msgid "%s already creates your llms.txt. Turn it off there to use this one."
+msgstr "%s がすでに llms.txt を生成しています。こちらを使用するには、そちらの設定でオフにしてください。"
+
+#: modules/agents/classes/markdown-preview-ajax.php:40
+msgid "This content type is not included."
+msgstr "このコンテンツタイプは含まれていません。"
+
+#: modules/agents/classes/markdown-content-ajax.php:50
+#: modules/agents/classes/markdown-preview-ajax.php:36
+#: modules/agents/classes/markdown-preview-ajax.php:44
+#: modules/agents/classes/markdown-revert-ajax.php:35
+msgid "This content is not available."
+msgstr "このコンテンツは利用できません。"
+
+#: modules/agents/classes/llms-takeover-ajax.php:39
+msgid "The llms.txt file couldn’t be replaced. Delete it from your server manually and try again."
+msgstr "llms.txt ファイルを置き換えできませんでした。サーバーから手動で削除して、もう一度お試しください。"
+
+#: modules/agents/classes/llms-takeover-ajax.php:35
+msgid "There is no llms.txt file to take over."
+msgstr "引き継ぐ llms.txt ファイルがありません。"
+
+#: modules/agents/classes/llms-content-ajax.php:36
+msgid "LLMs.txt file already exists and can’t be managed here."
+msgstr "LLMs.txt ファイルがすでに存在するため、ここでは管理できません。"
+
+#: modules/agents/classes/content-items-ajax.php:38
+msgid "Unknown content module."
+msgstr "不明なコンテンツモジュールです。"
+
+#: modules/agents/classes/content-items-ajax.php:32
+#: modules/agents/classes/llms-content-ajax.php:32
+#: modules/agents/classes/llms-revert-ajax.php:30
+#: modules/agents/classes/llms-takeover-ajax.php:31
+#: modules/agents/classes/markdown-content-ajax.php:32
+#: modules/agents/classes/markdown-preview-ajax.php:29
+#: modules/agents/classes/markdown-revert-ajax.php:29
+#: modules/agents/classes/markdown-search-ajax.php:32
+#: modules/agents/module.php:327
+msgid "Permission denied."
+msgstr "権限がありません。"
+
+#: modules/agents/admin-menu-items/editor-one-agents-ready-menu.php:44
+#: modules/agents/classes/agents-sidebar-config.php:45
+#: assets/js/agents-dashboard-widget.strings.js:260
+#: assets/js/agents-ready.strings.js:260
+msgid "Agent Ready"
+msgstr "エージェント対応"
+
+#: modules/agents/admin-menu-items/editor-one-agents-ready-menu.php:40
+msgid "Readiness Score"
+msgstr "対応度スコア"
+
+#: modules/agents/admin-menu-items/editor-one-agent-access-menu.php:35
+msgid "Agent Access"
+msgstr "エージェントアクセス"
 
 #. translators: %s: XML tag name
 #: modules/mcp/abilities/build-composition/xml-parser.php:47
@@ -84,6 +332,12 @@ msgstr "選択した機能の保存中に問題が発生しました。"
 #: app/app.php:301
 msgid "New Onboarding"
 msgstr "新規オンボーディング"
+
+#: modules/agents/classes/dashboard-overview-block.php:127
+#: assets/js/agents-dashboard-widget.strings.js:274
+#: assets/js/agents-ready.strings.js:274
+msgid "Needs work"
+msgstr "要改善"
 
 #: modules/promotions/conversion-banner.php:236
 msgid "Elevate your site with Elementor Pro"
@@ -5715,6 +5969,10 @@ msgstr "ブレークポイント"
 #: assets/js/styleguide.strings.js:1
 msgid "Global Colors"
 msgstr "グローバルカラー"
+
+#: modules/agents/content-generator.php:372
+msgid "Products"
+msgstr "商品"
 
 #: includes/frontend.php:1431
 msgid "Download"

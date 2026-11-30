@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.1.x package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-26 19:11:31+0000\n"
+"PO-Revision-Date: 2026-11-29 16:22:34+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -227,11 +227,6 @@ msgstr "Beitragsbild"
 msgctxt "block title"
 msgid "Page List"
 msgstr "Seitenliste"
-
-#: wp-includes/blocks/audio/block.json
-msgctxt "block description"
-msgid "Embed a simple audio player."
-msgstr "Einen einfachen Audio-Player einbetten."
 
 #: wp-includes/blocks/audio/block.json
 #: wp-includes/blocks/playlist-track/block.json
@@ -1920,6 +1915,11 @@ msgctxt "Gradient name"
 msgid "Luminous vivid orange to vivid red"
 msgstr "Leuchtend kräftiges Orange bis kräftiges Rot"
 
+#: wp-includes/blocks/audio/block.json
+msgctxt "block description"
+msgid "Embed a simple audio player."
+msgstr "Einen einfachen Audioplayer einbetten."
+
 #: wp-includes/js/dist/editor.js:28570 wp-includes/js/dist/editor.js:94260
 #: wp-admin/includes/class-wp-comments-list-table.php:397
 #: wp-admin/includes/class-wp-comments-list-table.php:829
@@ -2251,12 +2251,6 @@ msgstr "Titel hinzufügen"
 msgid "Optional"
 msgstr "Optional"
 
-#: wp-includes/js/dist/editor.js:26790
-#: wp-admin/includes/class-wp-posts-list-table.php:2033
-#: wp-admin/includes/class-wp-posts-list-table.php:2046
-msgid "Allow"
-msgstr "Erlauben"
-
 #: wp-includes/js/dist/edit-site.js:17913
 #: wp-includes/js/dist/edit-site.js:17975 wp-admin/includes/media.php:1760
 #: wp-admin/upgrade.php:90 wp-admin/upgrade.php:170
@@ -2344,6 +2338,12 @@ msgstr "Horizontal spiegeln"
 #: wp-includes/js/dist/editor.js:82671 wp-admin/includes/template.php:2725
 msgid "Restore the backup"
 msgstr "Backup wiederherstellen"
+
+#: wp-includes/js/dist/editor.js:26790
+#: wp-admin/includes/class-wp-posts-list-table.php:2033
+#: wp-admin/includes/class-wp-posts-list-table.php:2046
+msgid "Allow"
+msgstr "Zulassen"
 
 #: wp-includes/script-loader.php:1002
 msgid "of"
@@ -2680,10 +2680,6 @@ msgstr "Diese Aktion wurde vom Administrator deaktiviert."
 msgid "Links for %s"
 msgstr "Links für %s"
 
-#: wp-includes/user.php:3386
-msgid "To reset your password, visit the following address:"
-msgstr "Um dein Passwort zurückzusetzen, besuche folgende Adresse:"
-
 #: wp-login.php:998 wp-admin/user-edit.php:745
 msgid "Password Reset"
 msgstr "Passwort zurücksetzen"
@@ -2872,14 +2868,6 @@ msgstr "Datei herunterladen"
 msgctxt "Open Sans font: add new subset (greek, cyrillic, vietnamese)"
 msgid "no-subset"
 msgstr "no-subset"
-
-#. translators: If there are characters in your language that are not supported
-#. by Open Sans, translate this to 'off'. Do not translate into your own
-#. language.
-#: wp-includes/script-loader.php:1596
-msgctxt "Open Sans font: on or off"
-msgid "on"
-msgstr "on"
 
 #: wp-includes/widgets/class-wp-widget-rss.php:26
 msgid "Entries from any RSS or Atom feed."
@@ -3224,14 +3212,6 @@ msgstr "Pfeiltasten Hoch/Runter benutzen, um die Lautstärke zu regeln."
 #: wp-includes/script-loader.php:1106
 msgid "Time Slider"
 msgstr "Zeit-Schieberegler"
-
-#: wp-includes/script-loader.php:1113
-msgid "Video Player"
-msgstr "Video-Player"
-
-#: wp-includes/script-loader.php:1114
-msgid "Audio Player"
-msgstr "Audio-Player"
 
 #: wp-includes/script-loader.php:1024
 msgid "You may only upload 1 file."
@@ -4595,14 +4575,6 @@ msgstr "Anmelde-, RSS- und WordPress.org-Links."
 msgid "Sorry, you are not allowed to view autosaves of this post."
 msgstr "Du bist leider nicht berechtigt, automatische Speicherungen dieses Beitrags anzuzeigen."
 
-#. translators: Use this to specify the proper Google Font name and variants to
-#. load that is supported by your language. Do not translate. Set to 'off' to
-#. disable loading.
-#: wp-includes/script-loader.php:1691
-msgctxt "Google Font Name and Variants"
-msgid "Noto Serif:400,400i,700,700i"
-msgstr "Noto Serif:400,400i,700,700i"
-
 #: wp-includes/widgets.php:1748
 msgid "How many items would you like to display?"
 msgstr "Wie viele Einträge sollen angezeigt werden?"
@@ -5345,10 +5317,6 @@ msgstr "Design"
 #: wp-includes/rest-api/endpoints/class-wp-rest-block-renderer-controller.php:54
 msgid "Attributes for the block."
 msgstr "Attribute für den Block."
-
-#: wp-includes/theme.php:2735
-msgid "You need to pass an array of post formats."
-msgstr "Du musst ein Array von Beitrags-Formaten übergeben."
 
 #: wp-includes/rest-api/class-wp-rest-server.php:1109
 msgid "The handler for the route is invalid."
@@ -6190,20 +6158,10 @@ msgstr "Der HTML-Titel für das Template, der für die Anzeige transformiert wur
 msgid "Sorry, you are not allowed to change the comment type."
 msgstr "Du bist leider nicht berechtigt, den Kommentartyp zu ändern."
 
-#. translators: 1: HTML meta tag, 2: HTML meta tag.
-#: wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php:111
-msgid "The Open Graph image link of the %1$s or %2$s element from the URL."
-msgstr "Der Open-Graph-Bild-Link des Elements %1$s oder %2$s der URL."
-
 #. translators: %s: HTML meta tag.
 #: wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php:101
 msgid "The content of the %s element from the URL."
 msgstr "Der Inhalt des Elements %s der URL."
-
-#. translators: %s: HTML link tag.
-#: wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php:90
-msgid "The favicon image link of the %s element from the URL."
-msgstr "Der Favicon-Bild-Link des Elements %s der URL."
 
 #. translators: %s: HTML title tag.
 #: wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php:80
@@ -6712,10 +6670,6 @@ msgstr "Du bist als dieser Benutzer leider nicht berechtigt, Navigationsmenüs z
 #: wp-includes/rest-api/endpoints/class-wp-rest-navigation-fallback-controller.php:106
 msgid "No fallback menu found."
 msgstr "Es wurde kein Fallback-Menü gefunden."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-block-patterns-controller.php:284
-msgid "Where the pattern comes from e.g. core"
-msgstr "Woher die Vorlage stammt, z. B. Core"
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php:1169
 msgid "The date the template was last modified, in the site's timezone."
@@ -7311,10 +7265,6 @@ msgstr "Die Objekt-ID ist ungültig."
 #: wp-includes/rest-api/endpoints/class-wp-rest-autosaves-controller.php:195
 msgid "Invalid item ID."
 msgstr "Die Element-ID ist ungültig."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:599
-msgid "Incorrect post password."
-msgstr "Das Beitrags-Passwort ist falsch."
 
 #: wp-includes/widgets/class-wp-widget-meta.php:75
 msgid "Comments feed"
@@ -8230,11 +8180,6 @@ msgstr ""
 "Das Team von ###SITENAME###\n"
 "###SITEURL###"
 
-#: wp-includes/theme.php:2468
-msgctxt "Theme starter content"
-msgid "This is a page with some basic contact information, such as an address and phone number. You might also try a plugin to add a contact form."
-msgstr "Das ist eine Seite mit einigen grundlegenden Kontaktinformationen, wie Adresse und Telefonnummer. Du kannst auch ein Plugin nutzen, um ein Kontaktformular einzufügen."
-
 #. translators: Do not translate DESCRIPTION, CONFIRM_URL, SITENAME, SITEURL:
 #. those are placeholders.
 #: wp-includes/user.php:4963
@@ -8393,6 +8338,11 @@ msgstr ""
 "Das Team von ###SITENAME###\n"
 "###SITEURL###"
 
+#: wp-includes/theme.php:2468
+msgctxt "Theme starter content"
+msgid "This is a page with some basic contact information, such as an address and phone number. You might also try a plugin to add a contact form."
+msgstr "Das ist eine Seite mit einigen grundlegenden Kontaktinformationen, wie Adresse und Telefonnummer. Du kannst auch ein Plugin nutzen, um ein Kontaktformular einzufügen."
+
 #: wp-includes/rest-api/endpoints/class-wp-rest-global-styles-controller.php:488
 msgid "Title of the global styles variation."
 msgstr "Der Titel der globalen Stilvariante."
@@ -8417,10 +8367,6 @@ msgstr "Ungültige(r) Benutzer-Parameter."
 #: wp-includes/rest-api/endpoints/class-wp-rest-menu-locations-controller.php:57
 msgid "An alphanumeric identifier for the menu location."
 msgstr "Eine alphanumerische Kennung für die Menüposition."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php:1182
-msgid "Where the template originally comes from e.g. 'theme'"
-msgstr "Woher das Template ursprünglich stammt, z. B. „Theme“"
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-font-faces-controller.php:539
 #: wp-includes/rest-api/endpoints/class-wp-rest-font-families-controller.php:344
@@ -9647,22 +9593,6 @@ msgstr "Ob die automatische Erstellung von Taxonomie-Spalten in der zugehörigen
 msgid "Menus do not support trashing. Set '%s' to delete."
 msgstr "Menüs unterstützen die Papierkorbfunktion nicht. Setze „%s“, um sie zu löschen."
 
-#. translators: %s: Method name.
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:70
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:87
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:104
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:121
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:138
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:155
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:172
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:189
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:206
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:223
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:240
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:258
-msgid "Method '%s' not implemented. Must be overridden in subclass."
-msgstr "Die Methode „%s“ wurde nicht implementiert. Sie muss in der Unterklasse überschrieben werden."
-
 #. translators: %s: register_routes()
 #: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:53
 msgid "Method '%s' must be overridden."
@@ -9687,6 +9617,22 @@ msgstr "Benutzer unterstützen die Papierkorbfunktion nicht. Setze „%s“, um 
 #: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1130
 msgid "The comment does not support trashing. Set '%s' to delete."
 msgstr "Der Kommentar unterstützt die Papierkorbfunktion nicht. Setze „%s“, um ihn zu löschen."
+
+#. translators: %s: Method name.
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:70
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:87
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:104
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:121
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:138
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:155
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:172
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:189
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:206
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:223
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:240
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:258
+msgid "Method '%s' not implemented. Must be overridden in subclass."
+msgstr "Die Methode „%s“ wurde nicht implementiert. Sie muss in der Unterklasse überschrieben werden."
 
 #. translators: %s: force=true
 #: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:1152
@@ -9922,6 +9868,60 @@ msgstr "Passwörter dürfen nicht leer sein."
 #: wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php:1377
 msgid "Passwords cannot contain the \"%s\" character."
 msgstr "Passwörter dürfen das Zeichen „%s“ nicht enthalten."
+
+#: wp-includes/theme.php:2735
+msgid "You need to pass an array of post formats."
+msgstr "Du musst ein Array von Beitragsformaten übergeben."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:599
+msgid "Incorrect post password."
+msgstr "Das Passwort für diesen Beitrag ist falsch."
+
+#: wp-includes/script-loader.php:1114
+msgid "Audio Player"
+msgstr "Audioplayer"
+
+#: wp-includes/script-loader.php:1113
+msgid "Video Player"
+msgstr "Videoplayer"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php:1182
+msgid "Where the template originally comes from e.g. 'theme'"
+msgstr "Woher das Template ursprünglich stammt, z. B. „theme“"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-block-patterns-controller.php:284
+msgid "Where the pattern comes from e.g. core"
+msgstr "Woher die Vorlage stammt, z. B. „core“"
+
+#: wp-includes/user.php:3386
+msgid "To reset your password, visit the following address:"
+msgstr "Um dein Passwort zurückzusetzen, rufe folgende Adresse auf:"
+
+#. translators: Use this to specify the proper Google Font name and variants to
+#. load that is supported by your language. Do not translate. Set to 'off' to
+#. disable loading.
+#: wp-includes/script-loader.php:1691
+msgctxt "Google Font Name and Variants"
+msgid "Noto Serif:400,400i,700,700i"
+msgstr "off"
+
+#. translators: If there are characters in your language that are not supported
+#. by Open Sans, translate this to 'off'. Do not translate into your own
+#. language.
+#: wp-includes/script-loader.php:1596
+msgctxt "Open Sans font: on or off"
+msgid "on"
+msgstr "off"
+
+#. translators: 1: HTML meta tag, 2: HTML meta tag.
+#: wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php:111
+msgid "The Open Graph image link of the %1$s or %2$s element from the URL."
+msgstr "Der Open-Graph-Bildlink des Elements %1$s oder %2$s der URL."
+
+#. translators: %s: HTML link tag.
+#: wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php:90
+msgid "The favicon image link of the %s element from the URL."
+msgstr "Der Favicon-Bildlink des Elements %s der URL."
 
 #: wp-includes/class-wp-editor.php:1222 wp-includes/script-loader.php:1001
 #: wp-includes/widgets/class-wp-widget-media-image.php:28
@@ -11657,6 +11657,11 @@ msgstr "Nächster Beitrag"
 msgid "Insert gallery"
 msgstr "Galerie einfügen"
 
+#: wp-includes/media-template.php:492 wp-includes/media-template.php:746
+#: wp-admin/includes/media.php:3444
+msgid "Length:"
+msgstr "Länge:"
+
 #. translators: Localized date format, see
 #. https://www.php.net/manual/datetime.format.php
 #. translators: Date format, see https://www.php.net/manual/datetime.format.php
@@ -11704,11 +11709,6 @@ msgstr "j. F Y"
 #: wp-admin/includes/schema.php:438 wp-admin/options-general.php:543
 msgid "g:i a"
 msgstr "G:i"
-
-#: wp-includes/media-template.php:492 wp-includes/media-template.php:746
-#: wp-admin/includes/media.php:3444
-msgid "Length:"
-msgstr "Länge:"
 
 #: wp-includes/media-template.php:870
 msgid "Embed or Link"
@@ -11944,44 +11944,9 @@ msgstr "Bild zuschneiden"
 msgid "Crop your image"
 msgstr "Schneide dein Bild zu"
 
-#: wp-includes/media.php:5236
-msgid "Audio details"
-msgstr "Audio-Details"
-
 #: wp-includes/media.php:5237
 msgid "Replace audio"
 msgstr "Audio ersetzen"
-
-#. translators: Hidden accessibility text.
-#: wp-includes/class-wp-customize-nav-menus.php:1164
-#: wp-includes/class-wp-customize-panel.php:380
-#: wp-includes/class-wp-customize-section.php:370
-#: wp-includes/class-wp-customize-widgets.php:917
-#: wp-includes/customize/class-wp-customize-nav-menus-panel.php:75
-#: wp-includes/customize/class-wp-customize-themes-panel.php:72
-#: wp-includes/media.php:5149
-#: wp-includes/build/routes/font-list/content.js:13483
-#: wp-includes/build/routes/font-list/content.js:14012
-#: wp-includes/js/dist/block-editor.js:50361
-#: wp-includes/js/dist/block-editor.js:50402
-#: wp-includes/js/dist/block-library.js:47058
-#: wp-includes/js/dist/edit-post.js:9596 wp-includes/js/dist/edit-site.js:17553
-#: wp-includes/js/dist/edit-site.js:57431
-#: wp-includes/js/dist/edit-site.js:57458
-#: wp-includes/js/dist/edit-site.js:57529
-#: wp-includes/js/dist/edit-site.js:59245
-#: wp-includes/js/dist/edit-site.js:59272
-#: wp-includes/js/dist/edit-site.js:59343 wp-includes/js/dist/editor.js:57494
-#: wp-includes/js/dist/editor.js:59627 wp-includes/js/dist/editor.js:60156
-#: wp-includes/js/dist/editor.js:81547 wp-includes/js/dist/preferences.js:548
-#: wp-includes/js/dist/script-modules/boot/index.js:9914
-#: wp-admin/includes/ms.php:49 wp-admin/theme-install.php:60
-msgid "Back"
-msgstr "Zurück"
-
-#: wp-includes/media.php:5242
-msgid "Video details"
-msgstr "Video-Details"
 
 #: wp-includes/media.php:5243
 msgid "Replace video"
@@ -12010,6 +11975,33 @@ msgstr "Video-Wiedergabeliste einfügen"
 #: wp-includes/media.php:5265
 msgid "Update video playlist"
 msgstr "Video-Wiedergabeliste aktualisieren"
+
+#. translators: Hidden accessibility text.
+#: wp-includes/class-wp-customize-nav-menus.php:1164
+#: wp-includes/class-wp-customize-panel.php:380
+#: wp-includes/class-wp-customize-section.php:370
+#: wp-includes/class-wp-customize-widgets.php:917
+#: wp-includes/customize/class-wp-customize-nav-menus-panel.php:75
+#: wp-includes/customize/class-wp-customize-themes-panel.php:72
+#: wp-includes/media.php:5149
+#: wp-includes/build/routes/font-list/content.js:13483
+#: wp-includes/build/routes/font-list/content.js:14012
+#: wp-includes/js/dist/block-editor.js:50361
+#: wp-includes/js/dist/block-editor.js:50402
+#: wp-includes/js/dist/block-library.js:47058
+#: wp-includes/js/dist/edit-post.js:9596 wp-includes/js/dist/edit-site.js:17553
+#: wp-includes/js/dist/edit-site.js:57431
+#: wp-includes/js/dist/edit-site.js:57458
+#: wp-includes/js/dist/edit-site.js:57529
+#: wp-includes/js/dist/edit-site.js:59245
+#: wp-includes/js/dist/edit-site.js:59272
+#: wp-includes/js/dist/edit-site.js:59343 wp-includes/js/dist/editor.js:57494
+#: wp-includes/js/dist/editor.js:59627 wp-includes/js/dist/editor.js:60156
+#: wp-includes/js/dist/editor.js:81547 wp-includes/js/dist/preferences.js:548
+#: wp-includes/js/dist/script-modules/boot/index.js:9914
+#: wp-admin/includes/ms.php:49 wp-admin/theme-install.php:60
+msgid "Back"
+msgstr "Zurück"
 
 #: wp-includes/class-wp-editor.php:1233 wp-includes/script-loader.php:819
 msgid "Insert image"
@@ -13375,10 +13367,6 @@ msgstr "Individuelle Links"
 msgid "Missing Attachment"
 msgstr "Anhang fehlt"
 
-#: wp-includes/media-template.php:676 wp-admin/upload.php:190
-msgid "Attachment Details"
-msgstr "Anhang-Details"
-
 #. translators: %s: Search query.
 #: wp-includes/general-template.php:1443
 msgid "Search Results for &#8220;%s&#8221;"
@@ -13433,24 +13421,6 @@ msgstr "Du bist mit deiner Benutzerrolle leider nicht berechtigt, Beiträge zu e
 msgid "Sorry, you are not allowed to edit posts."
 msgstr "Du bist leider nicht berechtigt, Beiträge zu bearbeiten."
 
-#: wp-includes/class-wp-xmlrpc-server.php:1513
-#: wp-includes/class-wp-xmlrpc-server.php:2001
-#: wp-includes/class-wp-xmlrpc-server.php:4878
-#: wp-includes/class-wp-xmlrpc-server.php:5062
-#: wp-includes/class-wp-xmlrpc-server.php:5309
-#: wp-includes/class-wp-xmlrpc-server.php:5869
-#: wp-includes/class-wp-xmlrpc-server.php:6212
-#: wp-includes/class-wp-xmlrpc-server.php:6610
-#: wp-includes/class-wp-xmlrpc-server.php:6800
-#: wp-includes/class-wp-xmlrpc-server.php:6858
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:589
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:904
-#: wp-admin/includes/ajax-actions.php:2116 wp-admin/includes/media.php:3856
-#: wp-admin/includes/post.php:298 wp-admin/includes/post.php:2096
-#: wp-admin/includes/post.php:2100
-msgid "Sorry, you are not allowed to edit this post."
-msgstr "Du bist leider nicht berechtigt, diesen Beitrag zu bearbeiten."
-
 #: wp-includes/class-wp-xmlrpc-server.php:3672
 #: wp-includes/class-wp-xmlrpc-server.php:3902
 msgid "Sorry, you are not allowed to moderate or edit this comment."
@@ -13468,6 +13438,24 @@ msgstr "Du bist leider nicht berechtigt, eine Kategorie hinzuzufügen."
 #: wp-admin/media-upload.php:20 wp-admin/upload.php:13
 msgid "Sorry, you are not allowed to upload files."
 msgstr "Du bist leider nicht berechtigt, Dateien hochzuladen."
+
+#: wp-includes/class-wp-xmlrpc-server.php:1513
+#: wp-includes/class-wp-xmlrpc-server.php:2001
+#: wp-includes/class-wp-xmlrpc-server.php:4878
+#: wp-includes/class-wp-xmlrpc-server.php:5062
+#: wp-includes/class-wp-xmlrpc-server.php:5309
+#: wp-includes/class-wp-xmlrpc-server.php:5869
+#: wp-includes/class-wp-xmlrpc-server.php:6212
+#: wp-includes/class-wp-xmlrpc-server.php:6610
+#: wp-includes/class-wp-xmlrpc-server.php:6800
+#: wp-includes/class-wp-xmlrpc-server.php:6858
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:589
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:904
+#: wp-admin/includes/ajax-actions.php:2116 wp-admin/includes/media.php:3856
+#: wp-admin/includes/post.php:298 wp-admin/includes/post.php:2096
+#: wp-admin/includes/post.php:2100
+msgid "Sorry, you are not allowed to edit this post."
+msgstr "Du bist leider nicht berechtigt, diesen Beitrag zu bearbeiten."
 
 #: wp-includes/class-wp-xmlrpc-server.php:1899
 #: wp-includes/class-wp-xmlrpc-server.php:5381
@@ -13741,10 +13729,6 @@ msgstr "Datum/Zeit einfügen"
 #: wp-admin/includes/post.php:100
 msgid "Sorry, you are not allowed to create pages as this user."
 msgstr "Du bist mit deiner Benutzerrolle leider nicht berechtigt, Seiten zu erstellen."
-
-#: wp-includes/ms-functions.php:513
-msgid "Username must be at least 4 characters."
-msgstr "Der Benutzername muss aus mindestens 4 Zeichen bestehen."
 
 #: wp-includes/class-wp-xmlrpc-server.php:2171
 #: wp-includes/class-wp-xmlrpc-server.php:2290
@@ -14150,6 +14134,21 @@ msgstr "Du bist leider nicht berechtigt, Benutzer aufzulisten."
 msgid "Sorry, you are not allowed to delete this comment."
 msgstr "Du bist leider nicht berechtigt, diesen Kommentar zu löschen."
 
+#. translators: %s: Support forums URL.
+#: wp-includes/customize/class-wp-customize-themes-section.php:89
+#: wp-includes/rest-api/endpoints/class-wp-rest-pattern-directory-controller.php:142
+#: wp-includes/update.php:253 wp-includes/update.php:479
+#: wp-includes/update.php:765 wp-admin/includes/plugin-install.php:176
+#: wp-admin/includes/plugin-install.php:191
+#: wp-admin/includes/plugin-install.php:206 wp-admin/includes/theme.php:568
+#: wp-admin/includes/theme.php:582 wp-admin/includes/theme.php:597
+#: wp-admin/includes/translation-install.php:80
+#: wp-admin/includes/translation-install.php:94
+#: wp-admin/includes/translation-install.php:106
+#: wp-admin/includes/update.php:152 wp-admin/theme-install.php:63
+msgid "An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href=\"%s\">support forums</a>."
+msgstr "Ein unerwarteter Fehler ist aufgetreten. Es scheint etwas bei WordPress.org oder mit dieser Serverkonfiguration nicht zu stimmen. Sollte das Problem weiter bestehen, nutze bitte die <a href=\"%s\">Support-Foren</a>."
+
 #. translators: Theme author name.
 #: wp-includes/customize/class-wp-customize-theme-control.php:88
 msgctxt "theme author"
@@ -14173,21 +14172,6 @@ msgstr "[%1$s] Aktiviere %2$s"
 #: wp-includes/option.php:2766
 msgid "Site tagline."
 msgstr "Website-Untertitel."
-
-#. translators: %s: Support forums URL.
-#: wp-includes/customize/class-wp-customize-themes-section.php:89
-#: wp-includes/rest-api/endpoints/class-wp-rest-pattern-directory-controller.php:142
-#: wp-includes/update.php:253 wp-includes/update.php:479
-#: wp-includes/update.php:765 wp-admin/includes/plugin-install.php:176
-#: wp-admin/includes/plugin-install.php:191
-#: wp-admin/includes/plugin-install.php:206 wp-admin/includes/theme.php:568
-#: wp-admin/includes/theme.php:582 wp-admin/includes/theme.php:597
-#: wp-admin/includes/translation-install.php:80
-#: wp-admin/includes/translation-install.php:94
-#: wp-admin/includes/translation-install.php:106
-#: wp-admin/includes/update.php:152 wp-admin/theme-install.php:63
-msgid "An unexpected error occurred. Something may be wrong with WordPress.org or this server&#8217;s configuration. If you continue to have problems, please try the <a href=\"%s\">support forums</a>."
-msgstr "Ein unerwarteter Fehler ist aufgetreten. Es scheint etwas bei WordPress.org oder mit dieser Serverkonfiguration nicht zu stimmen. Sollte das Problem weiter bestehen, nutze bitte die <a href=\"%s\">Support-Foren</a>."
 
 #: wp-includes/option.php:2799
 msgid "This address is used for admin purposes, like new user notification."
@@ -14272,11 +14256,6 @@ msgstr "Medien einfügen/bearbeiten"
 msgid "New window"
 msgstr "Neues Fenster"
 
-#: wp-includes/customize/class-wp-customize-media-control.php:242
-#: wp-includes/widgets/class-wp-widget-media-audio.php:38
-msgid "No audio selected"
-msgstr "Keine Audiodatei ausgewählt"
-
 #: wp-includes/class-wp-editor.php:1266
 #: wp-includes/build/routes/font-list/content.js:11182
 #: wp-includes/build/routes/font-list/content.js:11191
@@ -14305,6 +14284,11 @@ msgstr "Keine Audiodatei ausgewählt"
 #: wp-includes/js/dist/format-library.js:5037
 msgid "Link"
 msgstr "Link"
+
+#: wp-includes/customize/class-wp-customize-media-control.php:242
+#: wp-includes/widgets/class-wp-widget-media-audio.php:38
+msgid "No audio selected"
+msgstr "Keine Audiodatei ausgewählt"
 
 #: wp-includes/class-wp-post-type.php:1006
 msgctxt "page"
@@ -14695,24 +14679,6 @@ msgstr "[%1$s] Kommentar: „%2$s“"
 msgid "[%1$s] Please moderate: \"%2$s\""
 msgstr "[%1$s] Bitte moderiere: „%2$s“"
 
-#. translators: New user notification email. 1: User login, 2: User IP address,
-#. 3: URL to Network Settings screen.
-#: wp-includes/ms-functions.php:1564
-msgid ""
-"New User: %1$s\n"
-"Remote IP address: %2$s\n"
-"\n"
-"Disable these notifications: %3$s"
-msgstr ""
-"Neuer Benutzer: %1$s\n"
-"Remote IP-Adresse: %2$s\n"
-"\n"
-"Diese Benachrichtigungen deaktivieren: %3$s"
-
-#: wp-includes/media.php:5233
-msgid "There has been an error cropping your image."
-msgstr "Beim Zuschneiden deines Bildes ist ein Fehler aufgetreten."
-
 #. translators: Default privacy policy heading.
 #: wp-includes/class-wp-editor.php:1239 wp-includes/media.php:5140
 #: wp-includes/media.php:5833 wp-includes/js/dist/block-editor.js:52362
@@ -14730,6 +14696,24 @@ msgstr "Beim Zuschneiden deines Bildes ist ein Fehler aufgetreten."
 #: wp-admin/includes/media.php:2615 wp-admin/menu.php:73 wp-admin/menu.php:411
 msgid "Media"
 msgstr "Medien"
+
+#. translators: New user notification email. 1: User login, 2: User IP address,
+#. 3: URL to Network Settings screen.
+#: wp-includes/ms-functions.php:1564
+msgid ""
+"New User: %1$s\n"
+"Remote IP address: %2$s\n"
+"\n"
+"Disable these notifications: %3$s"
+msgstr ""
+"Neuer Benutzer: %1$s\n"
+"Remote IP-Adresse: %2$s\n"
+"\n"
+"Diese Benachrichtigungen deaktivieren: %3$s"
+
+#: wp-includes/media.php:5233
+msgid "There has been an error cropping your image."
+msgstr "Beim Zuschneiden deines Bildes ist ein Fehler aufgetreten."
 
 #: wp-includes/class-wpdb.php:1683
 msgid "The query only expected one placeholder, but an array of multiple placeholders was sent."
@@ -15288,10 +15272,6 @@ msgstr "Beiträge"
 msgid "Remove image"
 msgstr "Bild entfernen"
 
-#: wp-includes/option.php:2944 wp-includes/js/dist/editor.js:26791
-msgid "Allow link notifications from other blogs (pingbacks and trackbacks) on new articles."
-msgstr "Link-Benachrichtigungen von anderen Blogs (Pingbacks und Trackbacks) zu neuen Beiträgen erlauben."
-
 #: wp-includes/media-template.php:1376 wp-includes/media-template.php:1475
 #: wp-includes/js/dist/block-library.js:6878
 #: wp-includes/js/dist/block-library.js:80404
@@ -15511,10 +15491,6 @@ msgstr "Der Anhang konnte in der Datenbank nicht aktualisiert werden."
 msgid "Could not update comment in the database."
 msgstr "Der Kommentar konnte in der Datenbank nicht aktualisiert werden."
 
-#: wp-includes/media.php:5199
-msgid "Attachment details"
-msgstr "Anhang-Details"
-
 #: wp-includes/comment.php:2822
 msgid "Could not update comment status."
 msgstr "Der Kommentarstatus konnte nicht aktualisiert werden."
@@ -15535,10 +15511,6 @@ msgstr "Bilder hochladen"
 #: wp-includes/media.php:5209
 msgid "Create gallery"
 msgstr "Galerie erstellen"
-
-#: wp-includes/media.php:5219
-msgid "Image details"
-msgstr "Bild-Details"
 
 #: wp-includes/media.php:5221 wp-includes/media.php:5239
 #: wp-includes/media.php:5245
@@ -15585,10 +15557,6 @@ msgstr "Wenn ein Standard-Metawert registriert wird, muss dieser vom angegebenen
 msgid "The \"type\" schema keyword for %s is required."
 msgstr "Das Schema-Keyword „type“ ist für %s erforderlich."
 
-#: wp-includes/class-wp-editor.php:1420
-msgid "To move focus to other buttons use Tab or the arrow keys. To return focus to the editor press Escape or use one of the buttons."
-msgstr "Verwende die Tab-Taste oder die Pfeiltasten, um den Fokus auf andere Buttons zu setzen. Verwende die Escape-Taste oder einen der Buttons, um den Fokus wieder auf den Editor zu setzen."
-
 #. translators: %s: URL to WordPress Updates screen.
 #: wp-includes/customize/class-wp-customize-theme-control.php:130
 #: wp-includes/customize/class-wp-customize-theme-control.php:152
@@ -15610,6 +15578,10 @@ msgstr "Verwende die Tab-Taste oder die Pfeiltasten, um den Fokus auf andere But
 #: wp-admin/update-core.php:716 wp-admin/update-core.php:737
 msgid "<a href=\"%s\">Please update WordPress</a>."
 msgstr "<a href=\"%s\">Bitte aktualisiere WordPress</a>."
+
+#: wp-includes/class-wp-editor.php:1420
+msgid "To move focus to other buttons use Tab or the arrow keys. To return focus to the editor press Escape or use one of the buttons."
+msgstr "Verwende die Tab-Taste oder die Pfeiltasten, um den Fokus auf andere Buttons zu setzen. Verwende die Escape-Taste oder einen der Buttons, um den Fokus wieder auf den Editor zu setzen."
 
 #. translators: 1: Deprecated option key, 2: New option key.
 #: wp-includes/option.php:104 wp-includes/option.php:872
@@ -15649,11 +15621,6 @@ msgstr "%s:"
 #: wp-includes/load.php:268
 msgid "The %s constant is no longer supported."
 msgstr "Die Konstante %s wird nicht mehr unterstützt."
-
-#. translators: 1: Home URL, 2: Admin URL.
-#: wp-includes/ms-functions.php:2270
-msgid "You have been added to this site. Please visit the <a href=\"%1$s\">homepage</a> or <a href=\"%2$s\">log in</a> using your username and password."
-msgstr "Du wurdest zu dieser Website hinzugefügt. Du kannst nun die <a href=\"%1$s\">Homepage</a> besuchen oder dich mit deinem Benutzernamen und Passwort <a href=\"%2$s\">anmelden</a>."
 
 #: wp-includes/class-wp-customize-manager.php:5672
 #: wp-admin/options-reading.php:85
@@ -15728,10 +15695,6 @@ msgstr "Beim Versuch, dich zu dieser Website hinzuzufügen, trat ein Fehler auf.
 #: wp-includes/ms-functions.php:1817
 msgid "[%s] New Site Created"
 msgstr "[%s] Neue Website erstellt"
-
-#: wp-includes/class-wp-xmlrpc-server.php:693
-msgid "Allow link notifications from other blogs (pingbacks and trackbacks) on new posts."
-msgstr "Link-Benachrichtigungen von anderen Blogs (Pingbacks und Trackbacks) zu neuen Beiträgen erlauben."
 
 #. translators: 1: Parameter, 2: Schema titles.
 #: wp-includes/rest-api.php:1980
@@ -16215,14 +16178,6 @@ msgstr "Diese Datei wird nur für die Abwärtskompatibilität mit SimplePie 1.2
 msgid "This file is too big. Files must be less than %s KB in size."
 msgstr "Diese Datei ist zu groß. Dateien müssen kleiner als %s KB sein."
 
-#: wp-includes/deprecated.php:5579
-msgid "Each webfont src must be a non-empty string."
-msgstr "Jede Webfont-SRC muss eine nicht leere Zeichenfolge sein."
-
-#: wp-includes/deprecated.php:5571
-msgid "Webfont src must be a non-empty string or an array of strings."
-msgstr "Die Webfont-SRC muss eine nicht leere Zeichenfolge oder ein Array von Zeichenfolgen sein."
-
 #: wp-includes/deprecated.php:5564
 msgid "Webfont font family must be a non-empty string."
 msgstr "Die Webfont-Schriftfamilie muss eine nicht leere Zeichenfolge sein."
@@ -16677,10 +16632,6 @@ msgstr "Navigation der Vorlagen-Liste"
 msgid "No patterns found."
 msgstr "Es wurden keine Vorlagen gefunden."
 
-#: wp-includes/option.php:2958
-msgid "Allow comments on new posts"
-msgstr "Kommentare bei neuen Beiträgen erlauben"
-
 #: wp-includes/post.php:311
 msgid "Edit Block Pattern"
 msgstr "Block-Vorlage bearbeiten"
@@ -16749,14 +16700,6 @@ msgstr "Die Schriftstärke einer Schrift muss eine korrekt formatierte Zeichenfo
 #: wp-includes/fonts/class-wp-font-face.php:143
 msgid "Font font-family must be a non-empty string."
 msgstr "Die Schriftfamilie einer Schrift muss eine nicht leere Zeichenfolge sein."
-
-#: wp-includes/fonts/class-wp-font-face.php:154
-msgid "Font src must be a non-empty string or an array of strings."
-msgstr "Die SRC einer Schrift muss eine nicht leere Zeichenfolge oder ein Array von Zeichenfolgen sein."
-
-#: wp-includes/fonts/class-wp-font-face.php:166
-msgid "Each font src must be a non-empty string."
-msgstr "Jede SRC einer Schrift muss eine nicht leere Zeichenfolge sein."
 
 #. translators: %s: The "type" key.
 #: wp-includes/functions.php:9237
@@ -17538,20 +17481,6 @@ msgstr "Die Anhang-ID ist ungültig."
 msgid "Invalid post."
 msgstr "Der Beitrag ist ungültig."
 
-#: wp-includes/class-wp-xmlrpc-server.php:3727
-#: wp-includes/class-wp-xmlrpc-server.php:3916
-msgid "Invalid comment status."
-msgstr "Der Kommentarstatus ist ungültig."
-
-#: wp-includes/class-wp-xmlrpc-server.php:3668
-#: wp-includes/class-wp-xmlrpc-server.php:3830
-#: wp-includes/class-wp-xmlrpc-server.php:3898 wp-includes/comment.php:2877
-#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:397
-#: wp-admin/comment.php:81 wp-admin/comment.php:293
-#: wp-admin/edit-comments.php:297
-msgid "Invalid comment ID."
-msgstr "Die Kommentar-ID ist ungültig."
-
 #: wp-includes/class-wp-customize-nav-menus.php:961
 #: wp-includes/class-wp-xmlrpc-server.php:1476
 #: wp-includes/class-wp-xmlrpc-server.php:2060
@@ -17598,6 +17527,20 @@ msgstr "Der Inhaltstyp ist ungültig."
 msgid "Invalid post ID."
 msgstr "Die Beitrags-ID ist ungültig."
 
+#: wp-includes/class-wp-xmlrpc-server.php:3727
+#: wp-includes/class-wp-xmlrpc-server.php:3916
+msgid "Invalid comment status."
+msgstr "Der Kommentarstatus ist ungültig."
+
+#: wp-includes/class-wp-xmlrpc-server.php:3668
+#: wp-includes/class-wp-xmlrpc-server.php:3830
+#: wp-includes/class-wp-xmlrpc-server.php:3898 wp-includes/comment.php:2877
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:397
+#: wp-admin/comment.php:81 wp-admin/comment.php:293
+#: wp-admin/edit-comments.php:297
+msgid "Invalid comment ID."
+msgstr "Die Kommentar-ID ist ungültig."
+
 #: wp-includes/ms-functions.php:1215
 msgid "Invalid activation key."
 msgstr "Der Aktivierungsschlüssel ist ungültig."
@@ -17635,10 +17578,6 @@ msgstr "Der Beitrag wurde privat veröffentlicht."
 msgid "Page published privately."
 msgstr "Die Seite wurde privat veröffentlicht."
 
-#: wp-includes/link-template.php:840
-msgid "Comments Feed"
-msgstr "Kommentar-Feed"
-
 #: wp-includes/class-wp-editor.php:1184
 #: wp-includes/js/dist/block-editor.js:68767
 #: wp-includes/js/dist/customize-widgets.js:1564
@@ -17656,6 +17595,10 @@ msgstr "Kommentar-Feed"
 #: wp-admin/upload.php:91 wp-admin/upload.php:121
 msgid "Undo"
 msgstr "Rückgängig machen"
+
+#: wp-includes/link-template.php:840
+msgid "Comments Feed"
+msgstr "Kommentar-Feed"
 
 #: wp-includes/post.php:544 wp-includes/post.php:545
 msgid "Add Navigation Menu"
@@ -18193,11 +18136,6 @@ msgstr "Der Parameter %s darf nicht leer sein."
 msgid "This content is password-protected. To view it, please enter the password below."
 msgstr "Dieser Inhalt ist passwortgeschützt. Bitte gib unten das Passwort ein, um ihn anzeigen zu können."
 
-#. translators: %s: $useimap
-#: wp-includes/class-wp-phpmailer.php:92
-msgid "Argument %s is deprecated"
-msgstr "Das Argument %s ist veraltet."
-
 #. translators: Note notification email subject. 1: Site title, 2: Post title.
 #: wp-includes/pluggable.php:1918
 msgid "[%1$s] Note: \"%2$s\""
@@ -18234,14 +18172,6 @@ msgstr "Conditional Comments für den Internet Explorer werden von allen unterst
 #: wp-includes/ms-functions.php:574
 msgid "That email address is pending activation and is not available for new registration. If you made a previous attempt with this email address, please check your inbox for an activation email. If left unconfirmed, it will become available in a couple of days."
 msgstr "Diese E-Mail-Adresse muss noch aktiviert werden und steht für neue Registrierungen nicht zur Verfügung. Wenn du bereits einen Versuch mit dieser E-Mail-Adresse unternommen hast, überprüfe bitte deinen Posteingang auf eine Aktivierungs-E-Mail. Wenn diese nicht bestätigt wird, wird sie in einigen Tagen wieder verfügbar sein."
-
-#: wp-includes/class-wpdb.php:2295
-msgid "Unable to retrieve the error message from the database server"
-msgstr "Die Fehlermeldung konnte nicht vom Datenbankserver abgerufen werden."
-
-#: wp-includes/class-wp-phpmailer.php:89
-msgid "Server does not support SMTPUTF8 needed to send to Unicode addresses"
-msgstr "Der Server unterstützt SMTPUTF8 nicht, das zum Senden an Unicode-Adressen erforderlich ist."
 
 #: wp-includes/class-wp-phpmailer.php:90
 msgid "Using simplified address parser is not recommended. Install the PHP IMAP extension for full RFC822 parsing."
@@ -18628,6 +18558,24 @@ msgstr "Es wurden keine Templates gefunden."
 msgid "No templates found in Trash."
 msgstr "Im Papierkorb wurden keine Templates gefunden."
 
+#: wp-includes/functions.php:7637
+msgid "The login page will open in a new tab. After logging in you can close it and return to this page."
+msgstr "Die Anmeldeseite wird sich in einem neuen Tab öffnen. Nach dem Anmelden kannst du den Tab schließen und zu dieser Seite zurückkehren."
+
+#. translators: %s: Number of private posts.
+#: wp-includes/post.php:725
+msgid "Private <span class=\"count\">(%s)</span>"
+msgid_plural "Private <span class=\"count\">(%s)</span>"
+msgstr[0] "Privat <span class=\"count\">(%s)</span>"
+msgstr[1] "Privat <span class=\"count\">(%s)</span>"
+
+#. translators: %s: Number of scheduled posts.
+#: wp-includes/post.php:681
+msgid "Scheduled <span class=\"count\">(%s)</span>"
+msgid_plural "Scheduled <span class=\"count\">(%s)</span>"
+msgstr[0] "Geplant <span class=\"count\">(%s)</span>"
+msgstr[1] "Geplant <span class=\"count\">(%s)</span>"
+
 #. translators: Do not translate LINK, EXPIRES, CAUSE, DETAILS, SITEURL,
 #. PAGEURL, SUPPORT. DEBUG: those are placeholders.
 #: wp-includes/class-wp-recovery-mode-email-service.php:153
@@ -18669,24 +18617,6 @@ msgstr ""
 "###DEBUG###\n"
 "\n"
 "###DETAILS###"
-
-#: wp-includes/functions.php:7637
-msgid "The login page will open in a new tab. After logging in you can close it and return to this page."
-msgstr "Die Anmeldeseite wird sich in einem neuen Tab öffnen. Nach dem Anmelden kannst du den Tab schließen und zu dieser Seite zurückkehren."
-
-#. translators: %s: Number of private posts.
-#: wp-includes/post.php:725
-msgid "Private <span class=\"count\">(%s)</span>"
-msgid_plural "Private <span class=\"count\">(%s)</span>"
-msgstr[0] "Privat <span class=\"count\">(%s)</span>"
-msgstr[1] "Privat <span class=\"count\">(%s)</span>"
-
-#. translators: %s: Number of scheduled posts.
-#: wp-includes/post.php:681
-msgid "Scheduled <span class=\"count\">(%s)</span>"
-msgid_plural "Scheduled <span class=\"count\">(%s)</span>"
-msgstr[0] "Geplant <span class=\"count\">(%s)</span>"
-msgstr[1] "Geplant <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of published posts.
 #: wp-includes/post.php:667
@@ -19825,10 +19755,6 @@ msgstr "Beschriftung …"
 msgid "Tracks (subtitles, captions, descriptions, chapters, or metadata)"
 msgstr "Textspuren (Untertitel, Beschreibungen, Kapitel oder Metadaten)"
 
-#: wp-includes/media-template.php:883
-msgid "Embed Media Player"
-msgstr "Medien-Player einbetten"
-
 #: wp-includes/embed.php:1211
 msgid "Copy and paste this URL into your WordPress site to embed"
 msgstr "Füge diese URL in deine WordPress-Website ein, um den Inhalt einzubetten"
@@ -20907,6 +20833,80 @@ msgstr "Ist sichergestellt, dass der Datenbankserver nicht überlastet ist?"
 msgid "Are you sure the database server is running?"
 msgstr "Ist sichergestellt, dass der Datenbankserver läuft?"
 
+#: wp-includes/ms-functions.php:513
+msgid "Username must be at least 4 characters."
+msgstr "Der Benutzername muss mindestens 4 Zeichen lang sein."
+
+#: wp-includes/media.php:5236
+msgid "Audio details"
+msgstr "Audiodetails"
+
+#: wp-includes/media.php:5242
+msgid "Video details"
+msgstr "Videodetails"
+
+#: wp-includes/media-template.php:676 wp-admin/upload.php:190
+msgid "Attachment Details"
+msgstr "Anhangdetails"
+
+#: wp-includes/media.php:5199
+msgid "Attachment details"
+msgstr "Anhangdetails"
+
+#: wp-includes/media.php:5219
+msgid "Image details"
+msgstr "Bilddetails"
+
+#: wp-includes/option.php:2958
+msgid "Allow comments on new posts"
+msgstr "Kommentare zu neuen Beiträgen zulassen"
+
+#: wp-includes/option.php:2944 wp-includes/js/dist/editor.js:26791
+msgid "Allow link notifications from other blogs (pingbacks and trackbacks) on new articles."
+msgstr "Link-Benachrichtigungen von anderen Blogs (Pingbacks und Trackbacks) zu neuen Beiträgen zulassen."
+
+#: wp-includes/class-wp-xmlrpc-server.php:693
+msgid "Allow link notifications from other blogs (pingbacks and trackbacks) on new posts."
+msgstr "Link-Benachrichtigungen von anderen Blogs (Pingbacks und Trackbacks) zu neuen Beiträgen zulassen."
+
+#: wp-includes/media-template.php:883
+msgid "Embed Media Player"
+msgstr "Medienplayer einbetten"
+
+#. translators: %s: $useimap
+#: wp-includes/class-wp-phpmailer.php:92
+msgid "Argument %s is deprecated"
+msgstr "Das Argument %s ist veraltet"
+
+#: wp-includes/class-wpdb.php:2295
+msgid "Unable to retrieve the error message from the database server"
+msgstr "Die Fehlermeldung konnte nicht vom Datenbankserver abgerufen werden"
+
+#: wp-includes/class-wp-phpmailer.php:89
+msgid "Server does not support SMTPUTF8 needed to send to Unicode addresses"
+msgstr "Der Server unterstützt SMTPUTF8 nicht, das zum Senden an Unicode-Adressen erforderlich ist"
+
+#: wp-includes/fonts/class-wp-font-face.php:154
+msgid "Font src must be a non-empty string or an array of strings."
+msgstr "Die „src“ einer Schrift muss eine nicht leere Zeichenfolge oder ein Array von Zeichenfolgen sein."
+
+#: wp-includes/fonts/class-wp-font-face.php:166
+msgid "Each font src must be a non-empty string."
+msgstr "Jede „src“ einer Schrift muss eine nicht leere Zeichenfolge sein."
+
+#: wp-includes/deprecated.php:5571
+msgid "Webfont src must be a non-empty string or an array of strings."
+msgstr "Die Webfont-Eigenschaft „src“ muss eine nicht leere Zeichenfolge oder ein Array von Zeichenfolgen sein."
+
+#: wp-includes/deprecated.php:5579
+msgid "Each webfont src must be a non-empty string."
+msgstr "Jeder „src“-Wert eines Webfonts muss eine nicht leere Zeichenfolge sein."
+
+#. translators: 1: Home URL, 2: Admin URL.
+#: wp-includes/ms-functions.php:2270
+msgid "You have been added to this site. Please visit the <a href=\"%1$s\">homepage</a> or <a href=\"%2$s\">log in</a> using your username and password."
+msgstr "Du wurdest zu dieser Website hinzugefügt. Du kannst nun die <a href=\"%1$s\">Homepage</a> aufrufen oder dich mit deinem Benutzernamen und Passwort <a href=\"%2$s\">anmelden</a>."
+
 #: wp-includes/class-wp-customize-manager.php:4404
 #: wp-includes/class-wp-editor.php:1181
 #: wp-includes/js/dist/block-editor.js:58481
@@ -21401,11 +21401,6 @@ msgstr "Feedback"
 msgid "Background Color"
 msgstr "Hintergrundfarbe"
 
-#: wp-includes/abilities.php:54 wp-includes/class-wp-customize-manager.php:5181
-#: wp-includes/option.php:2765 wp-admin/options-general.php:95
-msgid "Tagline"
-msgstr "Untertitel"
-
 #. translators: Hidden accessibility text.
 #: wp-includes/class-wp-customize-manager.php:5262
 #: wp-includes/class-wp-customize-widgets.php:805
@@ -21433,6 +21428,11 @@ msgstr "Untertitel"
 #: wp-admin/includes/class-wp-users-list-table.php:487
 msgid "Remove"
 msgstr "Entfernen"
+
+#: wp-includes/abilities.php:54 wp-includes/class-wp-customize-manager.php:5181
+#: wp-includes/option.php:2765 wp-admin/options-general.php:95
+msgid "Tagline"
+msgstr "Untertitel"
 
 #: wp-includes/admin-bar.php:607
 msgid "Network Admin"
@@ -21843,11 +21843,6 @@ msgstr "Du bist leider nicht berechtigt, zu übernehmen."
 #: wp-includes/class-wp-customize-manager.php:4156
 msgid "%s is already customizing this site. Please wait until they are done to try customizing. Your latest changes have been autosaved."
 msgstr "%s arbeitet bereits an der Anpassung dieser Website. Bitte warte, bis das Anpassen abgeschlossen ist. Deine letzten Änderungen wurden automatisch gespeichert."
-
-#. translators: %s: Author's display name.
-#: wp-includes/author-template.php:249
-msgid "Visit %s&#8217;s website"
-msgstr "Website von %s besuchen"
 
 #: wp-includes/class-wp-customize-manager.php:4885
 #: wp-includes/script-loader.php:1315
@@ -22723,10 +22718,6 @@ msgstr "Zeigt ein Archiv für Beitragsschlagwörter an. Dieses Template dient al
 msgid "Displays a post archive when a specific date is visited (e.g., example.com/2023/)."
 msgstr "Zeigt ein Beitragsarchiv an, wenn ein spezifisches Datum angegeben ist (z. B. example.com/2023/)."
 
-#: wp-includes/block-template-utils.php:193
-msgid "Displays a custom taxonomy archive. Like categories and tags, taxonomies have terms which you use to classify things. For example: a taxonomy named \"Art\" can have multiple terms, such as \"Modern\" and \"18th Century.\" This template will serve as a fallback when a more specific template (e.g. Taxonomy: Art) cannot be found."
-msgstr "Zeigt ein Archiv für eine individuelle Taxonomie an. Wie Kategorien und Schlagwörter haben Taxonomien Begriffe, die du benutzt, um Dinge zu klassifizieren. Zum Beispiel: Eine Taxonomie namens „Kunst“ kann mehrere Begriffe beinhalten, wie „Modern“ und „18. Jahrhundert“. Dieses Template wird als Fallback ausgeliefert, wenn kein spezifischeres Template (z. B. Taxonomie: Kunst) gefunden werden kann."
-
 #: wp-includes/block-template-utils.php:157
 msgid "Used as a fallback template for all pages when a more specific template is not defined."
 msgstr "Wird als Fallback-Template für alle Seiten benutzt, wenn kein spezifischeres Template definiert ist."
@@ -22734,6 +22725,10 @@ msgstr "Wird als Fallback-Template für alle Seiten benutzt, wenn kein spezifisc
 #: wp-includes/block-template-utils.php:205
 msgid "Displays when a visitor views the dedicated page that exists for any media attachment."
 msgstr "Wird angezeigt, wenn ein Besucher die zugehörige Seite anzeigt, die für jeden Medienanhang existiert."
+
+#: wp-includes/block-template-utils.php:193
+msgid "Displays a custom taxonomy archive. Like categories and tags, taxonomies have terms which you use to classify things. For example: a taxonomy named \"Art\" can have multiple terms, such as \"Modern\" and \"18th Century.\" This template will serve as a fallback when a more specific template (e.g. Taxonomy: Art) cannot be found."
+msgstr "Zeigt ein Archiv für eine individuelle Taxonomie an. Wie Kategorien und Schlagwörter haben Taxonomien Begriffe, die du benutzt, um Dinge zu klassifizieren. Zum Beispiel: Eine Taxonomie namens „Kunst“ kann mehrere Begriffe beinhalten, wie „Modern“ und „18. Jahrhundert“. Dieses Template wird als Fallback ausgeliefert, wenn kein spezifischeres Template (z. B. Taxonomie: Kunst) gefunden werden kann."
 
 #: wp-includes/block-template-utils.php:217
 msgid "Displays when a visitor views a non-existent page, such as a dead link or a mistyped URL."
@@ -23078,11 +23073,6 @@ msgstr "Block-Metadatensammlungen können nicht als eines der folgenden Verzeich
 msgid "Invalid value."
 msgstr "Der Wert ist ungültig."
 
-#. translators: Hidden accessibility text.
-#: wp-includes/block-template.php:395 wp-includes/deprecated.php:6234
-msgid "Skip to content"
-msgstr "Zum Inhalt springen"
-
 #. translators: Localized Support reference.
 #: wp-includes/admin-bar.php:218
 #: wp-includes/class-wp-fatal-error-handler.php:196
@@ -23106,6 +23096,11 @@ msgstr "Zum Inhalt springen"
 #: wp-admin/includes/update.php:153 wp-admin/theme-install.php:64
 msgid "https://wordpress.org/support/forums/"
 msgstr "https://de.wordpress.org/support/"
+
+#. translators: Hidden accessibility text.
+#: wp-includes/block-template.php:395 wp-includes/deprecated.php:6234
+msgid "Skip to content"
+msgstr "Zum Inhalt springen"
 
 #. translators: 1: Start index of posts, 2: Total number of posts
 #: wp-includes/blocks/query-total.php:47
@@ -25059,6 +25054,11 @@ msgid_plural "Unable to save due to %s invalid settings."
 msgstr[0] "Das Speichern ist aufgrund von %s ungültiger Einstellung nicht möglich."
 msgstr[1] "Das Speichern ist aufgrund von %s ungültigen Einstellungen nicht möglich."
 
+#. translators: %s: Document title from the preview.
+#: wp-includes/class-wp-customize-manager.php:4602
+msgid "Customize: %s"
+msgstr "Anpassen: %s"
+
 #. translators: 1: Login URL, 2: Username, 3: User email address, 4: Lost
 #. password URL.
 #: wp-activate.php:151
@@ -25071,7 +25071,7 @@ msgstr "Dein Konto wurde aktiviert. Du kannst dich nun mit dem gewählten Benutz
 msgid "Your site at %1$s is active. You may now log in to your site using your chosen username of &#8220;%2$s&#8221;. Please check your email inbox at %3$s for your password and login instructions. If you do not receive an email, please check your junk or spam folder. If you still do not receive an email within an hour, you can <a href=\"%4$s\">reset your password</a>."
 msgstr "Deine Website unter %1$s ist aktiviert. Du kannst dich nun mit dem gewählten Benutzernamen &#8222;%2$s&#8220; anmelden. Bitte überprüfe deinen E-Mail-Posteingang unter %3$s auf eine E-Mail mit deinem Passwort und den Anweisungen für die Anmeldung. Falls du keine E-Mail erhalten hast, überprüfe bitte auch deinen Spamordner. Solltest du nicht innerhalb von einer Stunde eine E-Mail erhalten haben, kannst du dein <a href=\"%4$s\">Passwort zurücksetzen</a>."
 
-#. translators: %s: Document title from the preview.
-#: wp-includes/class-wp-customize-manager.php:4602
-msgid "Customize: %s"
-msgstr "Anpassen: %s"
+#. translators: %s: Author's display name.
+#: wp-includes/author-template.php:249
+msgid "Visit %s&#8217;s website"
+msgstr "Website von %s aufrufen"
