@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.1.x package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-29 16:22:34+0000\n"
+"PO-Revision-Date: 2026-12-03 03:29:54+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -8180,6 +8180,15 @@ msgstr ""
 "Das Team von ###SITENAME###\n"
 "###SITEURL###"
 
+#: wp-includes/theme.php:2468
+msgctxt "Theme starter content"
+msgid "This is a page with some basic contact information, such as an address and phone number. You might also try a plugin to add a contact form."
+msgstr "Das ist eine Seite mit einigen grundlegenden Kontaktinformationen, wie Adresse und Telefonnummer. Du kannst auch ein Plugin nutzen, um ein Kontaktformular einzufügen."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-global-styles-controller.php:488
+msgid "Title of the global styles variation."
+msgstr "Der Titel der globalen Stilvariante."
+
 #. translators: Do not translate DESCRIPTION, CONFIRM_URL, SITENAME, SITEURL:
 #. those are placeholders.
 #: wp-includes/user.php:4963
@@ -8337,15 +8346,6 @@ msgstr ""
 "Viele Grüße\n"
 "Das Team von ###SITENAME###\n"
 "###SITEURL###"
-
-#: wp-includes/theme.php:2468
-msgctxt "Theme starter content"
-msgid "This is a page with some basic contact information, such as an address and phone number. You might also try a plugin to add a contact form."
-msgstr "Das ist eine Seite mit einigen grundlegenden Kontaktinformationen, wie Adresse und Telefonnummer. Du kannst auch ein Plugin nutzen, um ein Kontaktformular einzufügen."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-global-styles-controller.php:488
-msgid "Title of the global styles variation."
-msgstr "Der Titel der globalen Stilvariante."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-block-types-controller.php:705
 msgid "The list of scopes where the variation is applicable. When not provided, it assumes all available scopes."
@@ -8796,16 +8796,6 @@ msgstr "Du befindest dich im Archiv der Kategorie %s."
 #: wp-includes/script-loader.php:1329 wp-includes/js/dist/edit-site.js:21743
 msgid "Site Preview"
 msgstr "Website-Vorschau"
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1777
-#: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:959
-#: wp-includes/rest-api/endpoints/class-wp-rest-pattern-directory-controller.php:342
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:3058
-#: wp-includes/rest-api/endpoints/class-wp-rest-revisions-controller.php:945
-#: wp-includes/rest-api/endpoints/class-wp-rest-terms-controller.php:1162
-#: wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php:1597
-msgid "Order sort attribute ascending or descending."
-msgstr "Das Sortierattribut aufsteigend oder absteigend sortieren."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-block-patterns-controller.php:242
 msgid "The pattern viewport width for inserter preview."
@@ -9593,6 +9583,22 @@ msgstr "Ob die automatische Erstellung von Taxonomie-Spalten in der zugehörigen
 msgid "Menus do not support trashing. Set '%s' to delete."
 msgstr "Menüs unterstützen die Papierkorbfunktion nicht. Setze „%s“, um sie zu löschen."
 
+#. translators: %s: Method name.
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:70
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:87
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:104
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:121
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:138
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:155
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:172
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:189
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:206
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:223
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:240
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:258
+msgid "Method '%s' not implemented. Must be overridden in subclass."
+msgstr "Die Methode „%s“ wurde nicht implementiert. Sie muss in der Unterklasse überschrieben werden."
+
 #. translators: %s: register_routes()
 #: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:53
 msgid "Method '%s' must be overridden."
@@ -9617,22 +9623,6 @@ msgstr "Benutzer unterstützen die Papierkorbfunktion nicht. Setze „%s“, um 
 #: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1130
 msgid "The comment does not support trashing. Set '%s' to delete."
 msgstr "Der Kommentar unterstützt die Papierkorbfunktion nicht. Setze „%s“, um ihn zu löschen."
-
-#. translators: %s: Method name.
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:70
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:87
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:104
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:121
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:138
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:155
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:172
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:189
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:206
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:223
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:240
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:258
-msgid "Method '%s' not implemented. Must be overridden in subclass."
-msgstr "Die Methode „%s“ wurde nicht implementiert. Sie muss in der Unterklasse überschrieben werden."
 
 #. translators: %s: force=true
 #: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:1152
@@ -9922,6 +9912,16 @@ msgstr "Der Open-Graph-Bildlink des Elements %1$s oder %2$s der URL."
 #: wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php:90
 msgid "The favicon image link of the %s element from the URL."
 msgstr "Der Favicon-Bildlink des Elements %s der URL."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1777
+#: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:959
+#: wp-includes/rest-api/endpoints/class-wp-rest-pattern-directory-controller.php:342
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:3058
+#: wp-includes/rest-api/endpoints/class-wp-rest-revisions-controller.php:945
+#: wp-includes/rest-api/endpoints/class-wp-rest-terms-controller.php:1162
+#: wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php:1597
+msgid "Order sort attribute ascending or descending."
+msgstr "Nach Sortierattribut aufsteigend oder absteigend sortieren."
 
 #: wp-includes/class-wp-editor.php:1222 wp-includes/script-loader.php:1001
 #: wp-includes/widgets/class-wp-widget-media-image.php:28
@@ -17439,6 +17439,13 @@ msgstr "Die Menü-ID ist ungültig."
 msgid "Invalid term ID."
 msgstr "Die Begriffs-ID ist ungültig."
 
+#: wp-includes/class-wp-xmlrpc-server.php:1559
+#: wp-includes/class-wp-xmlrpc-server.php:5563
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:1403
+#: wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php:650
+msgid "Invalid author ID."
+msgstr "Die Autor-ID ist ungültig."
+
 #: wp-includes/class-wp-tax-query.php:549
 #: wp-includes/class-wp-tax-query.php:556 wp-includes/class-wp-term.php:173
 #: wp-includes/class-wp-xmlrpc-server.php:2155
@@ -17457,13 +17464,6 @@ msgstr "Die Begriffs-ID ist ungültig."
 #: wp-admin/includes/class-wp-terms-list-table.php:57
 msgid "Invalid taxonomy."
 msgstr "Die Taxonomie ist ungültig."
-
-#: wp-includes/class-wp-xmlrpc-server.php:1559
-#: wp-includes/class-wp-xmlrpc-server.php:5563
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:1403
-#: wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php:650
-msgid "Invalid author ID."
-msgstr "Die Autor-ID ist ungültig."
 
 #: wp-includes/class-wp-xmlrpc-server.php:5514
 #: wp-includes/class-wp-xmlrpc-server.php:5886
@@ -18558,24 +18558,6 @@ msgstr "Es wurden keine Templates gefunden."
 msgid "No templates found in Trash."
 msgstr "Im Papierkorb wurden keine Templates gefunden."
 
-#: wp-includes/functions.php:7637
-msgid "The login page will open in a new tab. After logging in you can close it and return to this page."
-msgstr "Die Anmeldeseite wird sich in einem neuen Tab öffnen. Nach dem Anmelden kannst du den Tab schließen und zu dieser Seite zurückkehren."
-
-#. translators: %s: Number of private posts.
-#: wp-includes/post.php:725
-msgid "Private <span class=\"count\">(%s)</span>"
-msgid_plural "Private <span class=\"count\">(%s)</span>"
-msgstr[0] "Privat <span class=\"count\">(%s)</span>"
-msgstr[1] "Privat <span class=\"count\">(%s)</span>"
-
-#. translators: %s: Number of scheduled posts.
-#: wp-includes/post.php:681
-msgid "Scheduled <span class=\"count\">(%s)</span>"
-msgid_plural "Scheduled <span class=\"count\">(%s)</span>"
-msgstr[0] "Geplant <span class=\"count\">(%s)</span>"
-msgstr[1] "Geplant <span class=\"count\">(%s)</span>"
-
 #. translators: Do not translate LINK, EXPIRES, CAUSE, DETAILS, SITEURL,
 #. PAGEURL, SUPPORT. DEBUG: those are placeholders.
 #: wp-includes/class-wp-recovery-mode-email-service.php:153
@@ -18617,6 +18599,24 @@ msgstr ""
 "###DEBUG###\n"
 "\n"
 "###DETAILS###"
+
+#: wp-includes/functions.php:7637
+msgid "The login page will open in a new tab. After logging in you can close it and return to this page."
+msgstr "Die Anmeldeseite wird sich in einem neuen Tab öffnen. Nach dem Anmelden kannst du den Tab schließen und zu dieser Seite zurückkehren."
+
+#. translators: %s: Number of private posts.
+#: wp-includes/post.php:725
+msgid "Private <span class=\"count\">(%s)</span>"
+msgid_plural "Private <span class=\"count\">(%s)</span>"
+msgstr[0] "Privat <span class=\"count\">(%s)</span>"
+msgstr[1] "Privat <span class=\"count\">(%s)</span>"
+
+#. translators: %s: Number of scheduled posts.
+#: wp-includes/post.php:681
+msgid "Scheduled <span class=\"count\">(%s)</span>"
+msgid_plural "Scheduled <span class=\"count\">(%s)</span>"
+msgstr[0] "Geplant <span class=\"count\">(%s)</span>"
+msgstr[1] "Geplant <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of published posts.
 #: wp-includes/post.php:667
@@ -19740,12 +19740,6 @@ msgstr "Linkbeziehung"
 msgid "Link Relationship (XFN)"
 msgstr "Linkbeziehung (XFN)"
 
-#. translators: 1: 'module_dependencies', 2: Script handle, 3: 'in_footer', 4:
-#. 'strategy', 5: 'defer'.
-#: wp-includes/functions.wp-scripts.php:138
-msgid "When the %1$s arg is provided, the \"%2$s\" script must either be printed in the footer (%3$s set to true) or use a deferred loading %4$s (%5$s) so that the import map is printed before the script is evaluated."
-msgstr "Wenn das Argument %1$s angegeben wurde, muss das „%2$s“-Skript entweder im Footer ausgegeben werden (%3$s auf true gesetzt) oder eine verzögerte Lade-%4$s (%5$s) benutzt werden, damit die Import-Map ausgegeben wird, bevor das Skript ausgewertet wird."
-
 #: wp-includes/media-template.php:656
 msgid "Caption&hellip;"
 msgstr "Beschriftung …"
@@ -19807,15 +19801,6 @@ msgstr "Anhangseite verlinken"
 msgid "You are attempting to log out of %s"
 msgstr "Du möchtest dich gerade von der Website %s abmelden"
 
-#. translators: %s: Database field where the error occurred.
-#: wp-includes/class-wpdb.php:2844
-msgid "WordPress database error: Processing the value for the following field failed: %s. The supplied value may be too long or contains invalid data."
-msgstr "WordPress-Datenbankfehler: Das Verarbeiten des Werts für das folgende Feld ist fehlgeschlagen: %s. Der bereitgestellte Wert könnte zu lang sein oder ungültige Daten enthalten."
-
-#: wp-includes/class-wp-recovery-mode-email-service.php:126
-msgid "Error Details"
-msgstr "Fehlerdetails"
-
 #: wp-includes/query.php:165 wp-includes/query.php:191
 #: wp-includes/query.php:217 wp-includes/query.php:246
 #: wp-includes/query.php:275 wp-includes/query.php:304
@@ -19833,6 +19818,15 @@ msgstr "Fehlerdetails"
 #: wp-includes/query.php:902 wp-includes/query.php:926
 msgid "Conditional query tags do not work before the query is run. Before then, they always return false."
 msgstr "Bedingte Abfrage-Tags funktionieren erst, wenn die Abfrage ausgeführt wird. Vorher geben sie immer „false“ zurück."
+
+#. translators: %s: Database field where the error occurred.
+#: wp-includes/class-wpdb.php:2844
+msgid "WordPress database error: Processing the value for the following field failed: %s. The supplied value may be too long or contains invalid data."
+msgstr "WordPress-Datenbankfehler: Das Verarbeiten des Werts für das folgende Feld ist fehlgeschlagen: %s. Der bereitgestellte Wert könnte zu lang sein oder ungültige Daten enthalten."
+
+#: wp-includes/class-wp-recovery-mode-email-service.php:126
+msgid "Error Details"
+msgstr "Fehlerdetails"
 
 #. translators: 1: WP_REST_Response, 2: WP_Error
 #: wp-includes/functions.php:4593
@@ -20373,6 +20367,34 @@ msgstr "[%s] Administrative E-Mail-Adresse des Netzwerks geändert"
 msgid "[%s] Network Admin Email Change Request"
 msgstr "[%s] Änderungsanfrage für die administrative E-Mail-Adresse des Netzwerks"
 
+#. translators: Do not translate OLD_EMAIL, NEW_EMAIL, SITENAME, SITEURL: those
+#. are placeholders.
+#: wp-includes/ms-functions.php:2914
+msgid ""
+"Hi,\n"
+"\n"
+"This notice confirms that the network admin email address was changed on ###SITENAME###.\n"
+"\n"
+"The new network admin email address is ###NEW_EMAIL###.\n"
+"\n"
+"This email has been sent to ###OLD_EMAIL###\n"
+"\n"
+"Regards,\n"
+"All at ###SITENAME###\n"
+"###SITEURL###"
+msgstr ""
+"Hallo,\n"
+"\n"
+"diese Mitteilung bestätigt, dass die administrative E-Mail-Adresse des Netzwerks auf ###SITENAME### geändert wurde.\n"
+"\n"
+"Die neue administrative E-Mail-Adresse des Netzwerks lautet ###NEW_EMAIL###.\n"
+"\n"
+"Diese E-Mail wurde an ###OLD_EMAIL### gesendet.\n"
+"\n"
+"Viele Grüße\n"
+"Das Team von ###SITENAME###\n"
+"###SITEURL###"
+
 #. translators: Do not translate USERNAME, ADMIN_URL, EMAIL, SITENAME, SITEURL:
 #. those are placeholders.
 #: wp-includes/ms-functions.php:2815
@@ -20404,34 +20426,6 @@ msgstr ""
 "Du kannst diese E-Mail ruhig ignorieren und löschen, wenn du das nicht tun möchtest.\n"
 "\n"
 "Diese E-Mail wurde an ###EMAIL### gesendet.\n"
-"\n"
-"Viele Grüße\n"
-"Das Team von ###SITENAME###\n"
-"###SITEURL###"
-
-#. translators: Do not translate OLD_EMAIL, NEW_EMAIL, SITENAME, SITEURL: those
-#. are placeholders.
-#: wp-includes/ms-functions.php:2914
-msgid ""
-"Hi,\n"
-"\n"
-"This notice confirms that the network admin email address was changed on ###SITENAME###.\n"
-"\n"
-"The new network admin email address is ###NEW_EMAIL###.\n"
-"\n"
-"This email has been sent to ###OLD_EMAIL###\n"
-"\n"
-"Regards,\n"
-"All at ###SITENAME###\n"
-"###SITEURL###"
-msgstr ""
-"Hallo,\n"
-"\n"
-"diese Mitteilung bestätigt, dass die administrative E-Mail-Adresse des Netzwerks auf ###SITENAME### geändert wurde.\n"
-"\n"
-"Die neue administrative E-Mail-Adresse des Netzwerks lautet ###NEW_EMAIL###.\n"
-"\n"
-"Diese E-Mail wurde an ###OLD_EMAIL### gesendet.\n"
 "\n"
 "Viele Grüße\n"
 "Das Team von ###SITENAME###\n"
@@ -20585,11 +20579,6 @@ msgstr "Die folgende Absenderadresse schlug fehl: "
 #: wp-includes/rest-api.php:2163
 msgid "%1$s is not one of %2$l."
 msgstr "%1$s ist keines von %2$l."
-
-#: wp-includes/media-template.php:485 wp-includes/media-template.php:735
-#: wp-admin/includes/media.php:3537
-msgid "Original image:"
-msgstr "Ursprüngliches Bild:"
 
 #: wp-includes/class-wp-icons-registry.php:77
 msgid "Icon name must be namespaced in the form \"collection/icon-name\"."
@@ -20906,6 +20895,17 @@ msgstr "Jeder „src“-Wert eines Webfonts muss eine nicht leere Zeichenfolge s
 #: wp-includes/ms-functions.php:2270
 msgid "You have been added to this site. Please visit the <a href=\"%1$s\">homepage</a> or <a href=\"%2$s\">log in</a> using your username and password."
 msgstr "Du wurdest zu dieser Website hinzugefügt. Du kannst nun die <a href=\"%1$s\">Homepage</a> aufrufen oder dich mit deinem Benutzernamen und Passwort <a href=\"%2$s\">anmelden</a>."
+
+#: wp-includes/media-template.php:485 wp-includes/media-template.php:735
+#: wp-admin/includes/media.php:3537
+msgid "Original image:"
+msgstr "Originalbild:"
+
+#. translators: 1: 'module_dependencies', 2: Script handle, 3: 'in_footer', 4:
+#. 'strategy', 5: 'defer'.
+#: wp-includes/functions.wp-scripts.php:138
+msgid "When the %1$s arg is provided, the \"%2$s\" script must either be printed in the footer (%3$s set to true) or use a deferred loading %4$s (%5$s) so that the import map is printed before the script is evaluated."
+msgstr "Wenn das Argument %1$s angegeben wurde, muss das Skript „%2$s“ entweder im Footer ausgegeben werden (%3$s auf „true“ gesetzt) oder eine verzögerte Ladestrategie (%4$s auf %5$s) verwenden, damit die Import-Map ausgegeben wird, bevor das Skript ausgewertet wird."
 
 #: wp-includes/class-wp-customize-manager.php:4404
 #: wp-includes/class-wp-editor.php:1181
@@ -23682,11 +23682,6 @@ msgstr "Die Titelform der Fähigkeitskategorie darf nicht leer sein."
 msgid "Ability categories must be registered on the %1$s action. The ability category %2$s was not registered."
 msgstr "Fähigkeitskategorien müssen bei der Aktion %1$s registriert werden. Die Fähigkeitskategorie %2$s wurde nicht registriert."
 
-#: wp-includes/abilities.php:105 wp-includes/abilities.php:222
-#: wp-includes/abilities.php:309
-msgid "Optional: Limit response to specific fields. If omitted, all fields are returned."
-msgstr "Optional: Begrenze die Antwort auf bestimmte Felder. Andernfalls werden alle Felder zurückgegeben."
-
 #. translators: %s: Property name.
 #: wp-includes/abilities-api/class-wp-ability.php:191
 msgid "Property \"%1$s\" is not a valid property for ability \"%2$s\". Please check the %3$s class for allowed properties."
@@ -24829,10 +24824,6 @@ msgstr "Die Klassifizierung der Laufzeitumgebung der Website."
 msgid "Public-facing name selected by the user."
 msgstr "Vom Benutzer gewählter, öffentlich sichtbarer Name."
 
-#: wp-includes/abilities.php:169
-msgid "Roles assigned to the user, such as administrator, editor, author, contributor, or subscriber."
-msgstr "Dem Benutzer zugewiesene Rollen, wie Administrator, Redakteur, Autor, Mitarbeiter oder Abonnent."
-
 #: wp-includes/abilities.php:164
 msgid "Login identifier for the user. Cannot be changed once set."
 msgstr "Die Anmeldekennung für den Benutzer. Sobald festgelegt, kann sie nicht mehr geändert werden."
@@ -25054,11 +25045,6 @@ msgid_plural "Unable to save due to %s invalid settings."
 msgstr[0] "Das Speichern ist aufgrund von %s ungültiger Einstellung nicht möglich."
 msgstr[1] "Das Speichern ist aufgrund von %s ungültigen Einstellungen nicht möglich."
 
-#. translators: %s: Document title from the preview.
-#: wp-includes/class-wp-customize-manager.php:4602
-msgid "Customize: %s"
-msgstr "Anpassen: %s"
-
 #. translators: 1: Login URL, 2: Username, 3: User email address, 4: Lost
 #. password URL.
 #: wp-activate.php:151
@@ -25071,7 +25057,21 @@ msgstr "Dein Konto wurde aktiviert. Du kannst dich nun mit dem gewählten Benutz
 msgid "Your site at %1$s is active. You may now log in to your site using your chosen username of &#8220;%2$s&#8221;. Please check your email inbox at %3$s for your password and login instructions. If you do not receive an email, please check your junk or spam folder. If you still do not receive an email within an hour, you can <a href=\"%4$s\">reset your password</a>."
 msgstr "Deine Website unter %1$s ist aktiviert. Du kannst dich nun mit dem gewählten Benutzernamen &#8222;%2$s&#8220; anmelden. Bitte überprüfe deinen E-Mail-Posteingang unter %3$s auf eine E-Mail mit deinem Passwort und den Anweisungen für die Anmeldung. Falls du keine E-Mail erhalten hast, überprüfe bitte auch deinen Spamordner. Solltest du nicht innerhalb von einer Stunde eine E-Mail erhalten haben, kannst du dein <a href=\"%4$s\">Passwort zurücksetzen</a>."
 
+#. translators: %s: Document title from the preview.
+#: wp-includes/class-wp-customize-manager.php:4602
+msgid "Customize: %s"
+msgstr "Anpassen: %s"
+
 #. translators: %s: Author's display name.
 #: wp-includes/author-template.php:249
 msgid "Visit %s&#8217;s website"
 msgstr "Website von %s aufrufen"
+
+#: wp-includes/abilities.php:105 wp-includes/abilities.php:222
+#: wp-includes/abilities.php:309
+msgid "Optional: Limit response to specific fields. If omitted, all fields are returned."
+msgstr "Optional: Die Antwort auf bestimmte Felder beschränken. Falls nicht angegeben, werden alle Felder zurückgegeben."
+
+#: wp-includes/abilities.php:169
+msgid "Roles assigned to the user, such as administrator, editor, author, contributor, or subscriber."
+msgstr "Dem Benutzer zugewiesene Rollen, wie „administrator“, „editor“, „author“, „contributor“ oder „subscriber“."

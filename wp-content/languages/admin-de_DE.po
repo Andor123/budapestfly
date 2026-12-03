@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.1.x - Administration package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-29 16:33:13+0000\n"
+"PO-Revision-Date: 2026-12-02 15:47:27+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -673,12 +673,6 @@ msgstr "Datenbank-Aktualisierung erforderlich"
 msgid "Media file attached."
 msgstr "Die Mediendatei wurde verknüpft."
 
-#. translators: Hidden accessibility text.
-#: wp-admin/user-edit.php:1024 wp-admin/js/application-passwords.js:203
-#: wp-admin/js/common.js:1109
-msgid "Dismiss this notice."
-msgstr "Diesen Hinweis verwerfen"
-
 #: wp-admin/upload.php:386
 msgid "<strong>Copy URL</strong> copies the URL for the media file to your clipboard."
 msgstr "<strong>URL kopieren</strong> kopiert die URL der Mediendatei in deine Zwischenablage."
@@ -1113,6 +1107,12 @@ msgstr "Die Rasteransicht der Mediathek erfordert JavaScript. <a href=\"%s\">Zur
 #: wp-admin/user-edit.php:781
 msgid "Did you lose your phone or leave your account logged in at a public computer? You can log out everywhere else, and stay logged in here."
 msgstr "Hast du dein Smartphone verloren oder bist du mit deinem Konto noch an einem öffentlich zugänglichen Computer angemeldet? Du kannst dich überall sonst abmelden und nur hier angemeldet bleiben."
+
+#. translators: Hidden accessibility text.
+#: wp-admin/user-edit.php:1024 wp-admin/js/application-passwords.js:203
+#: wp-admin/js/common.js:1109
+msgid "Dismiss this notice."
+msgstr "Diesen Hinweis verwerfen."
 
 #: wp-admin/maint/repair.php:20
 msgid "WordPress &rsaquo; Database Repair"
@@ -7887,14 +7887,14 @@ msgstr "Vielen Dank, dass du %s genutzt hast. Deine Website wurde gelöscht. Wir
 msgid "Begin by choosing a theme to edit from the dropdown menu and clicking the Select button. A list then appears of the theme&#8217;s template files. Clicking once on any file name causes the file to appear in the large Editor box."
 msgstr "Wähle zunächst ein zu bearbeitendes Theme aus dem Dropdown-Menü aus und klicke auf den Button „Auswählen“. Daraufhin erscheint eine Liste der Template-Dateien des Themes. Durch einmaliges Klicken auf einen Dateinamen wird die Datei in der großen Editor-Ansicht angezeigt."
 
-#: wp-admin/plugins.php:579
-msgid "Most of the time, plugins play nicely with the core of WordPress and with other plugins. Sometimes, though, a plugin&#8217;s code will get in the way of another plugin, causing compatibility issues. If your site starts doing strange things, this may be the problem. Try deactivating all your plugins and re-activating them in various combinations until you isolate which one(s) caused the issue."
-msgstr "Die meisten Plugins funktionieren hervorragend mit WordPress und mit anderen Plugins. Manchmal kann es jedoch vorkommen, dass der Code eines Plugins mit einem anderen Plugin in Konflikt gerät und Kompatibilitätsprobleme verursacht. Wenn deine Website plötzlich seltsam reagiert, könnte das das Problem sein. Deaktiviere alle Plugins und aktiviere sie dann in verschiedenen Kombinationen wieder, bis du herausgefunden hast, welches Plugin das Problem verursacht hat."
-
 #. translators: %s: wp-config.php
 #: wp-admin/maint/repair.php:38
 msgid "To allow use of this page to automatically repair database problems, please add the following line to your %s file. Once this line is added to your config, reload this page."
 msgstr "Um dieser Seite zu erlauben, Datenbank-Probleme automatisch zu reparieren, füge bitte deiner %s-Datei folgende Zeile hinzu. Lade diese Seite danach neu."
+
+#: wp-admin/plugins.php:579
+msgid "Most of the time, plugins play nicely with the core of WordPress and with other plugins. Sometimes, though, a plugin&#8217;s code will get in the way of another plugin, causing compatibility issues. If your site starts doing strange things, this may be the problem. Try deactivating all your plugins and re-activating them in various combinations until you isolate which one(s) caused the issue."
+msgstr "Die meisten Plugins funktionieren hervorragend mit WordPress und mit anderen Plugins. Manchmal kann es jedoch vorkommen, dass der Code eines Plugins mit einem anderen Plugin in Konflikt gerät und Kompatibilitätsprobleme verursacht. Wenn deine Website plötzlich seltsam reagiert, könnte das das Problem sein. Deaktiviere alle Plugins und aktiviere sie dann in verschiedenen Kombinationen wieder, bis du herausgefunden hast, welches Plugin das Problem verursacht hat."
 
 #. translators: %s: Date of plugin deactivation.
 #: wp-admin/includes/class-wp-privacy-policy-content.php:399
@@ -10993,18 +10993,6 @@ msgstr "Aktuelles Vorschaubild"
 msgid "Comment by %s marked as spam."
 msgstr "Der Kommentar von %s wurde als Spam markiert."
 
-#: wp-admin/includes/image-edit.php:178
-msgid "Restore original image"
-msgstr "Ursprüngliches Bild wiederherstellen"
-
-#: wp-admin/includes/image-edit.php:182
-msgid "Discard any changes and restore the original image."
-msgstr "Änderungen verwerfen und ursprüngliches Bild wiederherstellen."
-
-#: wp-admin/includes/image-edit.php:134
-msgid "You can proportionally scale the original image. For best results, scaling should be done before you crop, flip, or rotate. Images can only be scaled down, not up."
-msgstr "Du kannst das ursprüngliche Bild proportional skalieren. Für das beste Ergebnis sollte die Skalierung erfolgen, bevor du das Bild zuschneidest, spiegelst oder drehst. Bilder können nur nach unten, nicht nach oben skaliert werden."
-
 #. translators: %s: Available disk space in MB or GB.
 #: wp-admin/includes/class-wp-site-health.php:1866
 msgid "%s available disk space was detected, update routines can be performed safely."
@@ -11037,6 +11025,11 @@ msgstr "Aufgrund deiner Website-Einstellungen zur <a href=\"%2$s\">Sichtbarkeit 
 msgid "Visual Editor Stylesheet"
 msgstr "Stylesheet für den visuellen Editor"
 
+#. translators: %s: URL to create a new page.
+#: wp-admin/options-reading.php:29
+msgid "You can choose what&#8217;s displayed on the homepage of your site. It can be posts in reverse chronological order (classic blog), or a fixed/static page. To set a static homepage, you first need to create two <a href=\"%s\">Pages</a>. One will become the homepage, and the other will be where your posts are displayed."
+msgstr "Du kannst auswählen, was auf der Homepage deiner Website angezeigt wird: Entweder die letzten Beiträge in umgekehrt chronologischer Sortierung (also ein klassischer Blog) oder eine bestimmte (statische) Seite. Willst du eine statische Seite als Homepage festlegen, so solltest du zwei <a href=\"%s\">Seiten</a> anlegen. Eine wird die Homepage, auf der anderen werden dann die Beiträge angezeigt."
+
 #: wp-admin/options-writing.php:35
 msgid "Post via email settings allow you to send your WordPress installation an email with the content of your post. You must set up a secret email account with POP3 access to use this, and any mail received at this address will be posted, so it&#8217;s a good idea to keep this address very secret."
 msgstr "Die Einstellungen zu „per E-Mail veröffentlichen“ geben dir die Möglichkeit, deine Inhalte per E-Mail zu veröffentlichen. Dazu brauchst du ein geheimes E-Mail-Konto mit POP3-Zugriff. Jede E-Mail, die dort im Postfach landet, wird hier auf deiner Website veröffentlicht. Es empfiehlt sich, diese E-Mail-Adresse geheim zu halten."
@@ -11048,11 +11041,6 @@ msgstr "Hauptseite (keine übergeordnete)"
 #: wp-admin/includes/template.php:1036
 msgid "Choose a file from your computer:"
 msgstr "Wähle eine Datei von deinem Computer aus:"
-
-#. translators: %s: URL to create a new page.
-#: wp-admin/options-reading.php:29
-msgid "You can choose what&#8217;s displayed on the homepage of your site. It can be posts in reverse chronological order (classic blog), or a fixed/static page. To set a static homepage, you first need to create two <a href=\"%s\">Pages</a>. One will become the homepage, and the other will be where your posts are displayed."
-msgstr "Du kannst auswählen, was auf der Homepage deiner Website angezeigt wird: Entweder die letzten Beiträge in umgekehrt chronologischer Sortierung (also ein klassischer Blog) oder eine bestimmte (statische) Seite. Willst du eine statische Seite als Homepage festlegen, so solltest du zwei <a href=\"%s\">Seiten</a> anlegen. Eine wird die Homepage, auf der anderen werden dann die Beiträge angezeigt."
 
 #: wp-admin/includes/file.php:44
 msgid "Video Attachment Template"
@@ -11159,6 +11147,18 @@ msgstr "Hilfe für die Bildskalierung"
 #: wp-admin/includes/file.php:913
 msgid "File upload stopped by extension."
 msgstr "Der Dateiupload wurde von einer Erweiterung gestoppt."
+
+#: wp-admin/includes/image-edit.php:178
+msgid "Restore original image"
+msgstr "Originalbild wiederherstellen"
+
+#: wp-admin/includes/image-edit.php:182
+msgid "Discard any changes and restore the original image."
+msgstr "Änderungen verwerfen und Originalbild wiederherstellen."
+
+#: wp-admin/includes/image-edit.php:134
+msgid "You can proportionally scale the original image. For best results, scaling should be done before you crop, flip, or rotate. Images can only be scaled down, not up."
+msgstr "Du kannst das Originalbild proportional skalieren. Für das beste Ergebnis sollte die Skalierung erfolgen, bevor du das Bild zuschneidest, spiegelst oder drehst. Bilder können nur nach unten, nicht nach oben skaliert werden."
 
 #: wp-admin/includes/class-theme-upgrader.php:82
 msgid "Theme installed successfully."
@@ -16382,11 +16382,6 @@ msgstr "Die PHP-Erweiterung FTP ist nicht verfügbar"
 msgid "Send personal data export confirmation email."
 msgstr "Eine Bestätigungs-E-Mail für den Export personenbezogener Daten senden."
 
-#: wp-admin/includes/class-custom-background.php:337
-#: wp-admin/includes/class-custom-background.php:341
-msgid "Restore Original Image"
-msgstr "Ursprüngliches Bild wiederherstellen"
-
 #. translators: 1: Theme name, 2: Theme version.
 #: wp-admin/includes/class-theme-upgrader.php:87
 msgid "Preparing to install <strong>%1$s %2$s</strong>&#8230;"
@@ -16401,10 +16396,6 @@ msgstr "Damit wird das Header-Bild entfernt. Anschließend sind keine Anpassunge
 #: wp-admin/includes/class-file-upload-upgrader.php:136
 msgid "Please select a file"
 msgstr "Bitte wähle eine Datei aus"
-
-#: wp-admin/edit-form-advanced.php:340
-msgid "For images only, you can click on Edit Image under the thumbnail to expand out an inline image editor with icons for cropping, rotating, or flipping the image as well as for undoing and redoing. The boxes on the right give you more options for scaling the image, for cropping it, and for cropping the thumbnail in a different way than you crop the original image. You can click on Help in those boxes to get more information."
-msgstr "Nur bei Bildern kannst du unter dem Vorschaubild auf „Bild bearbeiten“ klicken, um einen integrierten Bildeditor zu öffnen, der Icons zum Zuschneiden, Drehen oder Spiegeln des Bildes sowie zum Rückgängigmachen und Wiederherstellen enthält. Die Felder auf der rechten Seite bieten dir weitere Optionen zum Skalieren und Zuschneiden des Bildes sowie die Möglichkeit, das Vorschaubild unabhängig vom ursprünglichen Bild zuzuschneiden. Du kannst in diesen Feldern auf Hilfe klicken, um weitere Informationen zu erhalten."
 
 #: wp-admin/edit-form-advanced.php:400 wp-admin/options-discussion.php:16
 msgid "Discussion Settings"
@@ -16431,6 +16422,10 @@ msgstr "Seitenvorschau anzeigen"
 msgid "Title and Post Editor"
 msgstr "Titel und Beitragseditor"
 
+#: wp-admin/edit-form-advanced.php:317
+msgid "Creating a Page is very similar to creating a Post, and the screens can be customized in the same way using drag and drop, the Screen Options tab, and expanding/collapsing boxes as you choose. This screen also has the distraction-free writing space, available in both the Visual and Code modes via the Fullscreen buttons. The Page editor mostly works the same as the Post editor, but there are some Page-specific features in the Page Attributes box."
+msgstr "Eine Seite zu erstellen, ist sehr ähnlich wie das Erstellen eines Beitrags und die Ansicht kann genauso per Drag-and-drop, über den Tab „Ansicht anpassen“ und durch Auf- und Zuklappen der Boxen individuell angepasst werden. Über den Vollbild-Button gelangst du in den ablenkungsfreien Schreibmodus, in dem du sowohl den visuellen als auch den Code-Editor verwenden kannst. Der Seiteneditor funktioniert im Wesentlichen wie der Beitragseditor, aber in der Box Seitenattribute gibt es einige seitenspezifische Einstellungsmöglichkeiten."
+
 #: wp-admin/edit-form-advanced.php:289
 msgid "You can insert media files by clicking the button above the post editor and following the directions. You can align or edit images using the inline formatting toolbar available in Visual mode."
 msgstr "Du kannst Mediendateien einfügen, indem du den Button oberhalb des Beitragseditors anklickst und den Anweisungen folgst. Du kannst Bilder mit Hilfe der Werkzeugleiste für die Inline-Formatierung, die im visuellen Modus verfügbar ist, ausrichten oder bearbeiten."
@@ -16438,10 +16433,6 @@ msgstr "Du kannst Mediendateien einfügen, indem du den Button oberhalb des Beit
 #: wp-admin/edit-form-advanced.php:286
 msgid "<strong>Post editor</strong> &mdash; Enter the text for your post. There are two modes of editing: Visual and Code. Choose the mode by clicking on the appropriate tab."
 msgstr "<strong>Beitragseditor</strong> &ndash; Gib den Text für deinen Beitrag ein. Es gibt zwei Bearbeitungsmodi: Visuell und Code. Durch Anklicken des entsprechenden Tabs kannst du den Modus auswählen."
-
-#: wp-admin/edit-form-advanced.php:317
-msgid "Creating a Page is very similar to creating a Post, and the screens can be customized in the same way using drag and drop, the Screen Options tab, and expanding/collapsing boxes as you choose. This screen also has the distraction-free writing space, available in both the Visual and Code modes via the Fullscreen buttons. The Page editor mostly works the same as the Post editor, but there are some Page-specific features in the Page Attributes box."
-msgstr "Eine Seite zu erstellen, ist sehr ähnlich wie das Erstellen eines Beitrags und die Ansicht kann genauso per Drag-and-drop, über den Tab „Ansicht anpassen“ und durch Auf- und Zuklappen der Boxen individuell angepasst werden. Über den Vollbild-Button gelangst du in den ablenkungsfreien Schreibmodus, in dem du sowohl den visuellen als auch den Code-Editor verwenden kannst. Der Seiteneditor funktioniert im Wesentlichen wie der Beitragseditor, aber in der Box Seitenattribute gibt es einige seitenspezifische Einstellungsmöglichkeiten."
 
 #: wp-admin/contribute.php:91
 msgid "WordPress Core and Block Editor: HTML, CSS, PHP, SQL, JavaScript, and React."
@@ -16461,6 +16452,10 @@ msgstr "Der Blockeditor erfordert JavaScript. Bitte aktiviere JavaScript in dein
 msgid "The block editor requires JavaScript. Please enable JavaScript in your browser settings, or activate the <a href=\"%s\">Classic Editor plugin</a>."
 msgstr "Der Blockeditor erfordert JavaScript. Bitte aktiviere JavaScript in deinen Browser-Einstellungen oder aktiviere das Plugin <a href=\"%s\">Classic Editor</a>."
 
+#: wp-admin/about.php:219
+msgid "A new media editor modal replaces the old inline cropping tool, bringing freeform and aspect-ratio cropping, flip, precise rotation, and metadata editing together in a single streamlined workflow. The familiar Crop button still gets you there, now opening a dedicated space to crop, rotate, and adjust images before publishing."
+msgstr "Ein neuer Medieneditor-Dialog ersetzt das bisherige Inline-Zuschneidewerkzeug und vereint Freiform- und Seitenverhältnis-Zuschnitt, Spiegeln, präzises Drehen und die Bearbeitung von Metadaten in einem einzigen, optimierten Arbeitsablauf. Der vertraute Zuschneiden-Button führt dich weiterhin dorthin und öffnet nun einen eigenen Bereich, in dem du Bilder vor der Veröffentlichung zuschneiden, drehen und anpassen kannst."
+
 #: wp-admin/includes/class-custom-image-header.php:986
 msgid "Image Upload Error"
 msgstr "Fehler beim Bildupload"
@@ -16474,6 +16469,11 @@ msgstr "Dateiuploads"
 msgid "Max simultaneous file uploads"
 msgstr "Maximale Anzahl gleichzeitiger Dateiuploads"
 
-#: wp-admin/about.php:219
-msgid "A new media editor modal replaces the old inline cropping tool, bringing freeform and aspect-ratio cropping, flip, precise rotation, and metadata editing together in a single streamlined workflow. The familiar Crop button still gets you there, now opening a dedicated space to crop, rotate, and adjust images before publishing."
-msgstr "Ein neuer Medieneditor-Dialog ersetzt das bisherige Inline-Zuschneidewerkzeug und vereint Freiform- und Seitenverhältnis-Zuschnitt, Spiegeln, präzises Drehen und die Bearbeitung von Metadaten in einem einzigen, optimierten Arbeitsablauf. Der vertraute Zuschneiden-Button führt dich weiterhin dorthin und öffnet nun einen eigenen Bereich, in dem du Bilder vor der Veröffentlichung zuschneiden, drehen und anpassen kannst."
+#: wp-admin/includes/class-custom-background.php:337
+#: wp-admin/includes/class-custom-background.php:341
+msgid "Restore Original Image"
+msgstr "Originalbild wiederherstellen"
+
+#: wp-admin/edit-form-advanced.php:340
+msgid "For images only, you can click on Edit Image under the thumbnail to expand out an inline image editor with icons for cropping, rotating, or flipping the image as well as for undoing and redoing. The boxes on the right give you more options for scaling the image, for cropping it, and for cropping the thumbnail in a different way than you crop the original image. You can click on Help in those boxes to get more information."
+msgstr "Nur bei Bildern kannst du unter dem Vorschaubild auf „Bild bearbeiten“ klicken, um einen integrierten Bildeditor zu öffnen, der Icons zum Zuschneiden, Drehen oder Spiegeln des Bildes sowie zum Rückgängigmachen und Wiederherstellen enthält. Die Felder auf der rechten Seite bieten dir weitere Optionen zum Skalieren und Zuschneiden des Bildes sowie die Möglichkeit, das Vorschaubild unabhängig vom Originalbild zuzuschneiden. Du kannst in diesen Feldern auf Hilfe klicken, um weitere Informationen zu erhalten."

@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WPForms &#8211; AI Form Builder for WordPress &#8211; Contact Forms, Payment Forms, Survey Form, Quiz &amp; More - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-29 16:29:17+0000\n"
+"PO-Revision-Date: 2026-12-03 00:18:43+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -471,18 +471,6 @@ msgstr "Aktuelle Seite"
 msgid "Last Page"
 msgstr "Letzte Seite"
 
-#: templates/integrations/stripe/emails/stripe-card-testing-alert-body-plain.php:21
-#: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:36
-msgid "WPForms has detected an unusual number of low-amount Stripe payment attempts on your site within a short period of time. This pattern is often associated with card testing — automated probing of stolen card numbers using low-value charges to avoid detection."
-msgstr "WPForms hat auf deiner Website innerhalb kurzer Zeit eine ungewöhnlich hohe Anzahl von Stripe-Zahlungsversuchen mit geringen Beträgen festgestellt. Dieses Muster wird oft mit Kartentests in Verbindung gebracht – also dem automatisierten Ausprobieren gestohlener Kartennummern durch Belastungen mit geringen Beträgen, um nicht entdeckt zu werden."
-
-#. translators: %1$s - formatted threshold amount (e.g. $3.00), %2$s -
-#. human-readable block duration (e.g. "5 mins", "1 hour").
-#: templates/integrations/stripe/emails/stripe-card-testing-alert-body-plain.php:25
-#: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:42
-msgid "As a precaution, WPForms has temporarily blocked all Stripe payments with an amount at or below %1$s for the next %2$s. Payments above this threshold continue to process normally. The block will lift automatically."
-msgstr "Als Vorsichtsmaßnahme hat WPForms vorübergehend alle Stripe-Zahlungen mit einem Betrag von %1$s oder weniger für die nächsten %2$s gesperrt. Zahlungen, die diesen Schwellenwert überschreiten, werden weiterhin wie gewohnt abgewickelt. Die Sperre wird automatisch aufgehoben."
-
 #: templates/integrations/stripe/emails/stripe-card-testing-alert-body-plain.php:31
 msgid "Recommended Action: Enable the \"Minimum Price\" option on any Payment Single Item fields used in your forms to make low-amount card testing unprofitable for attackers."
 msgstr "Empfohlene Maßnahme: Aktiviere die Option „Mindestpreis“ in allen Feldern für Einzelzahlungen in deinen Formularen, damit sich Kartentests mit geringen Beträgen für Angreifer nicht lohnen."
@@ -498,6 +486,18 @@ msgstr "Überprüfe deine Formulare:"
 #: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:34
 msgid "Possible card testing detected"
 msgstr "Möglicher Kartentest erkannt"
+
+#: templates/integrations/stripe/emails/stripe-card-testing-alert-body-plain.php:21
+#: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:36
+msgid "WPForms has detected an unusual number of low-amount Stripe payment attempts on your site within a short period of time. This pattern is often associated with card testing — automated probing of stolen card numbers using low-value charges to avoid detection."
+msgstr "WPForms hat auf deiner Website innerhalb kurzer Zeit eine ungewöhnlich hohe Anzahl von Stripe-Zahlungsversuchen mit geringen Beträgen festgestellt. Dieses Muster wird oft mit Kartentests in Verbindung gebracht – also dem automatisierten Ausprobieren gestohlener Kartennummern durch Belastungen mit geringen Beträgen, um nicht entdeckt zu werden."
+
+#. translators: %1$s - formatted threshold amount (e.g. $3.00), %2$s -
+#. human-readable block duration (e.g. "5 mins", "1 hour").
+#: templates/integrations/stripe/emails/stripe-card-testing-alert-body-plain.php:25
+#: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:42
+msgid "As a precaution, WPForms has temporarily blocked all Stripe payments with an amount at or below %1$s for the next %2$s. Payments above this threshold continue to process normally. The block will lift automatically."
+msgstr "Als Vorsichtsmaßnahme hat WPForms vorübergehend alle Stripe-Zahlungen mit einem Betrag von %1$s oder weniger für die nächsten %2$s gesperrt. Zahlungen, die diesen Schwellenwert überschreiten, werden weiterhin wie gewohnt abgewickelt. Die Sperre wird automatisch aufgehoben."
 
 #: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:49
 msgid "Recommended action:"
@@ -1205,11 +1205,6 @@ msgstr "Die Beschreibung des Formulars."
 msgid "The submit button label."
 msgstr "Die Beschriftung des „Senden“-Buttons."
 
-#: src/Integrations/AI/Admin/Chat/Chat.php:438
-#: src/Integrations/AiMcp/AiMcp.php:208 src/Lite/SetupWizard/Screen.php:201
-msgid "Something went wrong. Please try again."
-msgstr "Etwas ist schief gelaufen. Bitte versuche es noch einmal."
-
 #: src/Integrations/AiMcp/AiMcp.php:207
 msgid "Saved"
 msgstr "Gespeichert"
@@ -1326,6 +1321,11 @@ msgstr "Was WPForms alles mit KI machen kann"
 #: templates/admin/tools/ai-mcp.php:216
 msgid "View Abilities API Documentation"
 msgstr "API-Dokumentation zu „View Abilities“ anzeigen"
+
+#: src/Integrations/AI/Admin/Chat/Chat.php:438
+#: src/Integrations/AiMcp/AiMcp.php:208 src/Lite/SetupWizard/Screen.php:201
+msgid "Something went wrong. Please try again."
+msgstr "Ein Fehler ist aufgetreten. Bitte versuche es erneut."
 
 #: src/Integrations/Stripe/Stripe.php:111
 #: templates/admin/dashboard/widgets/payments-connect.php:56
@@ -1803,6 +1803,10 @@ msgstr "Automatisierte Exporte planen"
 msgid "Re-import Into Any WPForms Form"
 msgstr "Erneut in ein beliebiges WPForms-Formular importieren"
 
+#: src/Admin/Education/Admin/Tools/ExportEntries.php:94
+msgid "Need to back up your form data, share it with your team, or move entries to another form? WPForms Pro lets you export entries from any form as a CSV or XLSX file. Choose which fields to include, filter by date range, and download a clean file ready for spreadsheets, CRMs, or re-importing into WPForms."
+msgstr "Möchtest du deine Formulardaten sichern, sie mit deinem Team teilen oder Einträge in ein anderes Formular übertragen? Mit WPForms Pro kannst du Einträge aus jedem Formular als CSV- oder XLSX-Datei exportieren. Wähle aus, welche Felder du einbeziehen möchtest, nutze den Filter nach Datumsbereich und lade eine übersichtliche Datei herunter, die du direkt in Tabellenkalkulationen, CRMs oder wieder in WPForms importieren kannst."
+
 #: src/Admin/Education/Admin/Tools/ExportEntries.php:106
 msgid "Full Control Over Your Data"
 msgstr "Volle Kontrolle über deine Daten"
@@ -1811,10 +1815,6 @@ msgstr "Volle Kontrolle über deine Daten"
 #: src/Admin/Education/Admin/Tools/ImportEntries.php:83
 msgid "Import Entries"
 msgstr "Import-Einträge"
-
-#: src/Admin/Education/Admin/Tools/ExportEntries.php:94
-msgid "Need to back up your form data, share it with your team, or move entries to another form? WPForms Pro lets you export entries from any form as a CSV or XLSX file. Choose which fields to include, filter by date range, and download a clean file ready for spreadsheets, CRMs, or re-importing into WPForms."
-msgstr "Möchtest du deine Formulardaten sichern, sie mit deinem Team teilen oder Einträge in ein anderes Formular übertragen? Mit WPForms Pro kannst du Einträge aus jedem Formular als CSV- oder XLSX-Datei exportieren. Wähle aus, welche Felder du einbeziehen möchtest, nutze den Filter nach Datumsbereich und lade eine übersichtliche Datei herunter, die du direkt in Tabellenkalkulationen, CRMs oder wieder in WPForms importieren kannst."
 
 #: src/Admin/Education/Admin/Tools/ImportEntries.php:88
 msgid "Seamless Migration From Other Plugins"
@@ -3784,14 +3784,14 @@ msgstr "Robuste Sicherheitsmechanismen"
 msgid "Tired of manually exporting and deleting entries? Wish you could schedule these actions for optimal efficiency?"
 msgstr "Bist du es leid, Einträge manuell zu exportieren und zu löschen? Wünschst du dir, diese Aktionen möglichst effizient planen zu können?"
 
-#: src/Admin/Education/Admin/Tools/EntryAutomation.php:87
-msgid "Powerful Automation Features"
-msgstr "Leistungsstarke Automatisierungsfunktionen"
-
 #. translators: %1$s - WPForms.com Upgrade page URL.
 #: src/Admin/Education/Admin/Tools/EntryAutomation.php:74
 msgid "Entry Automation introduces powerful, automated task chaining, allowing you to seamlessly schedule exports and deletions, ensuring your data is managed precisely how you need it. Chain multiple tasks together for complex workflows – export to CSV, then automatically delete after a specified period, for example. We've built robust failsafes to guarantee data integrity, so you can automate with confidence, knowing your valuable entries are always protected. Take back your time and let our addon handle the heavy lifting, keeping your WPForms data organized and secure, automatically."
 msgstr "Automatisierung von Einträgen führt eine leistungsstarke, automatisierte Aufgabenverkettung ein, die dir ermöglicht, Exporte und Löschungen nahtlos zu planen und sicherzustellen, dass deine Daten genau nach deinen Bedürfnissen verwaltet werden. Für komplexe Workflows kannst du mehrere Aufgaben miteinander verkette – zum Beispiel den Export in eine CSV-Datei und das automatische Löschen nach einem bestimmten Zeitraum. Wir haben robuste Sicherheitsmechanismen eingebaut, um die Datenintegrität zu gewährleisten. So kannst du beruhigt automatisieren und weißt, dass deine wertvollen Einträge immer geschützt sind. Hol dir deine Zeit zurück und überlasse es unserem Add-on, deine WPForms-Daten automatisch zu organisieren und zu sichern."
+
+#: src/Admin/Education/Admin/Tools/EntryAutomation.php:87
+msgid "Powerful Automation Features"
+msgstr "Leistungsstarke Automatisierungsfunktionen"
 
 #: templates/integrations/stripe/builder/custom-metadata.php:65
 msgid "Customer"
@@ -4120,14 +4120,14 @@ msgstr "Abonnement-Zahlung über Square gestoppt"
 msgid "Square payment stopped"
 msgstr "Square-Zahlung gestoppt"
 
+#: src/Integrations/Stripe/Admin/Builder/Enqueues.php:51
+msgid "When recurring subscription payments are enabled, the Customer Email is required."
+msgstr "Wenn wiederkehrende Abonnement-Zahlungen aktiviert sind, ist die E-Mail-Adresse des Kunden erforderlich."
+
 #. translators: %s - WPForms.com URL for Square webhooks documentation.
 #: src/Integrations/Square/WebhooksHealthCheck.php:204
 msgid "Looks like you have a problem with your webhooks configuration. Please check and confirm that you've configured the WPForms webhooks in your Square account. This notice will disappear automatically when a new Square request comes in. See our <a href=\"%1$s\" rel=\"nofollow noopener\" target=\"_blank\">documentation</a> for more information."
 msgstr "Du scheinst ein Problem mit der Konfiguration deiner Webhooks zu haben. Bitte überprüfe und bestätige, dass du die WPForms-Webhooks in deinem Square-Konto konfiguriert hast. Dieser Hinweis verschwindet automatisch, wenn eine neue Square-Anfrage eingeht. In unserer <a href=\"%1$s\" rel=\"nofollow noopener\" target=\"_blank\">Dokumentation</a> findest du weitere Informationen."
-
-#: src/Integrations/Stripe/Admin/Builder/Enqueues.php:51
-msgid "When recurring subscription payments are enabled, the Customer Email is required."
-msgstr "Wenn wiederkehrende Abonnement-Zahlungen aktiviert sind, ist die E-Mail-Adresse des Kunden erforderlich."
 
 #: src/Integrations/Stripe/Admin/Builder/Enqueues.php:56
 msgid "Please go to the <a href=\"#\" class=\"wpforms-stripe-settings-redirect\">Stripe payment settings</a> and fill out the required field(s)."
@@ -4437,6 +4437,11 @@ msgstr "Bei der Aktualisierung der Token ist ein Fehler aufgetreten."
 msgid "Personal Access Token"
 msgstr "Persönliches Zugangs-Token"
 
+#. translators: %s - the Square developer dashboard URL.
+#: src/Integrations/Square/Admin/Settings.php:127
+msgid "<p>To receive events, create a webhook route by providing your Personal Access Token, which you can find after registering an app on the <a href=\"%1$s\" target=\"_blank\">Square Developer Dashboard</a>. You can also set it up manually in the Advanced section.</p><p>See <a href=\"%2$s\" target=\"_blank\">our documentation</a> for details.</p>"
+msgstr "<p>Um Ereignisse zu empfangen, erstellst du eine Webhook-Route, indem du dein persönliches Zugangs-Token angibst, das du nach der Registrierung einer App im <a href=\"%1$s\" target=\"_blank\">Square Developer Dashboard</a> finden kannst. Du kannst sie auch manuell im Bereich „Erweitert“ einrichten.</p><p>Weitere Informationen findest du in <a href=\"%2$s\" target=\"_blank\">unserer Dokumentation</a>.</p>"
+
 #: src/Integrations/Square/Admin/Settings.php:141
 msgid "Personal Access Token is required to proceed."
 msgstr "Um fortzufahren, ist ein persönliches Zugangs-Token erforderlich."
@@ -4468,11 +4473,6 @@ msgstr "Verbunden mit Square im <strong>%s</strong>-Modus."
 #: src/Integrations/Square/Admin/Settings.php:383
 msgid "Connected to Square as <em>%1$s</em> in <strong>%2$s</strong> mode."
 msgstr "Verbunden mit Square als <em>%1$s</em> im <strong>%2$s</strong>-Modus."
-
-#. translators: %s - the Square developer dashboard URL.
-#: src/Integrations/Square/Admin/Settings.php:127
-msgid "<p>To receive events, create a webhook route by providing your Personal Access Token, which you can find after registering an app on the <a href=\"%1$s\" target=\"_blank\">Square Developer Dashboard</a>. You can also set it up manually in the Advanced section.</p><p>See <a href=\"%2$s\" target=\"_blank\">our documentation</a> for details.</p>"
-msgstr "<p>Um Ereignisse zu empfangen, erstellst du eine Webhook-Route, indem du dein persönliches Zugangs-Token angibst, das du nach der Registrierung einer App im <a href=\"%1$s\" target=\"_blank\">Square Developer Dashboard</a> finden kannst. Du kannst sie auch manuell im Bereich „Erweitert“ einrichten.</p><p>Weitere Informationen findest du in <a href=\"%2$s\" target=\"_blank\">unserer Dokumentation</a>.</p>"
 
 #. translators: %s - WPForms.com Square documentation article URL.
 #: src/Integrations/Square/Admin/Settings.php:409
@@ -9504,7 +9504,7 @@ msgstr "Aktiviere diese Option, um modernes Markup zu verwenden, das die Zugäng
 #: src/Admin/Education/Builder/Ranking.php:85
 #: templates/education/admin/edit-post/classic-notice.php:27
 msgid "Dismiss this notice."
-msgstr "Diesen Hinweis verwerfen"
+msgstr "Diesen Hinweis verwerfen."
 
 #: includes/admin/class-about.php:1123
 msgid "Top-rated WordPress donation and fundraising plugin. Over 10,000+ non-profit organizations and website owners use Charitable to create fundraising campaigns and raise more money online."
