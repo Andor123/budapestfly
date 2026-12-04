@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WPForms &#8211; AI Form Builder for WordPress &#8211; Contact Forms, Payment Forms, Survey Form, Quiz &amp; More - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-29 23:42:05+0000\n"
+"PO-Revision-Date: 2026-12-03 20:51:31+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -10,6 +10,18 @@ msgstr ""
 "X-Generator: GlotPress/4.1.0\n"
 "Language: en_GB\n"
 "Project-Id-Version: Plugins - WPForms &#8211; AI Form Builder for WordPress &#8211; Contact Forms, Payment Forms, Survey Form, Quiz &amp; More - Stable (latest release)\n"
+
+#. translators: %1$s - REST route that lists the abilities, %2$s - REST route
+#. that runs an ability.
+#: src/Integrations/Abilities/RestRouteHint.php:141
+msgid "No WPForms REST route matches this request. WPForms data is served through the Abilities API: list the available abilities with %1$s, then run one at %2$s."
+msgstr "No WPForms REST route matches this request. WPForms data is served through the Abilities API: list the available abilities with %1$s, then run one at %2$s."
+
+#. translators: %1$s - name of the setting, %2$s - URL of the WPForms → Tools
+#. → AI MCP admin page.
+#: src/Integrations/Abilities/Abilities.php:607
+msgid "Form write abilities are disabled. To enable them, go to WPForms → Tools → AI MCP and turn on \"%1$s\": %2$s"
+msgstr "Form write abilities are disabled. To enable them, go to WPForms → Tools → AI MCP and turn on \"%1$s\": %2$s"
 
 #: templates/integrations/drip/builder/subscriber-subscribe.php:126
 msgid "Comma-separated list of tags is accepted."
@@ -2732,6 +2744,7 @@ msgstr "Supported AI clients"
 msgid "Your site is configured to disallow plugin installation from the dashboard."
 msgstr "Your site is configured to disallow plugin installation from the dashboard."
 
+#: src/Integrations/Abilities/Abilities.php:608
 #: templates/admin/tools/ai-mcp.php:167
 msgid "Enable MCP Write Access"
 msgstr "Enable MCP Write Access"
@@ -2817,7 +2830,7 @@ msgstr "Create a brand new form using plain English"
 msgid "Connect With PayPal"
 msgstr "Connect With PayPal"
 
-#: src/Integrations/AiMcp/AiMcp.php:293
+#: src/Integrations/AiMcp/AiMcp.php:310
 msgid "You do not have permission to change this setting."
 msgstr "You do not have permission to change this setting."
 
@@ -2865,58 +2878,54 @@ msgstr "Could not create the form."
 msgid "A form title is required."
 msgstr "A form title is required."
 
-#: src/Integrations/Abilities/Abilities.php:930
+#: src/Integrations/Abilities/Abilities.php:941
 msgid "Update properties of an existing field. Call describe-editing-schema for supported properties."
 msgstr "Update properties of an existing field. Call describe-editing-schema for supported properties."
 
-#: src/Integrations/Abilities/Abilities.php:929
+#: src/Integrations/Abilities/Abilities.php:940
 msgid "Update Field"
 msgstr "Update Field"
 
-#: src/Integrations/Abilities/Abilities.php:878
+#: src/Integrations/Abilities/Abilities.php:889
 msgid "Add a new field to a form. Call describe-editing-schema for supported types and properties."
 msgstr "Add a new field to a form. Call describe-editing-schema for supported types and properties."
 
-#: src/Integrations/Abilities/Abilities.php:877
+#: src/Integrations/Abilities/Abilities.php:888
 msgid "Add Field"
 msgstr "Add Field"
 
-#: src/Integrations/Abilities/Abilities.php:831
+#: src/Integrations/Abilities/Abilities.php:842
 msgid "Update safe form settings (title, description, submit button text)."
 msgstr "Update safe form settings (title, description, submit button text)."
 
-#: src/Integrations/Abilities/Abilities.php:830
+#: src/Integrations/Abilities/Abilities.php:841
 msgid "Update Form Settings"
 msgstr "Update Form Settings"
 
-#: src/Integrations/Abilities/Abilities.php:799
+#: src/Integrations/Abilities/Abilities.php:810
 msgid "Optional initial settings."
 msgstr "Optional initial settings."
 
-#: src/Integrations/Abilities/Abilities.php:794
+#: src/Integrations/Abilities/Abilities.php:805
 msgid "Optional initial fields."
 msgstr "Optional initial fields."
 
-#: src/Integrations/Abilities/Abilities.php:790
+#: src/Integrations/Abilities/Abilities.php:801
 #: src/Integrations/Abilities/SettingsRegistry.php:24
 msgid "The form title."
 msgstr "The form title."
 
-#: src/Integrations/Abilities/Abilities.php:781
+#: src/Integrations/Abilities/Abilities.php:792
 msgid "Create a new WPForms form with an optional set of fields and settings."
 msgstr "Create a new WPForms form with an optional set of fields and settings."
 
-#: src/Integrations/Abilities/Abilities.php:737
+#: src/Integrations/Abilities/Abilities.php:748
 msgid "Describe which field types, field properties and form settings can be created or edited."
 msgstr "Describe which field types, field properties and form settings can be created or edited."
 
-#: src/Integrations/Abilities/Abilities.php:736
+#: src/Integrations/Abilities/Abilities.php:747
 msgid "Describe Editing Schema"
 msgstr "Describe Editing Schema"
-
-#: src/Integrations/Abilities/Abilities.php:602
-msgid "Form write abilities are disabled."
-msgstr "Form write abilities are disabled."
 
 #: includes/admin/builder/panels/class-settings.php:427
 #: src/Admin/Tools/Views/AiMcp.php:43
@@ -4485,7 +4494,7 @@ msgid "Form not found."
 msgstr "Form not found."
 
 #: src/Integrations/Abilities/Abilities.php:372
-#: src/Integrations/Abilities/Abilities.php:680
+#: src/Integrations/Abilities/Abilities.php:691
 msgid "Invalid form ID."
 msgstr "Invalid form ID."
 
@@ -11637,7 +11646,7 @@ msgid "Choose a template to speed up the process of creating your form. You can 
 msgstr "Choose a template to speed up the process of creating your form. You can also start with a <a href=\"#\" class=\"wpforms-trigger-blank\">blank form</a> or <a href=\"%1$s\" target=\"_blank\" rel=\"noopener noreferrer\">create your own</a>. <br>Have a suggestion for a new template? <a href=\"%2$s\" target=\"_blank\" rel=\"noopener noreferrer\">We’d love to hear it</a>!"
 
 #: src/Admin/Forms/UserTemplates.php:333 src/Admin/Traits/FormTemplates.php:499
-#: src/Integrations/Abilities/Abilities.php:780
+#: src/Integrations/Abilities/Abilities.php:791
 msgid "Create Form"
 msgstr "Create Form"
 
@@ -18889,7 +18898,7 @@ msgstr "Add New Connection"
 
 #: src/Admin/Builder/Ajax/PanelLoader.php:64 src/Admin/Education/Core.php:105
 #: src/Admin/Forms/Ajax/Columns.php:64
-#: src/Integrations/Abilities/Abilities.php:635
+#: src/Integrations/Abilities/Abilities.php:646
 #: src/Integrations/ConstantContact/V3/Auth.php:78
 #: src/Integrations/ConstantContact/V3/Migration/Migration.php:268
 #: src/Providers/Provider/Settings/FormBuilder.php:320
