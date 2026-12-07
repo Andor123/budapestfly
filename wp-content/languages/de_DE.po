@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.1.x package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-03 03:29:54+0000\n"
+"PO-Revision-Date: 2026-12-05 19:42:34+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -3317,11 +3317,6 @@ msgstr "Das Erstellen eines Kommentars erfordert einen gültigen Autorennamen un
 msgid "Query parameter not permitted: %s"
 msgstr "Abfrage-Parameter nicht erlaubt: %s"
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1949
-#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2144
-msgid "Content hash did not match expected."
-msgstr "Der Inhalts-Hashwert war nicht wie erwartet."
-
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1910
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2130
 msgid "No data supplied."
@@ -3369,10 +3364,6 @@ msgstr "Ergebnissatz auf Kommentare begrenzen, denen ein bestimmter Status zugew
 #: wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php:1582
 msgid "Limit result set to specific IDs."
 msgstr "Ergebnissatz auf bestimmte IDs begrenzen."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1725
-msgid "Limit result set to comments assigned to specific user IDs. Requires authorization."
-msgstr "Ergebnissatz auf Kommentare begrenzen, denen bestimmte Benutzer-IDs zugewiesen sind. Erfordert eine Autorisierung."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:3127
 msgid "Limit result set to posts assigned one or more statuses."
@@ -4596,10 +4587,6 @@ msgstr "Ob eine Standard-Benutzeroberfläche für die Verwaltung dieser Taxonomi
 msgid "Whether to make the taxonomy available for selection in navigation menus."
 msgstr "Ob die Taxonomie in den Navigationsmenüs zur Auswahl angeboten werden soll."
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-taxonomies-controller.php:432
-msgid "Whether to show the taxonomy in the quick/bulk edit panel."
-msgstr "Ob die Taxonomie im Schnell-/Stapel-Bearbeitungsfenster angezeigt werden soll."
-
 #: wp-login.php:1246
 msgid "Missing confirm key."
 msgstr "Fehlender Bestätigungsschlüssel."
@@ -4989,10 +4976,6 @@ msgstr "Die XML-Sitemap wird von WordPress generiert, um deinen Inhalt besser f�
 #: wp-includes/sitemaps/class-wp-sitemaps-stylesheet.php:162
 msgid "XML Sitemap"
 msgstr "XML-Sitemap"
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1161
-msgid "The image was not edited. Edit the image before applying the changes."
-msgstr "Das Bild wurde nicht bearbeitet. Bearbeite das Bild, bevor du die Änderungen speicherst."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1102
 msgid "Unable to get meta information for file."
@@ -5482,10 +5465,6 @@ msgstr "Ergebnissatz auf Elemente beschränken, denen bestimmte Begriffe in der 
 #: wp-includes/rest-api/endpoints/class-wp-rest-block-directory-controller.php:311
 msgid "Limit result set to blocks matching the search term."
 msgstr "Ergebnissatz auf Blöcke beschränken, die mit dem Suchbegriff übereinstimmen."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:3337
-msgid "Perform an advanced term query."
-msgstr "Führe eine erweiterte Begriffsabfrage durch."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2354
 msgid "Crop type."
@@ -7630,10 +7609,6 @@ msgstr "Die Fähigkeitskategorie wurde nicht gefunden."
 msgid "Abilities that perform destructive actions require DELETE method."
 msgstr "Fähigkeiten, die destruktive Aktionen ausführen, erfordern die DELETE-Methode."
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-run-controller.php:122
-msgid "Abilities that perform updates require POST method."
-msgstr "Fähigkeiten, die Updates ausführen, erfordern die POST-Methode."
-
 #: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:275
 msgid "Ability category this ability belongs to."
 msgstr "Die Fähigkeitskategorie, zu der diese Fähigkeit gehört."
@@ -7731,11 +7706,6 @@ msgstr "Den Ergebnissatz auf Begriffe begrenzen, die einem bestimmten übergeord
 msgctxt "Theme starter content"
 msgid "Home"
 msgstr "Start"
-
-#: wp-includes/theme.php:2457
-msgctxt "Theme starter content"
-msgid "About"
-msgstr "Impressum"
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-search-controller.php:269
 msgid "URL to the object."
@@ -8180,15 +8150,6 @@ msgstr ""
 "Das Team von ###SITENAME###\n"
 "###SITEURL###"
 
-#: wp-includes/theme.php:2468
-msgctxt "Theme starter content"
-msgid "This is a page with some basic contact information, such as an address and phone number. You might also try a plugin to add a contact form."
-msgstr "Das ist eine Seite mit einigen grundlegenden Kontaktinformationen, wie Adresse und Telefonnummer. Du kannst auch ein Plugin nutzen, um ein Kontaktformular einzufügen."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-global-styles-controller.php:488
-msgid "Title of the global styles variation."
-msgstr "Der Titel der globalen Stilvariante."
-
 #. translators: Do not translate DESCRIPTION, CONFIRM_URL, SITENAME, SITEURL:
 #. those are placeholders.
 #: wp-includes/user.php:4963
@@ -8346,6 +8307,15 @@ msgstr ""
 "Viele Grüße\n"
 "Das Team von ###SITENAME###\n"
 "###SITEURL###"
+
+#: wp-includes/theme.php:2468
+msgctxt "Theme starter content"
+msgid "This is a page with some basic contact information, such as an address and phone number. You might also try a plugin to add a contact form."
+msgstr "Das ist eine Seite mit einigen grundlegenden Kontaktinformationen, wie Adresse und Telefonnummer. Du kannst auch ein Plugin nutzen, um ein Kontaktformular einzufügen."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-global-styles-controller.php:488
+msgid "Title of the global styles variation."
+msgstr "Der Titel der globalen Stilvariante."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-block-types-controller.php:705
 msgid "The list of scopes where the variation is applicable. When not provided, it assumes all available scopes."
@@ -9583,6 +9553,16 @@ msgstr "Ob die automatische Erstellung von Taxonomie-Spalten in der zugehörigen
 msgid "Menus do not support trashing. Set '%s' to delete."
 msgstr "Menüs unterstützen die Papierkorbfunktion nicht. Setze „%s“, um sie zu löschen."
 
+#. translators: %s: register_routes()
+#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:53
+msgid "Method '%s' must be overridden."
+msgstr "Die Methode „%s“ muss überschrieben werden."
+
+#. translators: %s: force=true
+#: wp-includes/rest-api/endpoints/class-wp-rest-revisions-controller.php:516
+msgid "Revisions do not support trashing. Set '%s' to delete."
+msgstr "Revisionen unterstützen die Papierkorbfunktion nicht. Setze „%s“, um sie zu löschen."
+
 #. translators: %s: Method name.
 #: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:70
 #: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:87
@@ -9598,16 +9578,6 @@ msgstr "Menüs unterstützen die Papierkorbfunktion nicht. Setze „%s“, um si
 #: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:258
 msgid "Method '%s' not implemented. Must be overridden in subclass."
 msgstr "Die Methode „%s“ wurde nicht implementiert. Sie muss in der Unterklasse überschrieben werden."
-
-#. translators: %s: register_routes()
-#: wp-includes/rest-api/endpoints/class-wp-rest-controller.php:53
-msgid "Method '%s' must be overridden."
-msgstr "Die Methode „%s“ muss überschrieben werden."
-
-#. translators: %s: force=true
-#: wp-includes/rest-api/endpoints/class-wp-rest-revisions-controller.php:516
-msgid "Revisions do not support trashing. Set '%s' to delete."
-msgstr "Revisionen unterstützen die Papierkorbfunktion nicht. Setze „%s“, um sie zu löschen."
 
 #. translators: %s: force=true
 #: wp-includes/rest-api/endpoints/class-wp-rest-terms-controller.php:783
@@ -9822,10 +9792,6 @@ msgstr "Individuelle Farbverlaufsvorgaben, falls durch das Theme definiert."
 msgid "The template_lock associated with the post type, or false if none."
 msgstr "Die dem Inhaltstyp zugeordnete template_lock oder false, wenn keine vorhanden ist."
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-search-controller.php:329
-msgid "Limit results to items of one or more object subtypes."
-msgstr "Ergebnisse auf Elemente eines oder mehrerer Objekt-Subtypen einschränken."
-
 #: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:3349
 msgid "Whether to include child terms in the terms limiting the result set."
 msgstr "Ob untergeordnete Begriffe in Begriffe, welche die Ergebnismenge begrenzen, miteinbezogen werden sollen."
@@ -9922,6 +9888,40 @@ msgstr "Der Favicon-Bildlink des Elements %s der URL."
 #: wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php:1597
 msgid "Order sort attribute ascending or descending."
 msgstr "Nach Sortierattribut aufsteigend oder absteigend sortieren."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-run-controller.php:122
+msgid "Abilities that perform updates require POST method."
+msgstr "Fähigkeiten, die Änderungen vornehmen, erfordern die POST-Methode."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1161
+msgid "The image was not edited. Edit the image before applying the changes."
+msgstr "Das Bild wurde nicht bearbeitet. Bearbeite das Bild, bevor du die Änderungen anwendest."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-taxonomies-controller.php:432
+msgid "Whether to show the taxonomy in the quick/bulk edit panel."
+msgstr "Ob die Taxonomie im Bedienfeld für Schnell- und Mehrfachbearbeitung angezeigt werden soll."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-search-controller.php:329
+msgid "Limit results to items of one or more object subtypes."
+msgstr "Ergebnisse auf Elemente eines oder mehrerer Objekt-Untertypen einschränken."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:3337
+msgid "Perform an advanced term query."
+msgstr "Eine erweiterte Begriffsabfrage durchführen."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1725
+msgid "Limit result set to comments assigned to specific user IDs. Requires authorization."
+msgstr "Ergebnissatz auf Kommentare begrenzen, die bestimmten Benutzer-IDs zugewiesen sind. Erfordert eine Autorisierung."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1949
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2144
+msgid "Content hash did not match expected."
+msgstr "Der Inhalts-Hashwert entsprach nicht dem erwarteten Wert."
+
+#: wp-includes/theme.php:2457
+msgctxt "Theme starter content"
+msgid "About"
+msgstr "Über"
 
 #: wp-includes/class-wp-editor.php:1222 wp-includes/script-loader.php:1001
 #: wp-includes/widgets/class-wp-widget-media-image.php:28
@@ -13601,10 +13601,6 @@ msgstr "Vorschaubild"
 msgid "Protected Comments: Please enter your password to view comments."
 msgstr "Geschützte Kommentare: Bitte gib dein Passwort ein, um Kommentare zu sehen."
 
-#: wp-includes/comment-template.php:1684
-msgid "Enter your password to view comments."
-msgstr "Um die Kommentare zu sehen, musst du dein Passwort eingeben."
-
 #: wp-includes/post.php:153
 msgid "Navigation Menu Items"
 msgstr "Navigationsmenü-Einträge"
@@ -13873,11 +13869,6 @@ msgstr "Willst du dich wirklich <a href=\"%s\">abmelden</a>?"
 #: wp-includes/class-wp-xmlrpc-server.php:4085
 msgid "A valid email address is required."
 msgstr "Eine gültige E-Mail-Adresse ist erforderlich."
-
-#: wp-includes/class-wp-customize-manager.php:5628
-#: wp-admin/includes/class-custom-background.php:478
-msgid "Scroll with Page"
-msgstr "Mit Seite mitscrollen"
 
 #: wp-includes/class-wp-customize-manager.php:5587
 #: wp-admin/includes/class-custom-background.php:452
@@ -14446,6 +14437,10 @@ msgstr "Tag"
 msgid "Month"
 msgstr "Monat"
 
+#: wp-includes/class-wp-customize-nav-menus.php:858
+msgid "New Menu"
+msgstr "Neues Menü"
+
 #: wp-includes/customize/class-wp-customize-date-time-control.php:127
 #: wp-includes/js/dist/block-editor.js:88847
 #: wp-includes/js/dist/block-library.js:58449
@@ -14463,10 +14458,6 @@ msgstr "Monat"
 #: wp-admin/includes/class-wp-posts-list-table.php:1819
 msgid "Date"
 msgstr "Datum"
-
-#: wp-includes/class-wp-customize-nav-menus.php:858
-msgid "New Menu"
-msgstr "Neues Menü"
 
 #: wp-includes/post.php:271
 msgid "oEmbed Response"
@@ -16932,11 +16923,6 @@ msgstr "%1$s bearbeiten (%2$s, Unterelement %3$d von %4$d unter %5$s, Ebene %6$s
 msgid "Missing required inputs to pre-computed WP_Token_Map."
 msgstr "Es fehlen die erforderlichen Eingaben für die vorberechnete WP_Token_Map."
 
-#. translators: 1: maximum byte length (a count)
-#: wp-includes/class-wp-token-map.php:300
-msgid "Token Map tokens and substitutions must all be shorter than %1$d bytes."
-msgstr "Token-Map-Token und Substitutionen müssen alle kürzer als %1$d Bytes sein."
-
 #: wp-includes/deprecated.php:710
 msgctxt "Categories dropdown (show_option_none parameter)"
 msgid "None"
@@ -17439,13 +17425,6 @@ msgstr "Die Menü-ID ist ungültig."
 msgid "Invalid term ID."
 msgstr "Die Begriffs-ID ist ungültig."
 
-#: wp-includes/class-wp-xmlrpc-server.php:1559
-#: wp-includes/class-wp-xmlrpc-server.php:5563
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:1403
-#: wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php:650
-msgid "Invalid author ID."
-msgstr "Die Autor-ID ist ungültig."
-
 #: wp-includes/class-wp-tax-query.php:549
 #: wp-includes/class-wp-tax-query.php:556 wp-includes/class-wp-term.php:173
 #: wp-includes/class-wp-xmlrpc-server.php:2155
@@ -17465,6 +17444,13 @@ msgstr "Die Autor-ID ist ungültig."
 msgid "Invalid taxonomy."
 msgstr "Die Taxonomie ist ungültig."
 
+#: wp-includes/class-wp-xmlrpc-server.php:1559
+#: wp-includes/class-wp-xmlrpc-server.php:5563
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:1403
+#: wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php:650
+msgid "Invalid author ID."
+msgstr "Die Autor-ID ist ungültig."
+
 #: wp-includes/class-wp-xmlrpc-server.php:5514
 #: wp-includes/class-wp-xmlrpc-server.php:5886
 msgid "Invalid post format."
@@ -17480,6 +17466,24 @@ msgstr "Die Anhang-ID ist ungültig."
 #: wp-includes/post-formats.php:74 wp-includes/revision.php:720
 msgid "Invalid post."
 msgstr "Der Beitrag ist ungültig."
+
+#: wp-includes/class-wp-xmlrpc-server.php:3727
+#: wp-includes/class-wp-xmlrpc-server.php:3916
+msgid "Invalid comment status."
+msgstr "Der Kommentarstatus ist ungültig."
+
+#: wp-includes/class-wp-xmlrpc-server.php:3668
+#: wp-includes/class-wp-xmlrpc-server.php:3830
+#: wp-includes/class-wp-xmlrpc-server.php:3898 wp-includes/comment.php:2877
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:397
+#: wp-admin/comment.php:81 wp-admin/comment.php:293
+#: wp-admin/edit-comments.php:297
+msgid "Invalid comment ID."
+msgstr "Die Kommentar-ID ist ungültig."
+
+#: wp-includes/ms-functions.php:1215
+msgid "Invalid activation key."
+msgstr "Der Aktivierungsschlüssel ist ungültig."
 
 #: wp-includes/class-wp-customize-nav-menus.php:961
 #: wp-includes/class-wp-xmlrpc-server.php:1476
@@ -17526,24 +17530,6 @@ msgstr "Der Inhaltstyp ist ungültig."
 #: wp-includes/revision.php:362 wp-admin/includes/comment.php:241
 msgid "Invalid post ID."
 msgstr "Die Beitrags-ID ist ungültig."
-
-#: wp-includes/class-wp-xmlrpc-server.php:3727
-#: wp-includes/class-wp-xmlrpc-server.php:3916
-msgid "Invalid comment status."
-msgstr "Der Kommentarstatus ist ungültig."
-
-#: wp-includes/class-wp-xmlrpc-server.php:3668
-#: wp-includes/class-wp-xmlrpc-server.php:3830
-#: wp-includes/class-wp-xmlrpc-server.php:3898 wp-includes/comment.php:2877
-#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:397
-#: wp-admin/comment.php:81 wp-admin/comment.php:293
-#: wp-admin/edit-comments.php:297
-msgid "Invalid comment ID."
-msgstr "Die Kommentar-ID ist ungültig."
-
-#: wp-includes/ms-functions.php:1215
-msgid "Invalid activation key."
-msgstr "Der Aktivierungsschlüssel ist ungültig."
 
 #: wp-includes/class-wp-xmlrpc-server.php:323
 msgid "Incorrect username or password."
@@ -18558,6 +18544,10 @@ msgstr "Es wurden keine Templates gefunden."
 msgid "No templates found in Trash."
 msgstr "Im Papierkorb wurden keine Templates gefunden."
 
+#: wp-includes/functions.php:7637
+msgid "The login page will open in a new tab. After logging in you can close it and return to this page."
+msgstr "Die Anmeldeseite wird sich in einem neuen Tab öffnen. Nach dem Anmelden kannst du den Tab schließen und zu dieser Seite zurückkehren."
+
 #. translators: Do not translate LINK, EXPIRES, CAUSE, DETAILS, SITEURL,
 #. PAGEURL, SUPPORT. DEBUG: those are placeholders.
 #: wp-includes/class-wp-recovery-mode-email-service.php:153
@@ -18599,10 +18589,6 @@ msgstr ""
 "###DEBUG###\n"
 "\n"
 "###DETAILS###"
-
-#: wp-includes/functions.php:7637
-msgid "The login page will open in a new tab. After logging in you can close it and return to this page."
-msgstr "Die Anmeldeseite wird sich in einem neuen Tab öffnen. Nach dem Anmelden kannst du den Tab schließen und zu dieser Seite zurückkehren."
 
 #. translators: %s: Number of private posts.
 #: wp-includes/post.php:725
@@ -20136,11 +20122,6 @@ msgstr "Die Daten einer Verarbeitungsanweisung dürfen nicht mit Leerraum beginn
 msgid "%s text cannot contain its own closing tag."
 msgstr "%s-Text darf kein eigenes schließendes Tag enthalten."
 
-#. translators: %s: The attribute name.
-#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1199
-msgid "Attempted to bind a non-scalar value to the \"%s\" attribute. Ensure the state/context property or the derived state closure resolves to a string, number, or boolean."
-msgstr "Es wurde versucht, einen nicht-skalaren Wert an das Attribut „%s“ zu binden. Stelle sicher, dass die State-/Context-Eigenschaft oder die abgeleitete State-Closure zu einer Zeichenfolge, einer Zahl oder einem booleschen Wert aufgelöst wird."
-
 #. translators: 1: oembed_providers, 2: The oEmbed provider URL pattern.
 #: wp-includes/class-wp-oembed.php:236
 msgid "The oEmbed provider data returned by the %1$s filter at key %2$s is malformed. The providers array must be a mapping of provider URL patterns to a tuple array consisting of a provider endpoint URL string at index 0 and an optional boolean regex flag at index 1."
@@ -20367,34 +20348,6 @@ msgstr "[%s] Administrative E-Mail-Adresse des Netzwerks geändert"
 msgid "[%s] Network Admin Email Change Request"
 msgstr "[%s] Änderungsanfrage für die administrative E-Mail-Adresse des Netzwerks"
 
-#. translators: Do not translate OLD_EMAIL, NEW_EMAIL, SITENAME, SITEURL: those
-#. are placeholders.
-#: wp-includes/ms-functions.php:2914
-msgid ""
-"Hi,\n"
-"\n"
-"This notice confirms that the network admin email address was changed on ###SITENAME###.\n"
-"\n"
-"The new network admin email address is ###NEW_EMAIL###.\n"
-"\n"
-"This email has been sent to ###OLD_EMAIL###\n"
-"\n"
-"Regards,\n"
-"All at ###SITENAME###\n"
-"###SITEURL###"
-msgstr ""
-"Hallo,\n"
-"\n"
-"diese Mitteilung bestätigt, dass die administrative E-Mail-Adresse des Netzwerks auf ###SITENAME### geändert wurde.\n"
-"\n"
-"Die neue administrative E-Mail-Adresse des Netzwerks lautet ###NEW_EMAIL###.\n"
-"\n"
-"Diese E-Mail wurde an ###OLD_EMAIL### gesendet.\n"
-"\n"
-"Viele Grüße\n"
-"Das Team von ###SITENAME###\n"
-"###SITEURL###"
-
 #. translators: Do not translate USERNAME, ADMIN_URL, EMAIL, SITENAME, SITEURL:
 #. those are placeholders.
 #: wp-includes/ms-functions.php:2815
@@ -20426,6 +20379,34 @@ msgstr ""
 "Du kannst diese E-Mail ruhig ignorieren und löschen, wenn du das nicht tun möchtest.\n"
 "\n"
 "Diese E-Mail wurde an ###EMAIL### gesendet.\n"
+"\n"
+"Viele Grüße\n"
+"Das Team von ###SITENAME###\n"
+"###SITEURL###"
+
+#. translators: Do not translate OLD_EMAIL, NEW_EMAIL, SITENAME, SITEURL: those
+#. are placeholders.
+#: wp-includes/ms-functions.php:2914
+msgid ""
+"Hi,\n"
+"\n"
+"This notice confirms that the network admin email address was changed on ###SITENAME###.\n"
+"\n"
+"The new network admin email address is ###NEW_EMAIL###.\n"
+"\n"
+"This email has been sent to ###OLD_EMAIL###\n"
+"\n"
+"Regards,\n"
+"All at ###SITENAME###\n"
+"###SITEURL###"
+msgstr ""
+"Hallo,\n"
+"\n"
+"diese Mitteilung bestätigt, dass die administrative E-Mail-Adresse des Netzwerks auf ###SITENAME### geändert wurde.\n"
+"\n"
+"Die neue administrative E-Mail-Adresse des Netzwerks lautet ###NEW_EMAIL###.\n"
+"\n"
+"Diese E-Mail wurde an ###OLD_EMAIL### gesendet.\n"
 "\n"
 "Viele Grüße\n"
 "Das Team von ###SITENAME###\n"
@@ -20734,10 +20715,6 @@ msgstr "Klicke auf &#8222;Bild hinzufügen&#8220;, um ein Bild von deinem Comput
 msgid "The \"type\" schema keyword for %1$s can only be one of the built-in types: %2$l."
 msgstr "Der Wert des Schema-Schlüsselworts „type“ für %1$s kann nur einer der integrierten Typen sein: %2$l."
 
-#: wp-includes/load.php:1871
-msgid "Scrape key check failed. Please try again."
-msgstr "Die Scrape-Schlüssel-Prüfung ist fehlgeschlagen. Bitte versuche es erneut."
-
 #. translators: 1: URL to WordPress Updates screen, 2: URL to Update PHP page.
 #: wp-includes/customize/class-wp-customize-theme-control.php:122
 #: wp-includes/customize/class-wp-customize-theme-control.php:187
@@ -20751,6 +20728,10 @@ msgstr "Die Scrape-Schlüssel-Prüfung ist fehlgeschlagen. Bitte versuche es ern
 #: wp-admin/update-core.php:703
 msgid "<a href=\"%1$s\">Please update WordPress</a>, and then <a href=\"%2$s\">learn more about updating PHP</a>."
 msgstr "<a href=\"%1$s\">Bitte aktualisiere WordPress</a> und informiere dich anschließend über <a href=\"%2$s\">die Aktualisierung von PHP</a>."
+
+#: wp-includes/load.php:1871
+msgid "Scrape key check failed. Please try again."
+msgstr "Die Scrape-Schlüssel-Prüfung ist fehlgeschlagen. Bitte versuche es erneut."
 
 #. translators: %s: URL to Update PHP page.
 #: wp-includes/customize/class-wp-customize-theme-control.php:136
@@ -20906,6 +20887,25 @@ msgstr "Originalbild:"
 #: wp-includes/functions.wp-scripts.php:138
 msgid "When the %1$s arg is provided, the \"%2$s\" script must either be printed in the footer (%3$s set to true) or use a deferred loading %4$s (%5$s) so that the import map is printed before the script is evaluated."
 msgstr "Wenn das Argument %1$s angegeben wurde, muss das Skript „%2$s“ entweder im Footer ausgegeben werden (%3$s auf „true“ gesetzt) oder eine verzögerte Ladestrategie (%4$s auf %5$s) verwenden, damit die Import-Map ausgegeben wird, bevor das Skript ausgewertet wird."
+
+#. translators: %s: The attribute name.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1199
+msgid "Attempted to bind a non-scalar value to the \"%s\" attribute. Ensure the state/context property or the derived state closure resolves to a string, number, or boolean."
+msgstr "Es wurde versucht, einen nicht skalaren Wert an das Attribut „%s“ zu binden. Stelle sicher, dass die State-/Context-Eigenschaft oder die abgeleitete State-Closure zu einer Zeichenfolge, einer Zahl oder einem booleschen Wert aufgelöst wird."
+
+#. translators: 1: maximum byte length (a count)
+#: wp-includes/class-wp-token-map.php:300
+msgid "Token Map tokens and substitutions must all be shorter than %1$d bytes."
+msgstr "Token-Map-Token und Substitutionen müssen alle kürzer als %1$d Byte sein."
+
+#: wp-includes/class-wp-customize-manager.php:5628
+#: wp-admin/includes/class-custom-background.php:478
+msgid "Scroll with Page"
+msgstr "Mit der Seite scrollen"
+
+#: wp-includes/comment-template.php:1684
+msgid "Enter your password to view comments."
+msgstr "Gib das Passwort ein, um die Kommentare anzuzeigen."
 
 #: wp-includes/class-wp-customize-manager.php:4404
 #: wp-includes/class-wp-editor.php:1181
@@ -22718,6 +22718,10 @@ msgstr "Zeigt ein Archiv für Beitragsschlagwörter an. Dieses Template dient al
 msgid "Displays a post archive when a specific date is visited (e.g., example.com/2023/)."
 msgstr "Zeigt ein Beitragsarchiv an, wenn ein spezifisches Datum angegeben ist (z. B. example.com/2023/)."
 
+#: wp-includes/block-template-utils.php:193
+msgid "Displays a custom taxonomy archive. Like categories and tags, taxonomies have terms which you use to classify things. For example: a taxonomy named \"Art\" can have multiple terms, such as \"Modern\" and \"18th Century.\" This template will serve as a fallback when a more specific template (e.g. Taxonomy: Art) cannot be found."
+msgstr "Zeigt ein Archiv für eine individuelle Taxonomie an. Wie Kategorien und Schlagwörter haben Taxonomien Begriffe, die du benutzt, um Dinge zu klassifizieren. Zum Beispiel: Eine Taxonomie namens „Kunst“ kann mehrere Begriffe beinhalten, wie „Modern“ und „18. Jahrhundert“. Dieses Template wird als Fallback ausgeliefert, wenn kein spezifischeres Template (z. B. Taxonomie: Kunst) gefunden werden kann."
+
 #: wp-includes/block-template-utils.php:157
 msgid "Used as a fallback template for all pages when a more specific template is not defined."
 msgstr "Wird als Fallback-Template für alle Seiten benutzt, wenn kein spezifischeres Template definiert ist."
@@ -22725,10 +22729,6 @@ msgstr "Wird als Fallback-Template für alle Seiten benutzt, wenn kein spezifisc
 #: wp-includes/block-template-utils.php:205
 msgid "Displays when a visitor views the dedicated page that exists for any media attachment."
 msgstr "Wird angezeigt, wenn ein Besucher die zugehörige Seite anzeigt, die für jeden Medienanhang existiert."
-
-#: wp-includes/block-template-utils.php:193
-msgid "Displays a custom taxonomy archive. Like categories and tags, taxonomies have terms which you use to classify things. For example: a taxonomy named \"Art\" can have multiple terms, such as \"Modern\" and \"18th Century.\" This template will serve as a fallback when a more specific template (e.g. Taxonomy: Art) cannot be found."
-msgstr "Zeigt ein Archiv für eine individuelle Taxonomie an. Wie Kategorien und Schlagwörter haben Taxonomien Begriffe, die du benutzt, um Dinge zu klassifizieren. Zum Beispiel: Eine Taxonomie namens „Kunst“ kann mehrere Begriffe beinhalten, wie „Modern“ und „18. Jahrhundert“. Dieses Template wird als Fallback ausgeliefert, wenn kein spezifischeres Template (z. B. Taxonomie: Kunst) gefunden werden kann."
 
 #: wp-includes/block-template-utils.php:217
 msgid "Displays when a visitor views a non-existent page, such as a dead link or a mistyped URL."
@@ -23073,6 +23073,11 @@ msgstr "Block-Metadatensammlungen können nicht als eines der folgenden Verzeich
 msgid "Invalid value."
 msgstr "Der Wert ist ungültig."
 
+#. translators: Hidden accessibility text.
+#: wp-includes/block-template.php:395 wp-includes/deprecated.php:6234
+msgid "Skip to content"
+msgstr "Zum Inhalt springen"
+
 #. translators: Localized Support reference.
 #: wp-includes/admin-bar.php:218
 #: wp-includes/class-wp-fatal-error-handler.php:196
@@ -23096,11 +23101,6 @@ msgstr "Der Wert ist ungültig."
 #: wp-admin/includes/update.php:153 wp-admin/theme-install.php:64
 msgid "https://wordpress.org/support/forums/"
 msgstr "https://de.wordpress.org/support/"
-
-#. translators: Hidden accessibility text.
-#: wp-includes/block-template.php:395 wp-includes/deprecated.php:6234
-msgid "Skip to content"
-msgstr "Zum Inhalt springen"
 
 #. translators: 1: Start index of posts, 2: Total number of posts
 #: wp-includes/blocks/query-total.php:47
@@ -24208,11 +24208,6 @@ msgctxt "icon label"
 msgid "Symbol Filled"
 msgstr "Ausgefülltes Symbol"
 
-#: wp-includes/assets/icon-library-manifest.php:317
-msgctxt "icon label"
-msgid "Star Half"
-msgstr "Halbgefüllter Stern"
-
 #: wp-includes/assets/icon-library-manifest.php:313
 msgctxt "icon label"
 msgid "Star Filled"
@@ -25045,6 +25040,11 @@ msgid_plural "Unable to save due to %s invalid settings."
 msgstr[0] "Das Speichern ist aufgrund von %s ungültiger Einstellung nicht möglich."
 msgstr[1] "Das Speichern ist aufgrund von %s ungültigen Einstellungen nicht möglich."
 
+#. translators: %s: Document title from the preview.
+#: wp-includes/class-wp-customize-manager.php:4602
+msgid "Customize: %s"
+msgstr "Anpassen: %s"
+
 #. translators: 1: Login URL, 2: Username, 3: User email address, 4: Lost
 #. password URL.
 #: wp-activate.php:151
@@ -25056,11 +25056,6 @@ msgstr "Dein Konto wurde aktiviert. Du kannst dich nun mit dem gewählten Benutz
 #: wp-activate.php:162
 msgid "Your site at %1$s is active. You may now log in to your site using your chosen username of &#8220;%2$s&#8221;. Please check your email inbox at %3$s for your password and login instructions. If you do not receive an email, please check your junk or spam folder. If you still do not receive an email within an hour, you can <a href=\"%4$s\">reset your password</a>."
 msgstr "Deine Website unter %1$s ist aktiviert. Du kannst dich nun mit dem gewählten Benutzernamen &#8222;%2$s&#8220; anmelden. Bitte überprüfe deinen E-Mail-Posteingang unter %3$s auf eine E-Mail mit deinem Passwort und den Anweisungen für die Anmeldung. Falls du keine E-Mail erhalten hast, überprüfe bitte auch deinen Spamordner. Solltest du nicht innerhalb von einer Stunde eine E-Mail erhalten haben, kannst du dein <a href=\"%4$s\">Passwort zurücksetzen</a>."
-
-#. translators: %s: Document title from the preview.
-#: wp-includes/class-wp-customize-manager.php:4602
-msgid "Customize: %s"
-msgstr "Anpassen: %s"
 
 #. translators: %s: Author's display name.
 #: wp-includes/author-template.php:249
@@ -25075,3 +25070,8 @@ msgstr "Optional: Die Antwort auf bestimmte Felder beschränken. Falls nicht ang
 #: wp-includes/abilities.php:169
 msgid "Roles assigned to the user, such as administrator, editor, author, contributor, or subscriber."
 msgstr "Dem Benutzer zugewiesene Rollen, wie „administrator“, „editor“, „author“, „contributor“ oder „subscriber“."
+
+#: wp-includes/assets/icon-library-manifest.php:317
+msgctxt "icon label"
+msgid "Star Half"
+msgstr "Halb gefüllter Stern"

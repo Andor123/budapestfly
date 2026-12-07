@@ -3,7 +3,7 @@
         'name' => 'elementor/pojo-accessibility',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '1d8474c0c033b0a882df3bdfb035932dc8a0e215',
+        'reference' => 'f3664e919c0adabd778f152d9c3e8f0c891885c8',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'elementor/pojo-accessibility' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '1d8474c0c033b0a882df3bdfb035932dc8a0e215',
+            'reference' => 'f3664e919c0adabd778f152d9c3e8f0c891885c8',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -29,8 +29,8 @@
             'dev_requirement' => false,
         ),
         'elementor/wp-one-package' => array(
-            'pretty_version' => '1.0.66',
-            'version' => '1.0.66.0',
+            'pretty_version' => '1.0.74',
+            'version' => '1.0.74.0',
             'reference' => null,
             'type' => 'library',
             'install_path' => __DIR__ . '/../elementor/wp-one-package',

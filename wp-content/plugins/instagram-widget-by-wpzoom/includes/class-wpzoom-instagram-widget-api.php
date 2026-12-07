@@ -304,6 +304,7 @@ class Wpzoom_Instagram_Widget_API {
 				'feed-id',            // Add feed ID to parameters  
 				'business-page-id',   // Add business page ID to parameters
 				'preview',            // Preview flag to skip image uploading
+				'only-media-ids',     // The only posts the feed may show, if it is limited to chosen posts
 			)
 		);
 
@@ -323,7 +324,20 @@ class Wpzoom_Instagram_Widget_API {
 		$business_page_id     = ! empty( $sliced['business-page-id'] ) ? $sliced['business-page-id'] : $this->business_page_id;
 		$is_preview           = ! empty( $sliced['preview'] );
 
+		// A feed can be limited to a chosen list of posts: null means every post of the account may be shown.
+		$only_ids = isset( $sliced['only-media-ids'] ) && is_array( $sliced['only-media-ids'] )
+			? array_values( array_unique( array_map( 'strval', $sliced['only-media-ids'] ) ) )
+			: null;
+
 		$image_limit = intval( $image_limit );
+
+		// No post was chosen: there is nothing to ask the API for.
+		if ( null !== $only_ids && empty( $only_ids ) ) {
+			$none       = new stdClass();
+			$none->data = array();
+
+			return self::processing_response_data( $none, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination, $only_ids );
+		}
 
 		// Create transient key with backward compatibility
 		$legacy_transient = 'zoom_instagram_is_configured';
@@ -350,6 +364,11 @@ class Wpzoom_Instagram_Widget_API {
 			// Add post type filtering to transient key for proper caching
 			if ( $allowed_post_types !== 'IMAGE,VIDEO,CAROUSEL_ALBUM' ) {
 				$enhanced_transient .= '_filtered_' . substr( md5( $allowed_post_types ), 0, 8 );
+			}
+
+			// A feed limited to chosen posts is cached per list, so a change to the list shows right away.
+			if ( null !== $only_ids ) {
+				$enhanced_transient .= self::only_media_ids_cache_suffix( $only_ids );
 			}
 
 			// Add likes/comments flag to transient key to ensure proper cache isolation
@@ -384,15 +403,24 @@ class Wpzoom_Instagram_Widget_API {
 				}
 			}
 			
-			if ( false !== $data && is_object( $data ) && ! empty( $data->data ) ) {
-				return self::processing_response_data( $data, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination );
+			// For a feed limited to chosen posts, "none of them was found" is a result worth keeping too.
+			$cached_empty = null !== $only_ids && is_object( $data ) && isset( $data->data ) && is_array( $data->data );
+
+			if ( false !== $data && is_object( $data ) && ( ! empty( $data->data ) || $cached_empty ) ) {
+				return self::processing_response_data( $data, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination, $only_ids );
 			}
 		}
 
 		if ( ! empty( $access_token ) ) {
 			// Pass parameters directly to avoid instance state collision
 			try {
-				$data = $this->fetch_items_with_retry( $image_limit, $allowed_post_types, $skip_likes_comments, $include_pagination, $pagination_cursor, $access_token, $business_page_id, $is_preview );
+				// A feed's first request caches more posts than it shows, for Load More. Their images are only
+				// downloaded when they are shown, so the page does not wait for them. Instagram's image addresses
+				// stop working after a few days, so this is limited to feeds that are refreshed more often than that.
+				$cache_lifetime  = ! empty( $feed_id ) ? (int) $this->get_transient_lifetime( intval( $feed_id ) ) : 0;
+				$defer_downloads = ! $is_preview && $cache_lifetime > 0 && $cache_lifetime <= 3 * DAY_IN_SECONDS;
+
+				$data = $this->fetch_items_with_retry( $image_limit, $allowed_post_types, $skip_likes_comments, $include_pagination, $pagination_cursor, $access_token, $business_page_id, $is_preview, $defer_downloads, $only_ids );
 
 				if ( false === $data ) {
 					// If primary cache fails, try fallback to legacy cache
@@ -400,7 +428,7 @@ class Wpzoom_Instagram_Widget_API {
 						$fallback_data = json_decode( get_transient( $legacy_transient ) );
 						if ( false !== $fallback_data && is_object( $fallback_data ) && ! empty( $fallback_data->data ) ) {
 							error_log( 'Instagram Widget: Using fallback cache data due to API failure' );
-							return self::processing_response_data( $fallback_data, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination );
+							return self::processing_response_data( $fallback_data, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination, $only_ids );
 						}
 					}
 
@@ -421,7 +449,7 @@ class Wpzoom_Instagram_Widget_API {
 					$fallback_data = json_decode( get_transient( $legacy_transient ) );
 					if ( false !== $fallback_data && is_object( $fallback_data ) && ! empty( $fallback_data->data ) ) {
 						error_log( 'Instagram Widget: Using fallback cache data due to API exception' );
-						return self::processing_response_data( $fallback_data, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination );
+						return self::processing_response_data( $fallback_data, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination, $only_ids );
 					}
 				}
 				
@@ -440,6 +468,14 @@ class Wpzoom_Instagram_Widget_API {
 		} elseif ( ! empty( $data->data ) ) {
 			// Paginated load-more request — we have valid data but don't overwrite
 			// the transient (it contains the full initial cache, not this partial page).
+		} elseif ( null !== $only_ids && empty( $pagination_cursor ) && isset( $data ) && is_object( $data ) && isset( $data->data ) ) {
+			// None of the chosen posts was found. That is kept as well, so the account's posts
+			// are not gone through again on every page view.
+			set_transient(
+				$transient,
+				wp_json_encode( $data ),
+				$this->get_transient_lifetime( $feed_id )
+			);
 		} else {
 			if ( ! $bypass_transient ) {
 				set_transient( $transient, wp_json_encode( false ), MINUTE_IN_SECONDS );
@@ -451,17 +487,52 @@ class Wpzoom_Instagram_Widget_API {
 			return false;
 		}
 
-		return self::processing_response_data( $data, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination );
+		return self::processing_response_data( $data, $image_width, $image_resolution, $image_limit, $allowed_post_types, $include_pagination, $only_ids );
+	}
+
+	/**
+	 * Part of a feed's cache key that stands for the list of posts the feed is limited to.
+	 *
+	 * @param  string[] $only_ids IDs of the posts.
+	 * @return string
+	 */
+	public static function only_media_ids_cache_suffix( $only_ids ) {
+		$only_ids = array_values( array_unique( array_map( 'strval', (array) $only_ids ) ) );
+
+		sort( $only_ids, SORT_STRING );
+
+		return '_only_' . substr( md5( implode( ',', $only_ids ) ), 0, 8 );
 	}
 
 	/**
 	 * Fetch items with retry mechanism for post type filtering
 	 * This ensures we get enough items of the allowed types while maintaining correct pagination
 	 */
-	private function fetch_items_with_retry( $image_limit, $allowed_post_types, $skip_likes_comments, $include_pagination, $after_cursor = '', $access_token = '', $business_page_id = '', $preview = false ) {
+	private function fetch_items_with_retry( $image_limit, $allowed_post_types, $skip_likes_comments, $include_pagination, $after_cursor = '', $access_token = '', $business_page_id = '', $preview = false, $defer_downloads = false, $only_ids = null ) {
 		// For load more requests with pagination cursor, we don't need retries - just use exact pagination
 		$is_load_more_request = ! empty( $after_cursor );
-		
+
+		// A feed that shows only some media types gets exactly the posts it asks for, on its first page
+		// and on every later one. The feed editor preview keeps the fetch below for its first page: it
+		// pages through cached posts only, and downloads no images.
+		$allowed_types = array_map( 'trim', explode( ',', (string) $allowed_post_types ) );
+
+		// The same goes for a feed that is limited to a chosen list of posts.
+		if ( null !== $only_ids || ( array_diff( array( 'IMAGE', 'VIDEO', 'CAROUSEL_ALBUM' ), $allowed_types ) && ( $is_load_more_request || ! $preview ) ) ) {
+			$fetch_limit    = $image_limit;
+			$download_limit = -1;
+
+			if ( null !== $only_ids && ! $is_load_more_request ) {
+				// Like any other feed, it caches more posts than its first page shows, so Load More is
+				// served from the cache and knows when the chosen posts are used up. Looking for them
+				// stops as soon as every chosen post was found.
+				$fetch_limit    = max( intval( $image_limit ), 30 );
+				$download_limit = $defer_downloads ? max( 0, intval( $image_limit ) ) : -1;
+			}
+
+			return $this->fetch_items_of_types( $fetch_limit, $allowed_types, $skip_likes_comments, $include_pagination, $after_cursor, $access_token, $business_page_id, $preview, $only_ids, $download_limit );
+		}
+
 		if ( $is_load_more_request ) {
 			// Load more: single API call with exact pagination
 			$api_limit = $image_limit; // Use exact amount requested
@@ -479,7 +550,7 @@ class Wpzoom_Instagram_Widget_API {
 			if( ! empty( $business_page_id ) ) {
 				$request_url = add_query_arg(
 					array(
-						'fields'       => 'media_url,media_product_type,thumbnail_url,caption,id,media_type,timestamp,username,permalink,children{media_url,id,media_type,timestamp,permalink,thumbnail_url}',
+						'fields'       => self::business_media_fields( ! $skip_likes_comments ),
 						'access_token' => $access_token,
 						'limit'        => $api_limit,
 						'after'        => $after_cursor,
@@ -534,7 +605,7 @@ class Wpzoom_Instagram_Widget_API {
 			if( ! empty( $business_page_id ) ) {
 				$request_url = add_query_arg(
 					array(
-						'fields'       => 'media_url,media_product_type,thumbnail_url,caption,id,media_type,timestamp,username,permalink,children{media_url,id,media_type,timestamp,permalink,thumbnail_url}',
+						'fields'       => self::business_media_fields( ! $skip_likes_comments ),
 						'access_token' => $access_token,
 						'limit'        => $api_limit,
 					),
@@ -554,7 +625,25 @@ class Wpzoom_Instagram_Widget_API {
 			}
 
 			$raw_data = json_decode( wp_remote_retrieve_body( $response ) );
-			$converted_data = self::convert_items_to_old_structure( $raw_data, $preview, $access_token, $skip_likes_comments );
+			$page_data = $raw_data;
+
+			if ( $is_filtering && isset( $raw_data->data ) && is_array( $raw_data->data ) ) {
+				// Posts of other media types are never shown by this feed, so they are left out here:
+				// converting a post is what downloads its image.
+				$wanted_types    = array_map( 'trim', explode( ',', (string) $allowed_post_types ) );
+				$page_data       = new stdClass();
+				$page_data->data = array();
+
+				foreach ( $raw_data->data as $raw_item ) {
+					if ( isset( $raw_item->media_type ) && in_array( $raw_item->media_type, $wanted_types, true ) ) {
+						$page_data->data[] = $raw_item;
+					}
+				}
+			}
+
+			// Only the posts the request asked for have their image downloaded now.
+			$download_limit = $defer_downloads ? max( 0, intval( $image_limit ) - count( $all_items ) ) : -1;
+			$converted_data = self::convert_items_to_old_structure( $page_data, $preview, $access_token, $skip_likes_comments, $download_limit );
 
 			// Collect items from this batch
 			if ( ! empty( $converted_data->data ) ) {
@@ -599,6 +688,257 @@ class Wpzoom_Instagram_Widget_API {
 		}
 
 		return $final_data;
+	}
+
+	/**
+	 * Fetches a page of a feed that shows only some media types: its first page, or the next one (load more).
+	 *
+	 * The API cannot filter by media type, so pages of posts are requested until enough posts of
+	 * the allowed types are found. The cursor that is returned always points right behind the last
+	 * post that is returned: when a page holds more matching posts than are needed, the position
+	 * of the last one used is asked for again, so the next request goes on with the post after it
+	 * and no post is skipped.
+	 *
+	 * Only the posts that are returned are converted, since that is what downloads their images.
+	 * A visitor therefore waits for the images of the posts they are about to see, not for those
+	 * of every post that was looked at on the way.
+	 *
+	 * @param  int      $image_limit         Number of posts wanted.
+	 * @param  string[] $allowed_types       Media types to return (IMAGE, VIDEO, CAROUSEL_ALBUM).
+	 * @param  bool     $skip_likes_comments Whether to leave out the likes and comments counts.
+	 * @param  bool     $include_pagination  Whether to return the paging data.
+	 * @param  string   $after_cursor        Cursor of the last post already shown. Empty for the first page.
+	 * @param  string   $access_token        Access token of the account.
+	 * @param  string   $business_page_id    ID of the Instagram business account, if connected through Facebook.
+	 * @param  bool     $preview             Whether the posts are for the feed editor preview.
+	 * @param  string[]|null $only_ids       IDs of the only posts to return, for a feed limited to chosen posts. Null: any post.
+	 *                                       Such a feed also looks past its last post for one more of them, so the
+	 *                                       paging data only offers a next page when there is something to show on it.
+	 * @param  int      $download_limit      Number of posts whose image is downloaded now. -1: all of them.
+	 * @return object|false                  Object with `data` and, optionally, `paging`. False if the request failed.
+	 */
+	private function fetch_items_of_types( $image_limit, $allowed_types, $skip_likes_comments, $include_pagination, $after_cursor, $access_token, $business_page_id, $preview, $only_ids = null, $download_limit = -1 ) {
+		$limit     = max( 1, intval( $image_limit ) );
+		$by_id     = null !== $only_ids;
+		// Larger pages take the API long enough to run into the request timeout.
+		$page_size = 25;
+		$max_pages = 4;
+		$cursor    = $after_cursor;
+		$picked    = array();
+		$paging    = null;
+		// The chosen posts that were not come across yet.
+		$wanted    = $by_id ? array_fill_keys( array_map( 'strval', $only_ids ), true ) : array();
+		$all_seen  = false;
+
+		for ( $page = 0; $page < $max_pages; $page++ ) {
+			$raw_data = $this->request_media_page( $access_token, $business_page_id, $page_size, $cursor, '', ! $skip_likes_comments );
+
+			if ( false === $raw_data ) {
+				if ( 0 === $page ) {
+					return false;
+				}
+
+				// What the earlier pages gave is still good, and so is the cursor behind them.
+				break;
+			}
+
+			$items       = isset( $raw_data->data ) && is_array( $raw_data->data ) ? array_values( $raw_data->data ) : array();
+			$page_paging = isset( $raw_data->paging ) && is_object( $raw_data->paging ) ? $raw_data->paging : null;
+			$last_used   = -1;
+			$left_behind = false;
+			// Only a feed limited to chosen posts gets here with enough posts: it looks on for one more of them.
+			$was_full    = count( $picked ) >= $limit;
+
+			foreach ( $items as $index => $item ) {
+				$item_id = isset( $item->id ) ? (string) $item->id : '';
+
+				if ( $by_id && ( '' === $item_id || ! isset( $wanted[ $item_id ] ) ) ) {
+					continue;
+				}
+
+				if ( ! isset( $item->media_type ) || ! in_array( $item->media_type, $allowed_types, true ) ) {
+					// A chosen post of a media type this feed leaves out.
+					unset( $wanted[ $item_id ] );
+					continue;
+				}
+
+				if ( count( $picked ) >= $limit ) {
+					// A matching post that does not fit in this page of results anymore.
+					$left_behind = true;
+					break;
+				}
+
+				$picked[]  = $item;
+				$last_used = $index;
+
+				unset( $wanted[ $item_id ] );
+			}
+
+			$has_next = null !== $page_paging && ! empty( $page_paging->next ) && isset( $page_paging->cursors->after ) && '' !== (string) $page_paging->cursors->after;
+
+			if ( $was_full ) {
+				if ( $left_behind ) {
+					// Another chosen post follows: the cursor stays right behind the pages gone through
+					// so far, and the next request starts with the page this post is on.
+					break;
+				}
+
+				// None on this page, so the next request does not need to go through it again.
+				$paging = $page_paging;
+
+				if ( empty( $wanted ) ) {
+					$all_seen = true;
+					break;
+				}
+
+				if ( ! $has_next ) {
+					break;
+				}
+
+				$cursor = (string) $page_paging->cursors->after;
+				continue;
+			}
+
+			if ( $left_behind ) {
+				$exact_paging = $this->request_media_cursor_behind( $items[ $last_used ], $last_used + 1, $cursor, $access_token, $business_page_id );
+
+				// If the position cannot be confirmed, the page's own cursor is used, as before.
+				if ( null !== $exact_paging ) {
+					$page_paging = $exact_paging;
+				}
+			}
+
+			$paging = $page_paging;
+
+			if ( $by_id && empty( $wanted ) ) {
+				// Every chosen post was come across: there is nothing left to load.
+				$all_seen = true;
+				break;
+			}
+
+			if ( ! $has_next || $left_behind ) {
+				break;
+			}
+
+			$cursor = (string) $page_paging->cursors->after;
+
+			if ( count( $picked ) >= $limit && ! $by_id ) {
+				break;
+			}
+		}
+
+		if ( $all_seen && null !== $paging ) {
+			unset( $paging->next );
+		}
+
+		$matching       = new stdClass();
+		$matching->data = $picked;
+		$converted_data = self::convert_items_to_old_structure( $matching, $preview, $access_token, $skip_likes_comments, $download_limit );
+
+		$final_data       = new stdClass();
+		$final_data->data = $converted_data->data ?? array();
+
+		if ( $include_pagination && null !== $paging ) {
+			$final_data->paging = self::sanitize_paging( $paging );
+		}
+
+		return $final_data;
+	}
+
+	/**
+	 * Paging data for the position right behind a post in the middle of a page of results.
+	 *
+	 * Asks for the same page again, cut off after that post, and returns its paging data once
+	 * the page is confirmed to end with that post.
+	 *
+	 * @param  object $item             The post, as returned by the API.
+	 * @param  int    $position         Position of the post in the page, starting at 1.
+	 * @param  string $cursor           Cursor the page was requested with.
+	 * @param  string $access_token     Access token of the account.
+	 * @param  string $business_page_id ID of the Instagram business account, if connected through Facebook.
+	 * @return object|null              Paging object, or null if the position could not be confirmed.
+	 */
+	private function request_media_cursor_behind( $item, $position, $cursor, $access_token, $business_page_id ) {
+		$raw_data = $this->request_media_page( $access_token, $business_page_id, $position, $cursor, 'id' );
+
+		if ( false === $raw_data || ! isset( $raw_data->data ) || ! is_array( $raw_data->data ) || count( $raw_data->data ) !== $position ) {
+			return null;
+		}
+
+		$last = end( $raw_data->data );
+
+		if ( ! isset( $item->id, $last->id ) || (string) $item->id !== (string) $last->id ) {
+			return null;
+		}
+
+		if ( ! isset( $raw_data->paging->cursors->after ) || '' === (string) $raw_data->paging->cursors->after ) {
+			return null;
+		}
+
+		$paging = $raw_data->paging;
+
+		// More posts are known to follow, whether or not the API says so for this shorter page.
+		if ( empty( $paging->next ) ) {
+			$paging->next = '?after=' . rawurlencode( (string) $paging->cursors->after );
+		}
+
+		return $paging;
+	}
+
+	/**
+	 * Fields asked of the API for the posts of an account connected through Facebook.
+	 *
+	 * The likes and comments counts can come with the list of posts, which saves the separate
+	 * request per post that get_likes_comments_count() makes.
+	 *
+	 * @param  bool   $with_counts Whether to ask for the likes and comments counts.
+	 * @return string
+	 */
+	private static function business_media_fields( $with_counts ) {
+		$fields = 'media_url,media_product_type,thumbnail_url,caption,id,media_type,timestamp,username,permalink,children{media_url,id,media_type,timestamp,permalink,thumbnail_url}';
+
+		return $with_counts ? $fields . ',like_count,comments_count' : $fields;
+	}
+
+	/**
+	 * Requests one page of the account's posts from the API.
+	 *
+	 * @param  string $access_token     Access token of the account.
+	 * @param  string $business_page_id ID of the Instagram business account, if connected through Facebook.
+	 * @param  int    $limit            Number of posts to ask for.
+	 * @param  string $after_cursor     Cursor to continue from. Empty for the first page.
+	 * @param  string $fields           Fields to ask for. Empty for the fields a feed needs.
+	 * @param  bool   $with_counts      Whether the feed fields should include the likes and comments counts.
+	 * @return object|false             The decoded response, or false if the request failed.
+	 */
+	private function request_media_page( $access_token, $business_page_id, $limit, $after_cursor = '', $fields = '', $with_counts = false ) {
+		if ( ! empty( $business_page_id ) ) {
+			$endpoint = 'https://graph.facebook.com/v21.0/' . $business_page_id . '/media';
+			$fields   = '' !== $fields ? $fields : self::business_media_fields( $with_counts );
+		} else {
+			$endpoint = 'https://graph.instagram.com/me/media';
+			$fields   = '' !== $fields ? $fields : 'media_url,media_type,caption,username,permalink,thumbnail_url,timestamp,children{media_url,media_type,thumbnail_url}';
+		}
+
+		$query = array(
+			'fields'       => $fields,
+			'access_token' => $access_token,
+			'limit'        => intval( $limit ),
+		);
+
+		if ( ! empty( $after_cursor ) ) {
+			$query['after'] = $after_cursor;
+		}
+
+		$response = self::remote_get( add_query_arg( $query, $endpoint ), $this->headers );
+
+		if ( is_wp_error( $response ) || 200 !== wp_remote_retrieve_response_code( $response ) ) {
+			return false;
+		}
+
+		$raw_data = json_decode( wp_remote_retrieve_body( $response ) );
+
+		return is_object( $raw_data ) ? $raw_data : false;
 	}
 
 	/**
@@ -672,7 +1012,7 @@ class Wpzoom_Instagram_Widget_API {
 		return $count;
 	}
 
-    public static function processing_response_data( $data, $image_width, $image_resolution, $image_limit, $allowed_post_types = 'IMAGE,VIDEO,CAROUSEL_ALBUM', $include_pagination = false ) {
+    public static function processing_response_data( $data, $image_width, $image_resolution, $image_limit, $allowed_post_types = 'IMAGE,VIDEO,CAROUSEL_ALBUM', $include_pagination = false, $only_ids = null ) {
         $result   = array();
         $username = '';
         $processed_count = 0; // Count of allowed post type items processed
@@ -712,6 +1052,11 @@ class Wpzoom_Instagram_Widget_API {
 
             // Skip items that are not in the allowed post types
             if ( isset( $item->type ) && ! in_array( $item->type, $allowed_types ) ) {
+                continue;
+            }
+
+            // A feed limited to chosen posts never shows another post, wherever the data came from.
+            if ( is_array( $only_ids ) && ( empty( $item->id ) || ! in_array( (string) $item->id, $only_ids, true ) ) ) {
                 continue;
             }
 
@@ -857,6 +1202,48 @@ class Wpzoom_Instagram_Widget_API {
     }
 
     /**
+     * Makes sure the given posts show an image from the media library.
+     *
+     * Posts that were cached without downloading their image (see convert_items_to_old_structure())
+     * still carry Instagram's own address. For those the image is taken from the library, or
+     * downloaded now if it is not there yet. A post whose image cannot be downloaded keeps the
+     * address it has.
+     *
+     * @param  array  $items            Posts as returned by get_items().
+     * @param  int    $image_width      Width the feed shows its images at.
+     * @param  string $image_resolution Image size the feed uses.
+     * @return array
+     */
+    public static function localize_items_images( $items, $image_width, $image_resolution ) {
+        if ( empty( $items ) || ! is_array( $items ) ) {
+            return $items;
+        }
+
+        $uploads  = wp_get_upload_dir();
+        $base_url = ! empty( $uploads['baseurl'] ) ? preg_replace( '#^https?:#i', '', $uploads['baseurl'] ) : '';
+        $size     = self::get_best_size( $image_width, ! empty( $image_resolution ) ? $image_resolution : 'standard_resolution' );
+
+        foreach ( $items as $index => $item ) {
+            if ( empty( $item['image-id'] ) || empty( $item['image-url'] ) ) {
+                continue;
+            }
+
+            if ( '' !== $base_url && 0 === strpos( preg_replace( '#^https?:#i', '', $item['image-url'] ), $base_url ) ) {
+                continue;
+            }
+
+            $local = WPZOOM_Instagram_Image_Uploader::get_image( $size, $item['image-url'], $item['image-id'] );
+
+            if ( ! empty( $local ) ) {
+                $items[ $index ]['image-url']       = $local;
+                $items[ $index ]['local-image-url'] = preg_replace( '/-\d+[Xx]\d+\./', '.', $local, 1 );
+            }
+        }
+
+        return $items;
+    }
+
+    /**
      * Get error messages collection.
      *
      * @return array
@@ -911,20 +1298,35 @@ class Wpzoom_Instagram_Widget_API {
         );
     }
 
-    public static function convert_items_to_old_structure( $data, $preview = false, $access_token = '', $skip_likes_comments = false ) {
+    public static function convert_items_to_old_structure( $data, $preview = false, $access_token = '', $skip_likes_comments = false, $download_limit = -1 ) {
 
         $converted       = new stdClass();
         $converted->data = array();
         $image_uploader = WPZOOM_Instagram_Image_Uploader::getInstance();
+        $position       = 0;
 
         foreach ( $data->data as $key => $item ) {
+            // With a download limit, only the first posts have their image downloaded now. The others use
+            // the copy in the library if there is one, and Instagram's own address until they are shown
+            // (see localize_items_images()).
+            $download = $download_limit < 0 || $position < $download_limit;
+            $position++;
+
             $is_video = property_exists( $item, 'media_type' ) && 'VIDEO' === $item->media_type;
             $media_url = $is_video && property_exists( $item, 'thumbnail_url' ) && ! empty( $item->thumbnail_url ) ? $item->thumbnail_url : $item->media_url;
 
             // Get likes and comments count only once per item, not twice!
             $likes_comments = array( 'like_count' => 0, 'comments_count' => 0 );
             if ( ! $skip_likes_comments && ! empty( $access_token ) && ! empty( $item->id ) ) {
-                $likes_comments = self::get_likes_comments_count( $item->id, $access_token );
+                if ( isset( $item->like_count ) || isset( $item->comments_count ) ) {
+                    // The counts came with the list of posts (an account that hides its likes sends only the comments count).
+                    $likes_comments = array(
+                        'like_count'     => isset( $item->like_count ) ? intval( $item->like_count ) : 0,
+                        'comments_count' => isset( $item->comments_count ) ? intval( $item->comments_count ) : 0,
+                    );
+                } else {
+                    $likes_comments = self::get_likes_comments_count( $item->id, $access_token );
+                }
             }
 
             $converted->data[] = (object) array(
@@ -938,22 +1340,22 @@ class Wpzoom_Instagram_Widget_API {
                 ),
                 'images'       => (object) array(
                     'thumbnail'           => (object) array(
-                        'url'    => $preview ? $media_url : $image_uploader->get_image( 'thumbnail', $media_url, $item->id ),
+                        'url'    => $preview ? $media_url : $image_uploader->get_image( 'thumbnail', $media_url, $item->id, $download ),
                         'width'  => 150,
                         'height' => 150,
                     ),
                     'low_resolution'      => (object) array(
-                        'url'    => $preview ? $media_url : $image_uploader->get_image( 'low_resolution', $media_url, $item->id ),
+                        'url'    => $preview ? $media_url : $image_uploader->get_image( 'low_resolution', $media_url, $item->id, $download ),
                         'width'  => 320,
                         'height' => 320,
                     ),
                     'standard_resolution' => (object) array(
-                        'url'    => $preview ? $media_url : $image_uploader->get_image( 'standard_resolution', $media_url, $item->id ),
+                        'url'    => $preview ? $media_url : $image_uploader->get_image( 'standard_resolution', $media_url, $item->id, $download ),
                         'width'  => 640,
                         'height' => 640,
                     ),
                     'full_resolution' => (object) array(
-                        'url'    => $preview ? $media_url : $image_uploader->get_image( 'full_resolution', $media_url, $item->id ),
+                        'url'    => $preview ? $media_url : $image_uploader->get_image( 'full_resolution', $media_url, $item->id, $download ),
                         'width'  => 9999,
                         'height' => 9999,
                     ),
@@ -1061,10 +1463,11 @@ class Wpzoom_Instagram_Widget_API {
 
         if ( ! empty( $access_token ) ) {
 
-            // Get Instagram Business Account ID
+            // Get the Instagram Business Accounts, with their details nested in the same
+            // response, so that one request is enough however many Pages there are.
             $request_url = add_query_arg(
                 array(
-                    'fields'       => 'instagram_business_account,access_token',
+                    'fields'       => 'instagram_business_account{name,username,profile_picture_url,biography},access_token',
                     'limit'        => 500,
                     'access_token' => $access_token,
                     'timeout'      => 60,
@@ -1079,6 +1482,9 @@ class Wpzoom_Instagram_Widget_API {
             }
             else {
                 $page_error = json_decode( wp_remote_retrieve_body( $response ) );
+
+                // The request itself failed: not the same as an empty list of accounts.
+                $accountsData['error'] = true;
             }
 
             if ( isset( $page_error ) && isset( $page_error->error ) ) {
@@ -1093,6 +1499,12 @@ class Wpzoom_Instagram_Widget_API {
             if ( ! empty( $pages_arr ) && is_object( $pages_arr ) && ! empty( $pages_arr->data ) ) {
                 foreach ( $pages_arr->data as $key => $page ) {
                     if( isset( $page->instagram_business_account ) ) {
+                        // The details came with the list of Pages: no further request needed.
+                        if ( ! empty( $page->instagram_business_account->username ) ) {
+                            $accountsData['accounts'][] = $page->instagram_business_account;
+                            continue;
+                        }
+
                         $instagram_business_account_id  = $page->instagram_business_account->id;
                         //$instagram_business_account_token = $page->token;
                         $request_account_url = add_query_arg(
