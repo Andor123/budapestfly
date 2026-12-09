@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-08 01:24:11+0000\n"
+"PO-Revision-Date: 2026-12-09 05:14:09+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -98,7 +98,7 @@ msgstr "off"
 #: wp-admin/update-core.php:1196
 #, gp-priority: high
 msgid "F j, Y"
-msgstr "j. F Y"
+msgstr "j. F Y"
 
 #. translators: Localized date and time format, see
 #. https://www.php.net/manual/datetime.format.php
@@ -111,7 +111,7 @@ msgstr "j. F Y"
 #: wp-admin/options-general.php:499
 #, gp-priority: high
 msgid "F j, Y g:i a"
-msgstr "j. F Y, G:i"
+msgstr "j. F Y, G:i"
 
 #. translators: 'rtl' or 'ltr'. This sets the text direction for WordPress.
 #: wp-includes/class-wp-locale.php:248 wp-includes/script-loader.php:323
@@ -2282,7 +2282,7 @@ msgstr "Jemand"
 #. translators: 1: oembed_providers, 2: The oEmbed provider URL pattern.
 #: wp-includes/class-wp-oembed.php:235
 msgid "The oEmbed provider data returned by the %1$s filter at key %2$s is malformed. The providers array must be a mapping of provider URL patterns to a tuple array consisting of a provider endpoint URL string at index 0 and an optional boolean regex flag at index 1."
-msgstr "Die vom Filter %1$s unter dem Schlüssel %2$s zurückgegebenen oEmbed-Anbieterdaten sind fehlerhaft. Das Array „providers“ muss eine Zuordnung von Anbieter-URL-Mustern zu einem Tupel-Array sein, das aus einer URL-Zeichenfolge für den Anbieter-Endpunkt bei Index 0 und einem optionalen booleschen Regex-Flag bei Index 1 besteht."
+msgstr "Die vom Filter %1$s unter dem Schlüssel %2$s zurückgegebenen oEmbed-Anbieterdaten sind fehlerhaft. Das Array „providers“ muss eine Zuordnung von Anbieter-URL-Mustern zu einem Tupel-Array sein, das aus einer URL-Zeichenfolge für den Anbieter-Endpunkt bei Index 0 und einem optionalen booleschen Regex-Flag bei Index 1 besteht."
 
 #. translators: %s: Icon collection slug.
 #: wp-includes/class-wp-icon-collections-registry.php:169
@@ -2888,10 +2888,6 @@ msgstr "Das Skript-Handle „%1$s“ hat eine oder mehrere ungültige Skriptmodu
 msgid "Unrecognized key(s) in the %1$s param: %2$s. Supported keys: %3$s"
 msgstr "Nicht erkannte(r) Schlüssel im Parameter %1$s: %2$s. Unterstützte Schlüssel: %3$s"
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1887
-msgid "EXIF orientation value. Values 1-8 follow the EXIF specification, where 1 means no rotation needed."
-msgstr "Der EXIF-Ausrichtungswert. Die Werte 1–8 entsprechen der EXIF-Spezifikation, wobei 1 bedeutet, dass keine Rotation nötig ist."
-
 #: wp-includes/connectors.php:304
 msgid "Text and image generation with Gemini and Imagen."
 msgstr "Text- und Bildgenerierung mit Gemini und Imagen."
@@ -2918,6 +2914,10 @@ msgstr "Icons müssen entweder `content` oder `file_path` enthalten."
 #: wp-includes/connectors.php:601
 msgid "The provider \"%s\" is not registered in the AI client registry."
 msgstr "Der Anbieter „%s“ ist nicht im KI-Client-Register registriert."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1887
+msgid "EXIF orientation value. Values 1-8 follow the EXIF specification, where 1 means no rotation needed."
+msgstr "Der EXIF-Ausrichtungswert. Die Werte 1–8 entsprechen der EXIF-Spezifikation, wobei 1 bedeutet, dass keine Rotation nötig ist."
 
 #. translators: %s is the post type name.
 #: wp-includes/blocks/query-title.php:69
@@ -2974,11 +2974,6 @@ msgstr "Die Instanz des Konnektor-Registers muss bei der Aktion <code>init</code
 #: wp-includes/icons.php:158
 msgid "Core icon collection manifest must provide a valid \"filePath\" for each icon."
 msgstr "Das Manifest der Core-Icon-Sammlung muss für jedes Icon einen gültigen „filePath“ enthalten."
-
-#. translators: %s: comment page number
-#: wp-includes/blocks/breadcrumbs.php:242
-msgid "Comments Page %s"
-msgstr "Kommentarseite %s"
 
 #. translators: 1: Number of comments, 2: Post title.
 #: wp-includes/blocks/comments-title.php:46
@@ -3451,17 +3446,6 @@ msgstr "Eine Auswahl an Designs für die Website-Navigation."
 msgid "Enlarge %1$s of %2$s"
 msgstr "%1$s von %2$s vergrößern"
 
-#. translators: %1$s: current image index, %2$s: total number of images
-#: wp-includes/blocks/gallery.php:769
-msgid "Enlarged image %1$s of %2$s"
-msgstr "Vergrößertes Bild %1$s von %2$s"
-
-#. translators: %1$s: current image index, %2$s: total number of images, %3$s:
-#. Image alt text
-#: wp-includes/blocks/gallery.php:771
-msgid "Enlarged image %1$s of %2$s: %3$s"
-msgstr "Vergrößertes Bild %1$s von %2$s: %3$s"
-
 #: wp-includes/block-template-utils.php:104
 msgid "The Navigation Overlay template defines an overlay area that typically contains navigation links and can be toggled open and closed."
 msgstr "Das Navigations-Overlay-Template definiert einen Overlay-Bereich, der in der Regel Navigationslinks enthält und ein- sowie ausgeblendet werden kann."
@@ -3530,6 +3514,22 @@ msgstr "Cover"
 msgctxt "icon label"
 msgid "Star Half"
 msgstr "Halb gefüllter Stern"
+
+#. translators: %s: comment page number
+#: wp-includes/blocks/breadcrumbs.php:242
+msgid "Comments Page %s"
+msgstr "Kommentarseite %s"
+
+#. translators: %1$s: current image index, %2$s: total number of images
+#: wp-includes/blocks/gallery.php:769
+msgid "Enlarged image %1$s of %2$s"
+msgstr "Vergrößertes Bild %1$s von %2$s"
+
+#. translators: %1$s: current image index, %2$s: total number of images, %3$s:
+#. Image alt text
+#: wp-includes/blocks/gallery.php:771
+msgid "Enlarged image %1$s of %2$s: %3$s"
+msgstr "Vergrößertes Bild %1$s von %2$s: %3$s"
 
 #: wp-includes/admin-bar.php:1023
 msgctxt "keyboard shortcut to open the command palette"
@@ -3986,7 +3986,7 @@ msgstr "Diese E-Mail-Adresse muss noch aktiviert werden und steht für neue Regi
 #. translators: %s: Note text.
 #: wp-includes/pluggable.php:1934
 msgid "resolved/reopened"
-msgstr "erledigt / wieder geöffnet"
+msgstr "erledigt / wieder geöffnet"
 
 #: wp-includes/blocks/social-link.php:202
 #: wp-includes/js/dist/block-library.js:92416
@@ -6360,6 +6360,10 @@ msgstr "Ein Block kann nicht an sich selbst angehängt werden."
 msgid "Jump to footnote reference %1$d"
 msgstr "Zur Fußnotenreferenz %1$d navigieren"
 
+#: wp-includes/admin-bar.php:230
+msgid "Learn WordPress"
+msgstr "Learn WordPress"
+
 #. translators: %s: file name.
 #: wp-includes/block-patterns.php:457
 msgid "Could not register file \"%s\" as a block pattern as the file does not exist."
@@ -6381,10 +6385,6 @@ msgstr "Vergrößerte Bilder"
 #: wp-includes/blocks/image.php:215
 msgid "Enlarged image: %s"
 msgstr "Vergrößertes Bild: %s"
-
-#: wp-includes/admin-bar.php:230
-msgid "Learn WordPress"
-msgstr "Learn WordPress"
 
 #. translators: %s: taxonomy's label
 #: wp-includes/blocks/post-terms.php:93
@@ -13605,7 +13605,7 @@ msgstr "(öffnet in neuem Tab)"
 #. https://www.php.net/manual/datetime.format.php
 #: wp-includes/script-loader.php:473
 msgid "M j, Y g:i a"
-msgstr "j. M Y, G:i"
+msgstr "j. M Y, G:i"
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-block-renderer-controller.php:215
 msgid "The rendered block."
@@ -15035,10 +15035,6 @@ msgstr "Tag"
 msgid "Month"
 msgstr "Monat"
 
-#: wp-includes/class-wp-customize-nav-menus.php:858
-msgid "New Menu"
-msgstr "Neues Menü"
-
 #: wp-includes/build/scripts/core-fields/post_type_supports/date/field.php:12
 #: wp-includes/customize/class-wp-customize-date-time-control.php:127
 #: wp-includes/js/dist/block-editor.js:91332
@@ -15056,6 +15052,10 @@ msgstr "Neues Menü"
 #: wp-admin/includes/class-wp-posts-list-table.php:1811
 msgid "Date"
 msgstr "Datum"
+
+#: wp-includes/class-wp-customize-nav-menus.php:858
+msgid "New Menu"
+msgstr "Neues Menü"
 
 #. translators: 1: Month number (01, 02, etc.), 2: Month abbreviation.
 #: wp-includes/customize/class-wp-customize-date-time-control.php:234
@@ -19361,13 +19361,6 @@ msgstr "Individueller Link"
 msgid "Post type names must be between 1 and 20 characters in length."
 msgstr "Der Name eines Inhaltstyps muss aus mindestens einem und maximal 20 Zeichen bestehen."
 
-#. translators: Revision date format, see
-#. https://www.php.net/manual/datetime.format.php
-#: wp-includes/post-template.php:1959 wp-includes/post-template.php:2002
-msgctxt "revision date format"
-msgid "F j, Y @ H:i:s"
-msgstr "j. F Y, G:i:s"
-
 #: wp-includes/media.php:5161
 msgid "Drag and drop to reorder media files."
 msgstr "Nutze Drag-and-drop zum Umsortieren der Mediendateien."
@@ -19459,6 +19452,13 @@ msgstr ""
 #: wp-admin/includes/class-wp-media-list-table.php:643
 msgid "Detach"
 msgstr "Trennen"
+
+#. translators: Revision date format, see
+#. https://www.php.net/manual/datetime.format.php
+#: wp-includes/post-template.php:1959 wp-includes/post-template.php:2002
+msgctxt "revision date format"
+msgid "F j, Y @ H:i:s"
+msgstr "j. F Y, G:i:s"
 
 #: wp-includes/blocks/archives.php:62
 #: wp-includes/widgets/class-wp-widget-archives.php:100
@@ -19738,12 +19738,6 @@ msgctxt "post format archive title"
 msgid "Statuses"
 msgstr "Status"
 
-#. translators: See https://www.php.net/manual/datetime.format.php
-#: wp-includes/general-template.php:2018 wp-includes/general-template.php:2816
-msgctxt "daily archives date format"
-msgid "F j, Y"
-msgstr "j. F Y"
-
 #: wp-includes/general-template.php:2022
 msgctxt "post format archive title"
 msgid "Asides"
@@ -19768,6 +19762,12 @@ msgstr "Die folgenden Werte beschreiben kein gültiges Datum: Tag %3$s, Monat %2
 #: wp-includes/comment-template.php:1786
 msgid "Reply to %s"
 msgstr "%s antworten"
+
+#. translators: See https://www.php.net/manual/datetime.format.php
+#: wp-includes/general-template.php:2018 wp-includes/general-template.php:2816
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr "j. F Y"
 
 #: wp-includes/customize/class-wp-customize-media-control.php:248
 #: wp-includes/customize/class-wp-customize-media-control.php:254
@@ -22843,12 +22843,6 @@ msgstr "%1$s und %2$s"
 msgid "This post is password protected. Enter the password to view comments."
 msgstr "Dieser Beitrag ist passwortgeschützt. Um die Kommentare anzuzeigen, musst du das Passwort eingeben."
 
-#. translators: Daily archives date format. See
-#. https://www.php.net/manual/datetime.format.php
-#: wp-includes/theme-compat/sidebar.php:60
-msgid "l, F jS, Y"
-msgstr "l, j. F Y"
-
 #. translators: 1: Site name, 2: WordPress
 #: wp-includes/theme-compat/footer.php:26
 msgid "%1$s is proudly powered by %2$s"
@@ -22876,6 +22870,12 @@ msgstr "Du hast das Archiv von %1$s nach <strong>‚%2$s‘</strong> durchsucht.
 #: wp-includes/theme-compat/sidebar.php:46
 msgid "You are currently browsing the archives for the %s category."
 msgstr "Du befindest dich im Archiv der Kategorie %s."
+
+#. translators: Daily archives date format. See
+#. https://www.php.net/manual/datetime.format.php
+#: wp-includes/theme-compat/sidebar.php:60
+msgid "l, F jS, Y"
+msgstr "l, j. F Y"
 
 #: wp-includes/class-wp-taxonomy.php:630
 msgid "Choose from the most used tags"
@@ -23449,20 +23449,6 @@ msgstr "Neuen Benutzern erlauben, sich zu registrieren"
 msgid "Sorry, you are not allowed to access details of this post."
 msgstr "Du bist leider nicht berechtigt, auf Details dieses Beitrags zuzugreifen."
 
-#: wp-includes/class-wp-xmlrpc-server.php:3804
-#: wp-includes/class-wp-xmlrpc-server.php:4000
-msgid "Invalid comment status."
-msgstr "Der Kommentarstatus ist ungültig."
-
-#: wp-includes/class-wp-xmlrpc-server.php:3745
-#: wp-includes/class-wp-xmlrpc-server.php:3907
-#: wp-includes/class-wp-xmlrpc-server.php:3977 wp-includes/comment.php:2990
-#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:443
-#: wp-admin/comment.php:81 wp-admin/comment.php:293
-#: wp-admin/edit-comments.php:297
-msgid "Invalid comment ID."
-msgstr "Die Kommentar-ID ist ungültig."
-
 #: wp-includes/class-wp-customize-nav-menus.php:961
 #: wp-includes/class-wp-xmlrpc-server.php:1512
 #: wp-includes/class-wp-xmlrpc-server.php:2106
@@ -23508,6 +23494,20 @@ msgstr "Der Inhaltstyp ist ungültig."
 #: wp-includes/revision.php:366 wp-admin/includes/comment.php:259
 msgid "Invalid post ID."
 msgstr "Die Beitrags-ID ist ungültig."
+
+#: wp-includes/class-wp-xmlrpc-server.php:3804
+#: wp-includes/class-wp-xmlrpc-server.php:4000
+msgid "Invalid comment status."
+msgstr "Der Kommentarstatus ist ungültig."
+
+#: wp-includes/class-wp-xmlrpc-server.php:3745
+#: wp-includes/class-wp-xmlrpc-server.php:3907
+#: wp-includes/class-wp-xmlrpc-server.php:3977 wp-includes/comment.php:2990
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:443
+#: wp-admin/comment.php:81 wp-admin/comment.php:293
+#: wp-admin/edit-comments.php:297
+msgid "Invalid comment ID."
+msgstr "Die Kommentar-ID ist ungültig."
 
 #: wp-includes/class-wp-xmlrpc-server.php:7206
 msgid "The source URL and the target URL cannot both point to the same resource."
@@ -26656,6 +26656,12 @@ msgstr "Hinzufügen"
 msgid "Install"
 msgstr "Installieren"
 
+#: wp-includes/js/dist/block-editor.js:117012
+#: wp-includes/js/dist/block-editor.js:120112
+#: wp-admin/includes/dashboard.php:1416 wp-admin/setup-config.php:288
+msgid "Submit"
+msgstr "Absenden"
+
 #: wp-includes/class-wp-customize-widgets.php:805
 #: wp-includes/class-wp-editor.php:1399 wp-includes/media.php:5190
 #: wp-includes/js/dist/block-editor.js:68593
@@ -26680,12 +26686,6 @@ msgstr "Installieren"
 #: wp-admin/includes/class-wp-screen.php:1121
 msgid "Apply"
 msgstr "Anwenden"
-
-#: wp-includes/js/dist/block-editor.js:117012
-#: wp-includes/js/dist/block-editor.js:120112
-#: wp-admin/includes/dashboard.php:1416 wp-admin/setup-config.php:288
-msgid "Submit"
-msgstr "Absenden"
 
 #: wp-includes/class-wp-customize-manager.php:4863
 #: wp-includes/script-loader.php:1291 wp-admin/includes/dashboard.php:623

@@ -1,15 +1,32 @@
-# Translation of WordPress - 7.1.x - Development - Administration - Network Admin in Hungarian
-# This file is distributed under the same license as the WordPress - 7.1.x - Development - Administration - Network Admin package.
+# Translation of WordPress - 7.2.x - Development - Administration - Network Admin in Hungarian
+# This file is distributed under the same license as the WordPress - 7.2.x - Development - Administration - Network Admin package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-11-05 16:13:38+0000\n"
+"PO-Revision-Date: 2026-12-08 19:14:22+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: GlotPress/4.1.0\n"
 "Language: hu\n"
-"Project-Id-Version: WordPress - 7.1.x - Development - Administration - Network Admin\n"
+"Project-Id-Version: WordPress - 7.2.x - Development - Administration - Network Admin\n"
+
+#: wp-admin/network/users.php:289
+msgid "You can sort the table by clicking on any of the table headings."
+msgstr "Sorbarendezhetjük a táblázatot az oszlopfejlécekre történő kattintással."
+
+#: wp-admin/network/sites.php:32
+msgid "This is the main table of all sites on this network."
+msgstr "Ez a fő táblázat az összes webhellyel ebben a hálózatban."
+
+#. translators: %s: New network admin email address.
+#: wp-admin/network/settings.php:184
+msgid "The network admin email address has not been updated yet. Please check the inbox at %s for a confirmation email."
+msgstr "A hálózat admin e-mail cím még nem került módosításra. Ellenőrizzük a(z) %s címre küldött megerősítő e-mailt."
+
+#: wp-admin/network/settings.php:165
+msgid "Network admin email updated."
+msgstr "Hálózat admin e-mail cím módosítva."
 
 #: wp-admin/network/users.php:343
 msgid "No users were deleted because no user was selected for content reassignment."
@@ -53,17 +70,17 @@ msgstr "A %s webhelyet törlésre készülünk kijelölni."
 msgid "You are about to remove the deletion flag from the site %s."
 msgstr "A törlési jelzőt a %s webhelyről készülünk eltávolítani."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:796
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:737
 msgid "Flag for Deletion"
 msgstr "Törlésre jelölés"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:785
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:726
 msgctxt "site"
 msgid "Remove Deletion Flag"
 msgstr "Törlési jelző eltávolítása"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:265
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:257
 msgid "Flagged for Deletion <span class=\"count\">(%s)</span>"
 msgid_plural "Flagged for Deletion <span class=\"count\">(%s)</span>"
 msgstr[0] "Törlésre jelölve <span class=\"count\">(%s)</span>"
@@ -90,7 +107,7 @@ msgstr "A webhely végleges törlése."
 msgid "Visit to go to the front-end of the live site."
 msgstr "Látogassuk meg az élő webhely front-endjét."
 
-#: wp-admin/network/settings.php:64
+#: wp-admin/network/settings.php:70
 msgid "<a href=\"https://developer.wordpress.org/advanced-administration/multisite/admin/settings/\">Documentation on Network Settings</a>"
 msgstr "<a href=\"https://developer.wordpress.org/advanced-administration/multisite/admin/settings/\">Dokumentáció a hálózati beállításokról</a>"
 
@@ -110,27 +127,27 @@ msgstr "https://developer.wordpress.org/advanced-administration/server/web-serve
 msgid "Missing site title."
 msgstr "Hiányzik az oldal neve."
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:218
+#: wp-admin/includes/class-wp-ms-users-list-table.php:225
 msgid "Table ordered by User Registered Date."
 msgstr "A táblázat felhasználó regisztrációs dátuma szerint van rendezve."
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:358
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:371
 msgid "Table ordered by Theme Name."
 msgstr "A táblázat sablon név szerint van rendezve."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:427
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:400
 msgid "Table ordered by Site Registered Date."
 msgstr "A táblázat az oldal regisztrációs ideje szerint van rendezve."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:426
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:399
 msgid "Table ordered by Last Updated."
 msgstr "A táblázat az utolsó frissítés dátuma szerint van rendezve."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:421
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:394
 msgid "Table ordered by Site Path."
 msgstr "A táblázat az oldal elérési útja szerint van rendezve."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:418
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:391
 msgid "Table ordered by Site Domain Name."
 msgstr "A táblázat a domain szerint van rendezve."
 
@@ -164,12 +181,12 @@ msgid "You should back up your existing %1$s and %2$s files."
 msgstr "Érdemes biztonsági másolatot készíteni a meglévő %1$s és %2$s fájlokról."
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:759
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:772
 msgid "Visit theme site for %s"
 msgstr "%s sablon megtekintése"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:772
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:785
 msgid "Child theme of %s"
 msgstr "%s gyermek sablonja"
 
@@ -178,7 +195,7 @@ msgctxt "site"
 msgid "Public"
 msgstr "Nyilvános"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:308
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:300
 msgctxt "site"
 msgid "Not spam"
 msgstr "Nem spam"
@@ -201,13 +218,13 @@ msgstr[1] "%s sablon a továbbiakban automatikusan frissül."
 msgid "Sorry, you are not allowed to change themes automatic update settings."
 msgstr "Sajnáljuk, nem engedélyezett az automatikus sablonfrissítés átállítása."
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:328
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:341
 msgid "No themes are currently available."
 msgstr "Nincs elérhető sablon."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:526
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:551
-#: wp-admin/includes/class-wp-ms-users-list-table.php:346
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:476
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:493
+#: wp-admin/includes/class-wp-ms-users-list-table.php:347
 msgid "Y/m/d g:i:s a"
 msgstr "Y.m.d. H:i:s"
 
@@ -217,7 +234,7 @@ msgid "It seems your network is running with Nginx web server. <a href=\"%s\">Le
 msgstr "Úgy tűnik, a hálózatunk Nginx web kiszolgálón működik. <a href=\"%s\">További tudnivalók a beálltásokról</a>."
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:258
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:250
 msgctxt "sites"
 msgid "Spam <span class=\"count\">(%s)</span>"
 msgid_plural "Spam <span class=\"count\">(%s)</span>"
@@ -225,28 +242,28 @@ msgstr[0] "<span class=\"count\">(%s)</span> spam"
 msgstr[1] "<span class=\"count\">(%s)</span> spam"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:252
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:244
 msgid "Mature <span class=\"count\">(%s)</span>"
 msgid_plural "Mature <span class=\"count\">(%s)</span>"
 msgstr[0] "<span class=\"count\">(%s)</span> lejárt"
 msgstr[1] "<span class=\"count\">(%s)</span> lejárt"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:246
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:238
 msgid "Archived <span class=\"count\">(%s)</span>"
 msgid_plural "Archived <span class=\"count\">(%s)</span>"
 msgstr[0] "<span class=\"count\">(%s)</span> archivált"
 msgstr[1] "<span class=\"count\">(%s)</span> archivált"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:240
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:232
 msgid "Public <span class=\"count\">(%s)</span>"
 msgid_plural "Public <span class=\"count\">(%s)</span>"
 msgstr[0] "<span class=\"count\">(%s)</span> nyilvános"
 msgstr[1] "<span class=\"count\">(%s)</span> nyilvános"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:233
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:225
 msgctxt "sites"
 msgid "All <span class=\"count\">(%s)</span>"
 msgid_plural "All <span class=\"count\">(%s)</span>"
@@ -254,14 +271,14 @@ msgstr[0] "<span class=\"count\">(%s)</span> összesen"
 msgstr[1] "<span class=\"count\">(%s)</span> összesen"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:420
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:433
 msgctxt "themes"
 msgid "Update Available <span class=\"count\">(%s)</span>"
 msgid_plural "Update Available <span class=\"count\">(%s)</span>"
 msgstr[0] "<span class=\"count\">(%s)</span> elérhető frissítés"
 msgstr[1] "<span class=\"count\">(%s)</span> elérhető frissítés"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:675
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:616
 msgid "Main"
 msgstr "Fő-"
 
@@ -282,14 +299,14 @@ msgstr "A következő webhelyeket kívánjuk törölni:"
 msgid "User could not be added to this site."
 msgstr "Ehhez a webhelyhez nem adható hozzá felhasználó."
 
-#: wp-admin/network/site-new.php:288
+#: wp-admin/network/site-new.php:293
 msgid "The username and a link to set the password will be mailed to this email address."
 msgstr "A felhasználónév, és a jelszó beállításához szükséges hivatkozás erre az e-mail címre kerül kiküldésre."
 
-#. translators: %s: New network admin email.
-#: wp-admin/network/settings.php:177
+#. translators: %s: New network admin email address.
+#: wp-admin/network/settings.php:213
 msgid "There is a pending change of the network admin email to %s."
-msgstr "A hálózati adminisztrátor e-mail címének módosítása függőben van, erre az e-mail címre: %s."
+msgstr "A hálózat admin e-mail címének módosítása függőben van, erre az e-mail címre: %s."
 
 #: wp-admin/includes/network.php:355
 msgid "Sub-domain Installation"
@@ -299,12 +316,12 @@ msgstr "Al-domain-es telepítés"
 msgid "Sub-directory Installation"
 msgstr "Alkönyvtáras telepítés"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:965
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:982
 msgid "Active Child Theme"
 msgstr "Gyermek sablon bekapcsolása"
 
 #. translators: %s: File size in kilobytes.
-#: wp-admin/network/settings.php:438
+#: wp-admin/network/settings.php:470
 msgid "%s KB"
 msgstr "%s KB"
 
@@ -338,11 +355,11 @@ msgstr "Sajnáljuk, nem engedélyezett ezen a hálózaton webhelyek létrehozás
 msgid "Sorry, you are not allowed to edit this site."
 msgstr "Sajnáljuk, nem engedélyezett ezen webhely szerkesztése."
 
-#: wp-admin/network/settings.php:385
+#: wp-admin/network/settings.php:417
 msgid "The email address of the first comment author on a new site."
 msgstr "Az első hozzászólás írójának e-mail címe az új webhelyen."
 
-#: wp-admin/network/settings.php:381
+#: wp-admin/network/settings.php:413
 msgid "First Comment Email"
 msgstr "Első hozzászólás e-mail"
 
@@ -366,7 +383,7 @@ msgctxt "theme"
 msgid "%1$s by %2$s"
 msgstr "%1$s szerzője %2$s"
 
-#: wp-admin/network/site-new.php:230
+#: wp-admin/network/site-new.php:235
 msgid "Only lowercase letters (a-z), numbers, and hyphens are allowed."
 msgstr "Kizárólag az angol abc kisbetűi (a-z), számok és kötőjel használata az engedélyezett."
 
@@ -419,64 +436,64 @@ msgstr "Úgy tűnik, hogy az Apache %s modul nincs telepítve."
 msgid "Please make sure the Apache %s module is installed as it will be used at the end of this installation."
 msgstr "Meg kell bizonyosodni róla, hogy az Apache %s modul telepítve van-e, mert a telepítés befejezését követően szükség lesz rá."
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:196
-#: wp-admin/includes/class-wp-ms-users-list-table.php:218
+#: wp-admin/includes/class-wp-ms-users-list-table.php:197
+#: wp-admin/includes/class-wp-ms-users-list-table.php:225
 msgctxt "user"
 msgid "Registered"
 msgstr "Regisztrálva"
 
 #. translators: Number of users.
-#: wp-admin/includes/class-wp-ms-users-list-table.php:159
+#: wp-admin/includes/class-wp-ms-users-list-table.php:171
 msgid "Super Admin <span class=\"count\">(%s)</span>"
 msgid_plural "Super Admins <span class=\"count\">(%s)</span>"
 msgstr[0] "Főadmin <span class=\"count\">(%s)</span>"
 msgstr[1] "Főadmin <span class=\"count\">(%s)</span>"
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:117
+#: wp-admin/includes/class-wp-ms-users-list-table.php:121
 msgctxt "user"
 msgid "Not spam"
 msgstr "Nem spam"
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:116
+#: wp-admin/includes/class-wp-ms-users-list-table.php:120
 msgctxt "user"
 msgid "Mark as spam"
 msgstr "Spam-nek jelöl"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:765
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:778
 msgid "Visit Theme Site"
 msgstr "Látogatás a sablon webhelyére"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:722
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:735
 msgid "Broken Theme:"
 msgstr "Sérült sablon:"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:628
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:641
 msgid "Network Disable %s"
 msgstr "%s kikapcsolása a hálózaton"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:625
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:638
 msgid "Disable %s"
 msgstr "%s kikapcsolása"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:602
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:615
 msgid "Network Enable %s"
 msgstr "%s hálózat bekapcsolása"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:599
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:612
 msgid "Enable %s"
 msgstr "%s bekapcsolása"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:487
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:635
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:500
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:648
 msgid "Network Disable"
 msgstr "Kikapcsolás a hálózatban"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:429
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:442
 msgctxt "themes"
 msgid "Broken <span class=\"count\">(%s)</span>"
 msgid_plural "Broken <span class=\"count\">(%s)</span>"
@@ -484,7 +501,7 @@ msgstr[0] "<span class=\"count\">(%s)</span> sérült"
 msgstr[1] "<span class=\"count\">(%s)</span> sérült"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:411
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:424
 msgctxt "themes"
 msgid "Disabled <span class=\"count\">(%s)</span>"
 msgid_plural "Disabled <span class=\"count\">(%s)</span>"
@@ -492,7 +509,7 @@ msgstr[0] "<span class=\"count\">(%s)</span> kikapcsolva"
 msgstr[1] "<span class=\"count\">(%s)</span> kikapcsolva"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:402
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:415
 msgctxt "themes"
 msgid "Enabled <span class=\"count\">(%s)</span>"
 msgid_plural "Enabled <span class=\"count\">(%s)</span>"
@@ -500,59 +517,54 @@ msgstr[0] "<span class=\"count\">(%s)</span> bekapcsolva"
 msgstr[1] "<span class=\"count\">(%s)</span> bekapcsolva"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:393
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:406
 msgctxt "themes"
 msgid "All <span class=\"count\">(%s)</span>"
 msgid_plural "All <span class=\"count\">(%s)</span>"
 msgstr[0] "Összes <span class=\"count\">(%s)</span>"
 msgstr[1] "Összes <span class=\"count\">(%s)</span>"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:326
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:339
 msgid "No themes found."
 msgstr "Nem találhatóak sablonok."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:820
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:761
 msgctxt "verb; site"
 msgid "Archive"
 msgstr "Összes bejegyzés"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:809
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:750
 msgid "Unarchive"
 msgstr "Visszaállít"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:530
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:479
 msgid "Never"
 msgstr "Soha"
 
-#. translators: 1: Site title, 2: Site tagline.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:502
-msgid "%1$s &#8211; %2$s"
-msgstr "%1$s &#8211; %2$s"
-
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:388
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:427
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:361
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:400
 #: wp-admin/network/site-info.php:191
 msgctxt "site"
 msgid "Registered"
 msgstr "Regisztrálva"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:387
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:426
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:360
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:399
 #: wp-admin/network/site-info.php:195
 msgid "Last Updated"
 msgstr "Utoljára frissítve"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:833
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:774
 msgctxt "site"
 msgid "Not Spam"
 msgstr "Nem spam"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:307
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:299
 msgctxt "site"
 msgid "Mark as spam"
 msgstr "Spam-nek jelöl"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:218
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:210
 msgid "No sites found."
 msgstr "Nincsenek webhelyek."
 
@@ -562,7 +574,7 @@ msgid "Mature"
 msgstr "Korosztályos"
 
 #: wp-admin/includes/class-wp-ms-sites-list-table.php:39
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:844
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:785
 #: wp-admin/network/site-info.php:204
 msgctxt "site"
 msgid "Spam"
@@ -578,7 +590,7 @@ msgid "A password reset link will be sent to the user via email."
 msgstr "A jelszóváltoztatás hivatkozását e-mailben fogjuk megküldeni."
 
 #. translators: 1: NOBLOGREDIRECT, 2: wp-config.php
-#: wp-admin/network/settings.php:223
+#: wp-admin/network/settings.php:255
 msgid "If registration is disabled, please set %1$s in %2$s to a URL you will redirect visitors to if they visit a non-existent site."
 msgstr "Amennyiben a regisztráció kikapcsolt állapotú, állítsuk be a %2$s fájlban a %1$s értéket, hogy milyen URL címre kívánjuk átirányítani a látogatókat, akik egy nem létező webhelyet kívánnak megtekinteni."
 
@@ -671,11 +683,11 @@ msgstr "%s webhely archívumból történő visszaállítására készülünk."
 msgid "The requested site does not exist."
 msgstr "A kért oldal nem létezik."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:420
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:393
 msgid "Path"
 msgstr "Útvonal"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:417
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:390
 msgid "Domain"
 msgstr "domain"
 
@@ -730,11 +742,11 @@ msgid "Delete Themes"
 msgstr "Sablonok törlése"
 
 #. translators: Hidden accessibility text.
-#: wp-admin/network/settings.php:445
+#: wp-admin/network/settings.php:477
 msgid "Size in kilobytes"
 msgstr "Méret (kilobyte)"
 
-#: wp-admin/network/settings.php:427
+#: wp-admin/network/settings.php:459
 msgid "Allowed file types. Separate types by spaces."
 msgstr "Engedélyezett fájltípusok, szóközzel elválasztva."
 
@@ -821,15 +833,15 @@ msgstr "Az alkönyvtáras hálózatok lehetséges, hogy nem teljesen kompatibili
 msgid "Add the designated lines of code to wp-config.php (just before <code>/*...stop editing...*/</code>) and <code>.htaccess</code> (replacing the existing WordPress rules)."
 msgstr "Illesszük be a szükséges sorokat a wp-config.php (<code>/*... Ennyi volt, kellemes blogolást!...*/</code> sor elé) és a <code>.htaccess</code> (lecserélve az ott lévő WordPress szabályokat) fájlokba."
 
-#: wp-admin/network/settings.php:457
+#: wp-admin/network/settings.php:489
 msgid "Language Settings"
 msgstr "Nyelv beállításai"
 
-#: wp-admin/network/settings.php:249
+#: wp-admin/network/settings.php:281
 msgid "Allow site administrators to add new users to their site via the \"Users &rarr; Add User\" page"
 msgstr "Engedélyezi a webhely adminisztrátoroknak egy új felhasználó hozzáadását a \"Felhasználók &rarr; Új hozzáadása\" oldalon keresztül"
 
-#: wp-admin/network/settings.php:58
+#: wp-admin/network/settings.php:64
 msgid "Super admins can no longer be added on the Options screen. You must now go to the list of existing users on Network Admin > Users and click on Username or the Edit action link below that name. This goes to an Edit User page where you can check a box to grant super admin privileges."
 msgstr "Fő adminokat a Beállítások képernyőn a továbbiakban nem lehet hozzáadni. Mostantól ez a felhasználók listájából érhető el a Hálózati Admin > Felhasználók és a felhasználó nevére kattintással, vagy a Szerkesztés hivatkozással. Ezzel a felhasználó szerkesztő oldalra jutunk, ahol be kell jelölni az ajánlatok közül a megadni kívánt jogokat."
 
@@ -862,7 +874,7 @@ msgid "Site options updated."
 msgstr "Webhely opciók frissítve."
 
 #. translators: 1: Dashboard URL, 2: Network admin edit URL.
-#: wp-admin/network/site-new.php:174
+#: wp-admin/network/site-new.php:179
 msgid "Site added. <a href=\"%1$s\">Visit Dashboard</a> or <a href=\"%2$s\">Edit Site</a>"
 msgstr "Webhely hozzáadva. <a href=\"%1$s\">Vezérlőpult meglátogatása</a> vagy <a href=\"%2$s\">Webhely szerkesztése</a>"
 
@@ -880,7 +892,7 @@ msgstr "Ameddig egy sablon aktív a főoldalon, addig nem lehetséges a törlés
 
 #: wp-admin/network/themes.php:316
 msgid "Themes can be enabled on a site by site basis by the network admin on the Edit Site screen (which has a Themes tab); get there via the Edit action link on the All Sites screen. Only network admins are able to install or edit themes."
-msgstr "A sablonokat webhelyenként engedélyezheti a hálózat adminisztrátora a Szerkesztés képernyőn (amelynek van Sablonok füle), ahová a Minden webhely képernyőn lévő Szerkesztés hivatkozáson keresztül juthatunk. Csak a hálózat adminisztrátorok tudnak sablonokat telepíteni és szerkeszteni."
+msgstr "A sablonokat webhelyenként engedélyezheti a hálózat adminisztrátora a Szerkesztés képernyőn (amelynek van Sablonok füle), ahová a Minden webhely képernyőn lévő Szerkesztés hivatkozáson keresztül juthatunk. Csak a hálózat adminok tudnak sablonokat telepíteni és szerkeszteni."
 
 #: wp-admin/network/themes.php:197
 msgid "No, return me to the theme list"
@@ -954,7 +966,7 @@ msgstr "Egy Szerkesztés hivatkozás egy külön Webhely szerkesztése képerny�
 msgid "Add Site takes you to the screen for adding a new site to the network. You can search for a site by Name, ID number, or IP address. Screen Options allows you to choose how many sites to display on one page."
 msgstr "Az &#8220;Új webhely hozzáadása&#8221; az új webhely hozzáadása oldalra visz, ahol a webhelyek között kereshetünk név, azonosító szám (ID), vagy IP cím alapján. A Képernyő opciók fülön lehetőség van kiválasztani, hány webhely jelenjen meg egy oldalon."
 
-#: wp-admin/network/settings.php:247
+#: wp-admin/network/settings.php:279
 msgid "Add Users"
 msgstr "Új felhasználó létrehozása"
 
@@ -1018,7 +1030,7 @@ msgstr "E-mail címünk."
 msgid "What would you like to call your network?"
 msgstr "Mi legyen a neve a hálózatnak?"
 
-#: wp-admin/includes/network.php:379 wp-admin/network/settings.php:159
+#: wp-admin/includes/network.php:379 wp-admin/network/settings.php:196
 msgid "Network Title"
 msgstr "Hálózat neve"
 
@@ -1103,7 +1115,7 @@ msgstr "Az alkönyvtár választási lehetőség kikapcsolásra kerül, ha a tel
 
 #: wp-admin/network.php:65
 msgid "Once you add this code and refresh your browser, multisite should be enabled. This screen, now in the Network Admin navigation menu, will keep an archive of the added code. You can switch between Network Admin and Site Admin by clicking on the Network Admin or an individual site name under the My Sites dropdown in the Toolbar."
-msgstr "Miután beillesztette ezt a kódot és frissítette a böngészőt, a multisite funkció engedélyezve lesz. Ez a képernyő – amely mostantól a „Hálózati adminisztráció” navigációs menüben található – archiválja a hozzáadott kódot. A „Hálózati adminisztráció” és a „Webhely-adminisztráció” között úgy válthat, hogy rákattint a „Hálózati adminisztráció” elemre, vagy az eszköztár „Saját webhelyek” legördülő menüjében egy adott webhely nevére."
+msgstr "Miután beillesztette ezt a kódot és frissítette a böngészőt, a multisite funkció engedélyezve lesz. Ez a képernyő – amely mostantól a „Hálózati adminisztráció” navigációs menüben található – archiválja a hozzáadott kódot. A „Hálózat adminisztráció” és a „Webhely adminisztráció” között úgy válthat, hogy rákattint a „Hálózati adminisztráció” elemre, vagy az eszköztár „Saját webhelyek” legördülő menüjében egy adott webhely nevére."
 
 #: wp-admin/network.php:63
 msgid "The next screen for Network Setup will give you individually-generated lines of code to add to your wp-config.php and .htaccess files. Make sure the settings of your FTP client make files starting with a dot visible, so that you can find .htaccess; you may have to create this file if it really is not there. Make backup copies of those two files."
@@ -1128,7 +1140,7 @@ msgstr "A Hálózat létrehozása panel nem a WordPress MU hálózatoké."
 #. translators: %s: User login.
 #: wp-admin/network/users.php:88 wp-admin/network/users.php:127
 msgid "Warning! User cannot be modified. The user %s is a network administrator."
-msgstr "Figyelem! A felhasználó nem módosítható. %s egy hálózat-adminisztrátor."
+msgstr "Figyelem! A felhasználó nem módosítható. %s egy hálózat adminisztrátor."
 
 #: wp-admin/network/site-new.php:26
 msgid "If the admin email for the new site does not exist in the database, a new user will also be created."
@@ -1142,7 +1154,7 @@ msgstr "Törléshez, Archiváláshoz és Szemétnek nyilvánításhoz megerősí
 msgid "Hovering over each site reveals seven options (three for the primary site):"
 msgstr "Ha a webhely fölé visszük az egeret megjelenik hét lehetőség (az elsődleges oldalnál csak három):"
 
-#: wp-admin/network/settings.php:52
+#: wp-admin/network/settings.php:58
 msgid "Operational settings has fields for the network&#8217;s name and admin email."
 msgstr "Működési beállításokban találhatók a hálózat nevével és az admin e-mail címével kapcsolatos mezők."
 
@@ -1154,7 +1166,7 @@ msgstr "A csoportos művelet véglegesen törölni fogja a kijelölt felhasznál
 msgid "You can also go to the user&#8217;s profile page by clicking on the individual username."
 msgstr "Egy kattintás az egyén felhasználónevére, és a felhasználó adatlapjára léphetünk."
 
-#: wp-admin/network/settings.php:55
+#: wp-admin/network/settings.php:61
 msgid "Upload settings control the size of the uploaded files and the amount of available upload space for each site. You can change the default value for specific sites when you edit a particular site. Allowed file types are also listed (space separated only)."
 msgstr "A feltöltési beállítással meghatározható a feltölthető fájlok mérete és a holnapok által felhasználható tárterületet. Az alap érték holnaponként változtatható, amikor az adott lapot szerkesztjük. A megengedett fájltipusok listája is itt található (szóközzel kell elválasztani)."
 
@@ -1165,10 +1177,6 @@ msgstr "Egy már létező felhasználót felruházhatunk szuper adminsztrátori 
 #: wp-admin/network/user-new.php:23
 msgid "Users who are signed up to the network without a site are added as subscribers to the main or primary dashboard site, giving them profile pages to manage their accounts. These users will only see Dashboard and My Sites in the main navigation until a site is created for them."
 msgstr "Azok a felhasználók, akik feliratkoznak a hálózatunkra az elsődleges webhely feliratkozói lesznek, vagy az elsődleges vezérlőpult webhely feliratkozói, ahol kapnak egy adatlap oldalt, hogy kezeljék a fiókjukat. Ezek a felhasználók akkortól láthatják a Vezérlőpultot és a Webhelyeim menüt, amikor új webhelyet hoznak létre."
-
-#: wp-admin/network/users.php:289
-msgid "You can sort the table by clicking on any of the table headings and switch between list and excerpt views by using the icons above the users list."
-msgstr "A vastagon szedett fejlécre történő kattintással a táblázat rendezhető, a lista és összesítő nézet között lehet váltani a jobb felső részen található ikon használatával."
 
 #: wp-admin/network/users.php:286
 msgid "This table shows all users across the network and the sites to which they are assigned."
@@ -1190,23 +1198,19 @@ msgstr "Ha a hálózat adminisztrátora letilt egy sablont, ami éppen használa
 msgid "This screen enables and disables the inclusion of themes available to choose in the Appearance menu for each site. It does not activate or deactivate which theme a site is currently using."
 msgstr "Ezen a képernyőn engedélyezni vagy tiltani lehet a Megjelenés menübe kerülő sablonokat a holnapokhoz. De a már használatban lévő sablonokat nem lehet ezzel az eszközzel kikapcsolni."
 
-#: wp-admin/network/sites.php:32
-msgid "This is the main table of all sites on this network. Switch between list and excerpt views by using the icons above the right side of the table."
-msgstr "Ez a fő táblázat tartalmazza a hálózat minden webhelyét. A lista- és összefoglaló nézet között váltani a táblázat jobb felső részén található ikonnal lehetséges."
-
-#: wp-admin/network/settings.php:57
+#: wp-admin/network/settings.php:63
 msgid "Menu setting enables/disables the plugin menus from appearing for non super admins, so that only super admins, not site admins, have access to activate plugins."
 msgstr "A menü beállítással engedélyezhető/letiltható a Bővítmények menü megjelenítése nem szuper adminok számára. Vagyis csak a szuper adminok láthassák, még a hálózat adminisztrátorai sem."
 
-#: wp-admin/network/settings.php:54
+#: wp-admin/network/settings.php:60
 msgid "New site settings are defaults applied when a new site is created in the network. These include welcome email for when a new site or user account is registered, and what&#8127;s put in the first post, page, comment, comment author, and comment URL."
 msgstr "Az új webhely beállítások alapértelmezett értékeket tartalmaznak a hálózaton regisztrálandó új webhelyek számára. Ez tartalmazza az üdvözlő levél szövegeket, új felhasználói fiók vagy webhely létrehozásakor, az első bejegyzés tartalmát, az első oldalt, az első hozzászólást, a hozzászólás szerzőjét, és a szerző hivatkozását."
 
-#: wp-admin/network/settings.php:53
+#: wp-admin/network/settings.php:59
 msgid "Registration settings can disable/enable public signups. If you let others sign up for a site, install spam plugins. Spaces, not commas, should separate names banned as sites for this network."
 msgstr "A regisztrációs beállítások ki- és bekapcsolhatóak. Amennyiben a webhelyen más bejelentkezés (is) engedélyezett, érdemes egy spam-szűrő bővítményt telepíteni. Szóközzel - nem vesszővel - lehet a hálózatból kitiltott neveket elválasztani."
 
-#: wp-admin/network/settings.php:51
+#: wp-admin/network/settings.php:57
 msgid "This screen sets and changes options for the network as a whole. The first site is the main site in the network and network options are pulled from that original site&#8217;s options."
 msgstr "Ez a képernyőbeállítás beállítja és változtatja az egész hálózat beállításait. Az első webhely a hálózat fő webhelyje és a hálózati beállítások össze vannak kötve az eredeti webhely beállításokkal."
 
@@ -1219,11 +1223,11 @@ msgstr "A következő szavak a WordPress funkciók számára vannak fenntartva, 
 msgid "If your browser does not start loading the next page automatically, click this link:"
 msgstr "Amennyiben a böngésző nem kezdi el automatikusan betölteni a következő oldalt, akkor kattintsunk erre a hivatkozásra:"
 
-#: wp-admin/network/settings.php:312
+#: wp-admin/network/settings.php:344
 msgid "If you want to ban domains from site registrations. One domain per line."
 msgstr "Amennyiben meghatározott domain végződéseket ki kívánunk tiltani a webhely regisztrációból. Soronként egy domain."
 
-#: wp-admin/network/settings.php:292
+#: wp-admin/network/settings.php:324
 msgid "If you want to limit site registrations to certain domains. One domain per line."
 msgstr "Amennyiben a webhely regisztrációkat meghatározott domainekre kívánjuk korlátozni. Soronként egy domain."
 
@@ -1271,32 +1275,32 @@ msgstr "Sajnáljuk, nem engedélyezett az aktuális webhely módosítása."
 msgid "There was an error creating the user."
 msgstr "Hiba történt a felhasználó létrehozása közben."
 
-#: wp-admin/network/settings.php:423
+#: wp-admin/network/settings.php:455
 msgid "Upload file types"
 msgstr "Feltölthető fájl típusok"
 
 #. translators: %s: Number of megabytes to limit uploads to.
-#: wp-admin/network/settings.php:408
+#: wp-admin/network/settings.php:440
 msgid "Limit total size of files uploaded to %s MB"
 msgstr "%s MB a fájlok teljes feltöltési mérethatára"
 
-#: wp-admin/network/settings.php:394
+#: wp-admin/network/settings.php:426
 msgid "The URL for the first comment on a new site."
 msgstr "Első hozzászólás URL egy új webhelyen."
 
-#: wp-admin/network/settings.php:376
+#: wp-admin/network/settings.php:408
 msgid "The author of the first comment on a new site."
 msgstr "Első hozzászólás szerzője egy új webhelyen."
 
-#: wp-admin/network/settings.php:367
+#: wp-admin/network/settings.php:399
 msgid "The first comment on a new site."
 msgstr "Első hozzászólás egy új webhelyen."
 
-#: wp-admin/network/settings.php:357
+#: wp-admin/network/settings.php:389
 msgid "The first page on a new site."
 msgstr "Első oldal egy új webhelyen."
 
-#: wp-admin/network/settings.php:347
+#: wp-admin/network/settings.php:379
 msgid "The first post on a new site."
 msgstr "Első bejegyzés az új webhelyen."
 
@@ -1304,39 +1308,39 @@ msgstr "Első bejegyzés az új webhelyen."
 msgid "All done!"
 msgstr "Minden elkészült!"
 
-#: wp-admin/network/settings.php:217
+#: wp-admin/network/settings.php:249
 msgid "Both sites and user accounts can be registered"
 msgstr "Webhelyeket és felhasználói fiókokat is létre lehet hozni"
 
-#: wp-admin/network/settings.php:216
+#: wp-admin/network/settings.php:248
 msgid "Logged in users may register new sites"
 msgstr "Belépett felhasználók hozhatnak létre új webhelyeket"
 
-#: wp-admin/network/settings.php:215
+#: wp-admin/network/settings.php:247
 msgid "User accounts may be registered"
 msgstr "Felhasználói fiókokat lehet létrehozni"
 
-#: wp-admin/network/settings.php:214
+#: wp-admin/network/settings.php:246
 msgid "Registration is disabled"
 msgstr "Regisztráció letiltva"
 
-#: wp-admin/network/settings.php:509
+#: wp-admin/network/settings.php:541
 msgid "Enable administration menus"
 msgstr "Adminisztrációs menü bekapcsolása"
 
-#: wp-admin/network/settings.php:399
+#: wp-admin/network/settings.php:431
 msgid "Upload Settings"
 msgstr "Beállítások feltöltése"
 
-#: wp-admin/network/settings.php:318
+#: wp-admin/network/settings.php:350
 msgid "New Site Settings"
 msgstr "Új webhely beállítások"
 
-#: wp-admin/network/settings.php:200
+#: wp-admin/network/settings.php:232
 msgid "Registration Settings"
 msgstr "Regisztráció beállításai"
 
-#: wp-admin/network/settings.php:156
+#: wp-admin/network/settings.php:193
 msgid "Operational Settings"
 msgstr "Műveletek beállításai"
 
@@ -1352,85 +1356,85 @@ msgstr "Hiányzó, vagy érvénytelen webhely cím."
 msgid "Next Sites"
 msgstr "Következő webhelyek"
 
-#: wp-admin/network/settings.php:402
+#: wp-admin/network/settings.php:434
 msgid "Site upload space"
 msgstr "Webhely feltöltési mérete"
 
-#: wp-admin/network/settings.php:327
+#: wp-admin/network/settings.php:359
 msgid "The welcome email sent to new site owners."
 msgstr "Az üdvözlő e-mail elküldve az új webhely tulajdonosoknak."
 
-#: wp-admin/network/settings.php:267
+#: wp-admin/network/settings.php:299
 msgid "Users are not allowed to register these sites. Separate names by spaces."
 msgstr "A felhasználók részére tiltott ezeket a webhelyeket regisztrálni. A neveket szóközzel kell elválasztani."
 
-#: wp-admin/network/settings.php:242
+#: wp-admin/network/settings.php:274
 msgid "Send the network admin an email notification every time someone registers a site or user account"
 msgstr "E-mail küldése a hálózati adminnak, amikor egy új webhelyet, vagy felhasználói fiókot regisztrálnak"
 
-#: wp-admin/includes/network.php:388 wp-admin/network/settings.php:166
+#: wp-admin/includes/network.php:388 wp-admin/network/settings.php:203
 msgid "Network Admin Email"
 msgstr "Hálózat admin e-mail címe"
 
-#: wp-admin/network/site-new.php:288
+#: wp-admin/network/site-new.php:293
 msgid "A new user will be created if the above email address is not in the database."
 msgstr "Új felhasználó jön létre, ha a fenti e-mail cím nincs az adatbázisban."
 
-#: wp-admin/network/site-new.php:280
+#: wp-admin/network/site-new.php:285
 msgid "Admin Email"
 msgstr "Adminisztrátor e-mail"
 
-#: wp-admin/network/menu.php:58 wp-admin/network/site-new.php:182
-#: wp-admin/network/site-new.php:192 wp-admin/network/site-new.php:300
+#: wp-admin/network/menu.php:58 wp-admin/network/site-new.php:187
+#: wp-admin/network/site-new.php:197 wp-admin/network/site-new.php:305
 #: wp-admin/network/sites.php:405
 msgid "Add Site"
 msgstr "Webhely hozzáadása"
 
-#: wp-admin/network/settings.php:460
+#: wp-admin/network/settings.php:492
 msgid "Default Language"
 msgstr "Alapértelmezett nyelv"
 
-#: wp-admin/network/settings.php:433
+#: wp-admin/network/settings.php:465
 msgid "Max upload file size"
 msgstr "Maximális feltölthető fájl méret"
 
-#: wp-admin/network/settings.php:390
+#: wp-admin/network/settings.php:422
 msgid "First Comment URL"
 msgstr "Első hozzászólás URL"
 
-#: wp-admin/network/settings.php:372
+#: wp-admin/network/settings.php:404
 msgid "First Comment Author"
 msgstr "Első hozzászólás szerzője"
 
-#: wp-admin/network/settings.php:362
+#: wp-admin/network/settings.php:394
 msgid "First Comment"
 msgstr "Első hozzászólás"
 
-#: wp-admin/network/settings.php:352
+#: wp-admin/network/settings.php:384
 msgid "First Page"
 msgstr "Első oldal"
 
-#: wp-admin/network/settings.php:337
+#: wp-admin/network/settings.php:369
 msgid "The welcome email sent to new users."
 msgstr "A felhasználót köszöntő e-mail elküldve az új felhasználóknak."
 
-#: wp-admin/network/settings.php:332
+#: wp-admin/network/settings.php:364
 msgid "Welcome User Email"
 msgstr "Felhasználót köszöntő e-mail"
 
-#: wp-admin/network/settings.php:322
+#: wp-admin/network/settings.php:354
 msgid "Welcome Email"
 msgstr "Köszöntő e-mail"
 
-#: wp-admin/network/settings.php:298
+#: wp-admin/network/settings.php:330
 msgid "Banned Email Domains"
 msgstr "Tiltott e-mail domainek"
 
-#: wp-admin/network/settings.php:273
+#: wp-admin/network/settings.php:305
 msgid "Limited Email Registrations"
 msgstr "Korlátozott e-mail regisztráció"
 
-#: wp-admin/network/settings.php:254
+#: wp-admin/network/settings.php:286
 msgid "Banned Names"
 msgstr "Tiltott nevek"
 
@@ -1438,11 +1442,11 @@ msgstr "Tiltott nevek"
 msgid "Add New User"
 msgstr "Új felhasználó hozzáadása"
 
-#: wp-admin/network/settings.php:235
+#: wp-admin/network/settings.php:267
 msgid "Registration notification"
 msgstr "Regisztrációs értesítő"
 
-#: wp-admin/network/settings.php:202
+#: wp-admin/network/settings.php:234
 msgid "Allow new registrations"
 msgstr "Új regisztrációk engedélyezése"
 
