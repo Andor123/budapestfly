@@ -8,11 +8,14 @@ use SuperbAddons\Admin\Controllers\Wizard\WizardController;
 use SuperbAddons\Admin\Pages\AdditionalCSSPage;
 use SuperbAddons\Admin\Pages\DashboardPage;
 use SuperbAddons\Admin\Pages\FormsPage;
+use SuperbAddons\Admin\Pages\PremiumPage;
 use SuperbAddons\Admin\Pages\SettingsPage;
 use SuperbAddons\Admin\Pages\SupportPage;
 use SuperbAddons\Admin\Pages\Wizard\PageWizardMainPage;
 use SuperbAddons\Admin\Utils\AdminLinkSource;
 use SuperbAddons\Admin\Utils\AdminLinkUtil;
+use SuperbAddons\Admin\Utils\PremiumPlans;
+use SuperbAddons\Admin\Utils\VisitorRestCheck;
 use SuperbAddons\Components\Admin\FeedbackModal;
 use SuperbAddons\Config\Capabilities;
 use SuperbAddons\Data\Controllers\RestController;
@@ -43,6 +46,9 @@ class DashboardController
     const SETTINGS = 'superbaddons-settings';
     const SUPPORT = 'superbaddons-support';
     const FORMS = 'superbaddons-forms';
+    // The slug of the premium plugin's own page. While that plugin is not active, the Premium
+    // page answers on it; once it is active, the same address shows its page instead.
+    const PREMIUM = 'spbhlprpro_products';
 
     const PAGE_WIZARD = 'superbaddons-page-wizard';
 
@@ -69,6 +75,7 @@ class DashboardController
         if (!KeyController::HasValidPremiumKey()) {
             add_action("admin_head", array($this, 'AdminMenuHighlightScripts'));
         }
+        add_action("admin_head", array($this, 'PremiumMenuStyle'));
         $this->HandleNotices();
     }
 
@@ -100,6 +107,30 @@ class DashboardController
         $this->hooks[self::ADDITIONAL_CSS] = add_submenu_page(self::MENU_SLUG, __('Superb Addons - Custom CSS', "superb-blocks"), __('Custom CSS', "superb-blocks"), $css_capability, self::ADDITIONAL_CSS, array($this, 'AdditionalCSS'));
         $this->hooks[self::SETTINGS] = add_submenu_page(self::MENU_SLUG, __('Superb Addons - Settings', "superb-blocks"), __('Settings', "superb-blocks"), Capabilities::ADMIN, self::SETTINGS, array($this, 'Settings'));
         $this->hooks[self::SUPPORT] = add_submenu_page(self::MENU_SLUG, __('Superb Addons - Get Help', "superb-blocks"), __('Get Help', "superb-blocks") . $this->GetAdminMenuNotification(), Capabilities::CONTRIBUTOR, self::SUPPORT, array($this, 'Support'));
+        if (self::IsPremiumPageAvailable()) {
+            $this->hooks[self::PREMIUM] = add_submenu_page(self::MENU_SLUG, __('Superb Addons - Premium', "superb-blocks"), $this->GetPremiumMenuLabel(), Capabilities::ADMIN, self::PREMIUM, array($this, 'Premium'));
+        }
+    }
+
+    // The Premium page is in the menu until the premium plugin is active and brings its own page.
+    public static function IsPremiumPageAvailable()
+    {
+        return !PremiumPage::IsPremiumPluginActive();
+    }
+
+    public static function GetPremiumPageUrl($anchor = '')
+    {
+        return admin_url('admin.php?page=' . self::PREMIUM) . ($anchor !== '' ? '#' . $anchor : '');
+    }
+
+    private function GetPremiumMenuLabel()
+    {
+        $label = '<span class="superbaddons-menu-premium">' . esc_html__('Premium', "superb-blocks") . '</span>';
+        // A license without the premium plugin: one step is left to do.
+        if (PremiumPage::GetState() === PremiumPage::STATE_SETUP) {
+            $label .= sprintf(' <span class="update-plugins count-1"><span class="plugin-count" aria-hidden="true">1</span><span class="screen-reader-text">%s</span></span>', esc_html__("One step left", "superb-blocks"));
+        }
+        return $label;
     }
 
     public function AdminMenuAdditions()
@@ -309,6 +340,27 @@ class DashboardController
     <?php
     }
 
+    // The star in front of "Premium" in the menu. The label itself keeps the menu's own colors.
+    public function PremiumMenuStyle()
+    {
+        if (!self::IsPremiumPageAvailable() || !current_user_can(Capabilities::ADMIN)) {
+            return;
+        }
+    ?>
+        <style>
+            #adminmenu .superbaddons-menu-premium::before {
+                content: "\f155";
+                font-family: dashicons;
+                font-size: 14px;
+                line-height: 1;
+                vertical-align: -2px;
+                margin-inline-end: 4px;
+                color: #ff9900;
+            }
+        </style>
+    <?php
+    }
+
     public function HandleNotices()
     {
         add_action('wp_loaded', function () {
@@ -392,6 +444,25 @@ class DashboardController
                 $this->enqueueForms();
                 break;
         }
+
+        if (isset($this->hooks[self::PREMIUM]) && $page_hook === $this->hooks[self::PREMIUM]) {
+            $this->enqueuePremium();
+        }
+
+        if ($page_hook !== $this->hooks[self::PAGE_WIZARD]) {
+            $this->enqueueVisitorRestCheck();
+        }
+    }
+
+    // The message for a site whose visitors can't reach the plugin's REST routes (see VisitorRestCheck)
+    private function enqueueVisitorRestCheck()
+    {
+        $data_script = VisitorRestCheck::GetInlineScript();
+        if ($data_script === '' || !VisitorRestCheck::SiteHasForms()) {
+            return;
+        }
+        wp_enqueue_script('superb-addons-visitor-rest-check', SUPERBADDONS_ASSETS_PATH . '/js/admin/visitor-rest-check.js', array(), SUPERBADDONS_VERSION, true);
+        wp_add_inline_script('superb-addons-visitor-rest-check', $data_script, 'before');
     }
 
     private function enqueueCommonStyles()
@@ -542,6 +613,11 @@ class DashboardController
     {
         wp_enqueue_script('superb-addons-troubleshooting', SUPERBADDONS_ASSETS_PATH . '/js/admin/troubleshooting.js', array('jquery', 'wp-i18n'), SUPERBADDONS_VERSION, true);
         ScriptTranslations::Set('superb-addons-troubleshooting');
+        // For the scan's step that looks at the REST routes as a visitor does (see VisitorRestCheck)
+        $visitor_rest_script = VisitorRestCheck::GetInlineScript();
+        if ($visitor_rest_script !== '') {
+            wp_add_inline_script('superb-addons-troubleshooting', $visitor_rest_script, 'before');
+        }
         wp_localize_script('superb-addons-troubleshooting', 'superbaddonstroubleshooting_g', array(
             "rest" => array(
                 "base" => \get_rest_url(),
@@ -599,6 +675,10 @@ class DashboardController
                     "text" => esc_html__("Re-verifying License Key", "superb-blocks"),
                     "errorText" => esc_html__("License could not be verified", "superb-blocks"),
                     "successText" => esc_html__("License Key Verified", "superb-blocks"),
+                ),
+                "visitorrest" => array(
+                    "title" => esc_html__("Visitor Access", "superb-blocks"),
+                    "text" => esc_html__("Checking forms and Add to Cart as a visitor", "superb-blocks"),
                 ),
                 "cacheclear" => array(
                     "title" => esc_html__("Cache Status", "superb-blocks"),
@@ -709,6 +789,39 @@ class DashboardController
             /* translators: %d: number of forms using this integration */
             "in_use_badge" => esc_html__("In use on %d forms", "superb-blocks"),
             "search_placeholder" => esc_attr__("Search settings...", "superb-blocks"),
+            "rest" => array(
+                "base" => \get_rest_url(),
+                "namespace" => RestController::REST_NAMESPACE,
+                "nonce" => wp_create_nonce("wp_rest"),
+                "routes" => array(
+                    "settings" => SettingsController::SETTINGS_ROUTE,
+                )
+            )
+        ));
+    }
+
+    private function enqueuePremium()
+    {
+        wp_enqueue_style(
+            'superb-addons-admin-upgrade',
+            SUPERBADDONS_ASSETS_PATH . '/css/admin-upgrade.min.css',
+            array('superb-addons-admin-dashboard'),
+            SUPERBADDONS_VERSION
+        );
+        wp_enqueue_script('superb-addons-upgrade', SUPERBADDONS_ASSETS_PATH . '/js/admin/upgrade.js', array(), SUPERBADDONS_VERSION, true);
+        $premium_page_state = PremiumPage::GetState();
+        wp_localize_script('superb-addons-upgrade', 'superbaddonsupgrade_g', array(
+            "state" => $premium_page_state,
+            // Prices are only on the page while it sells, so only then are they looked up.
+            "offers" => $premium_page_state === PremiumPage::STATE_SALES ? PremiumPlans::GetOffers() : array(),
+            // Where the browser remembers an open checkout. The sites of a network on one domain share that storage.
+            "storage_key" => 'superbaddons_checkout_pending' . (is_multisite() ? '_' . get_current_blog_id() : ''),
+            "i18n" => array(
+                // Shown as text by the script, so they are not escaped here.
+                "invalid_key" => __("That does not look like a license key. It has 20 letters and numbers in four groups of five.", "superb-blocks"),
+                "error" => __("The license key could not be checked. Please try again, or contact support if the problem persists.", "superb-blocks"),
+                "expired" => __("This page has been open for a while. Reload it, then enter your license key again.", "superb-blocks"),
+            ),
             "rest" => array(
                 "base" => \get_rest_url(),
                 "namespace" => RestController::REST_NAMESPACE,
@@ -1025,12 +1138,22 @@ class DashboardController
         $this->DashboardPageSetup(FormsPage::class);
     }
 
+    public function Premium()
+    {
+        $this->DashboardPageSetup(PremiumPage::class);
+    }
+
     private function DashboardPageSetup($page_class, $hide_navigation_items = false, $theme_designer = false)
     {
     ?>
         <div class="superbaddons-wrap">
             <?php new Navigation($hide_navigation_items, $theme_designer); ?>
             <div class="superbaddons-wrap-inner">
+                <?php
+                if (!$hide_navigation_items) {
+                    VisitorRestCheck::RenderNotice();
+                }
+                ?>
                 <?php new $page_class(); ?>
             </div>
         </div>

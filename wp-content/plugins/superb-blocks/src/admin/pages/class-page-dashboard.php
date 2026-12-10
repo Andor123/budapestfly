@@ -8,6 +8,9 @@ use SuperbAddons\Admin\Controllers\DashboardController;
 use SuperbAddons\Admin\Controllers\Wizard\WizardController;
 use SuperbAddons\Admin\Utils\AdminLinkSource;
 use SuperbAddons\Admin\Utils\AdminLinkUtil;
+use SuperbAddons\Admin\Utils\PremiumPlans;
+use SuperbAddons\Config\Capabilities;
+use SuperbAddons\Data\Utils\KeyType;
 use SuperbAddons\Components\Admin\NewsletterForm;
 use SuperbAddons\Components\Admin\PremiumBox;
 use SuperbAddons\Components\Admin\ReviewBox;
@@ -347,6 +350,8 @@ class DashboardPage
                         ); ?>
                     </div>
                 </div>
+
+                <?php $this->RenderMoreFromSuperbThemes(); ?>
             </div>
             <div class="superbaddons-admindashboard-sidebarlayout-right">
                 <?php new PremiumBox(AdminLinkSource::DEFAULT_SOURCE); ?>
@@ -371,6 +376,76 @@ class DashboardPage
             </span>
         <?php
         endif;
+    }
+
+    /**
+     * The premium themes and the other SuperbThemes plugins, in a section of their own below
+     * this plugin's features. They are not part of Superb Addons, and the section says so once:
+     * in its heading, its badge and the line under it.
+     */
+    private function RenderMoreFromSuperbThemes()
+    {
+        // Buying and installing are for administrators.
+        if (!current_user_can(Capabilities::ADMIN)) {
+            return;
+        }
+
+        $key_status = KeyController::GetKeyStatus();
+        $owns_plugins = KeyController::HasValidPremiumKey() && isset($key_status['type']) && $key_status['type'] === KeyType::PREMIUM;
+        $premium_page = DashboardController::IsPremiumPageAvailable();
+        // The Premium page presents the plugins only while it sells: with a license it shows the steps to install the premium plugin.
+        $premium_page_sells = $premium_page && PremiumPage::GetState() === PremiumPage::STATE_SALES;
+        // The themes come first, then the main plugins.
+        $plugins = array_merge(array(PremiumPlans::GetThemes()), PremiumPlans::GetPlugins(PremiumPlans::GROUP_MAIN));
+        ?>
+        <!-- More from SuperbThemes -->
+        <div class="superbaddons-settings-section" id="superbaddons-dashboard-more-from-superbthemes">
+            <div class="superbaddons-dashboard-section-header superbaddons-dashboard-section-header--wrap">
+                <h4 class="superbaddons-element-text-sm superbaddons-element-text-dark superbaddons-element-text-800 superbaddons-element-m0"><?php echo esc_html__("More from SuperbThemes", "superb-blocks"); ?></h4>
+                <?php if ($owns_plugins) : ?>
+                    <span class="superbaddons-dashboard-plan-badge superbaddons-dashboard-plan-badge--included"><?php echo esc_html__("In your plan", "superb-blocks"); ?></span>
+                <?php else : ?>
+                    <span class="superbaddons-dashboard-plan-badge"><img src="<?php echo esc_url(SUPERBADDONS_ASSETS_PATH . '/img/color-crown.svg'); ?>" alt="" aria-hidden="true" /><?php echo esc_html__("SuperbThemes Premium", "superb-blocks"); ?></span>
+                <?php endif; ?>
+            </div>
+            <p class="superbaddons-element-text-xxs superbaddons-element-text-gray superbaddons-element-m0">
+                <?php
+                if ($owns_plugins) {
+                    echo esc_html__("Our other themes and plugins. They are part of your SuperbThemes Premium license.", "superb-blocks");
+                } else {
+                    echo esc_html__("Our other themes and plugins. They are separate from Superb Addons and come with SuperbThemes Premium.", "superb-blocks");
+                }
+                ?>
+            </p>
+            <div class="superbaddons-dashboard-feature-grid">
+                <?php
+                foreach ($plugins as $plugin) :
+                    $is_external = false;
+                    if ($owns_plugins) {
+                        // With the premium plugin active this address is its downloads page; without it, the steps to install it.
+                        $url = DashboardController::GetPremiumPageUrl();
+                        $label = $premium_page ? __('Finish Setup', 'superb-blocks') : __('Open Premium Downloads', 'superb-blocks');
+                    } elseif ($premium_page_sells) {
+                        $url = DashboardController::GetPremiumPageUrl('plugin-' . $plugin['slug']);
+                        $label = __('Learn More', 'superb-blocks');
+                    } else {
+                        $url = PremiumPlans::GetPluginUrl($plugin, AdminLinkSource::DASHBOARD_PLUGINS);
+                        $label = __('Learn More', 'superb-blocks');
+                        $is_external = true;
+                    }
+                ?>
+                    <div class="superbaddons-dashboard-feature-card superbaddons-dashboard-feature-card--plugin">
+                        <div class="superbaddons-dashboard-feature-card-header">
+                            <img class="superbaddons-dashboard-block-card-icon" src="<?php echo esc_url(PremiumPlans::GetPluginIconUrl($plugin)); ?>" aria-hidden="true" />
+                            <strong class="superbaddons-element-text-xxs superbaddons-element-text-dark"><?php echo esc_html($plugin['name']); ?></strong>
+                        </div>
+                        <p class="superbaddons-element-text-xxs superbaddons-element-text-gray superbaddons-element-m0"><?php echo esc_html($plugin['short']); ?></p>
+                        <a href="<?php echo esc_url($url); ?>" class="superbaddons-element-button superbaddons-element-button-sm" <?php echo $is_external ? 'target="_blank" rel="noopener"' : ''; ?>><?php echo esc_html($label); ?><span class="screen-reader-text"><?php echo esc_html(' ' . $plugin['name']); ?></span></a>
+                    </div>
+                <?php endforeach; ?>
+            </div>
+        </div>
+<?php
     }
 
     private function RenderSuggestCard($title, $description, $stacked = false)

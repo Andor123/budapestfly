@@ -34,17 +34,36 @@ class PopupButtonRender
             return $block_content;
         }
 
+        if (!is_string($block_content) || !class_exists('WP_HTML_Tag_Processor')) {
+            return $block_content;
+        }
+
         $processor = new \WP_HTML_Tag_Processor($block_content);
 
-        // Find the inner <a> element (core/button renders as <div><a>...</a></div>)
-        if ($processor->next_tag('a')) {
+        // core/button renders as <div><a>...</a></div>, or as
+        // <div><button>...</button></div> when its HTML element is a button
+        while ($processor->next_tag()) {
+            $tag = $processor->get_tag();
+            if ('A' !== $tag && 'BUTTON' !== $tag) {
+                continue;
+            }
+
             $processor->set_attribute('data-popup-target', $popup_target);
             $processor->set_attribute('aria-haspopup', 'dialog');
-            $processor->set_attribute('role', 'button');
-            // Remove link-specific attributes since this is now a button
-            $processor->remove_attribute('href');
-            $processor->remove_attribute('target');
-            $processor->remove_attribute('rel');
+
+            if ('A' === $tag) {
+                $processor->set_attribute('role', 'button');
+                // A link without an address is left out of the Tab order;
+                // tabindex puts the trigger back in it
+                $processor->set_attribute('tabindex', '0');
+                // Remove link-specific attributes since this is now a button
+                $processor->remove_attribute('href');
+                $processor->remove_attribute('target');
+                $processor->remove_attribute('rel');
+            } else {
+                $processor->set_attribute('type', 'button');
+            }
+            break;
         }
 
         return $processor->get_updated_html();

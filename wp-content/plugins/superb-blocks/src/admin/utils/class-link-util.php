@@ -61,6 +61,10 @@ class AdminLinkSource
     const CSS_EXPORT = 'css-export';
     const FORMS = 'forms';
     const SUPPORT = 'support';
+    // The Premium page: its checkout buttons and its links to the other plugins.
+    const PREMIUM_PAGE = 'premium-page';
+    // The premium plugin cards under "More Features" on the dashboard.
+    const DASHBOARD_PLUGINS = 'dashboard-plugins';
 
     const ALLOWED_SOURCE = array(
         self::NOTICE,
@@ -75,6 +79,8 @@ class AdminLinkSource
         self::CSS_TARGET,
         self::CSS_EXPORT,
         self::FORMS,
-        self::SUPPORT
+        self::SUPPORT,
+        self::PREMIUM_PAGE,
+        self::DASHBOARD_PLUGINS
     );
 }

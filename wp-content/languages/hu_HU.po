@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-09 00:52:13+0000\n"
+"PO-Revision-Date: 2026-12-10 00:41:12+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -638,6 +638,50 @@ msgstr "A melléklet azonosítója, amelytől a melléklet szerkesztési lánca 
 #: wp-includes/class-wp-entity-actions-registry.php:539
 msgid "Actions can only be registered and unregistered on the `wp_entity_actions_api_init` action."
 msgstr "A műveletek regisztrálása és törlése kizárólag a `wp_entity_actions_api_init` művelet során lehetséges."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4.
+#: wp-includes/class-wp-entity-fields-registry.php:844
+msgid "Every field id must be a non-empty string. These ids of %1$s \"%2$s\" are skipped: %3$s. The rest of the fields of the call are unregistered."
+msgstr "Minden mezőazonosítónak nem üres karakterláncnak kell lennie. A %1$s „%2$s” azonosítók közül a következők kerülnek kihagyásra: %3$s. A hívás többi mezője nincs regisztrálva."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4. 4: id
+#: wp-includes/class-wp-entity-fields-registry.php:802
+msgid "Every field definition must be an array with a non-empty string %4$s. These definitions of %1$s \"%2$s\" are skipped: %3$s. The rest of the fields of the call are stored."
+msgstr "Minden meződefiníciónak egy olyan tömbnek kell lennie, amely tartalmaz egy nem üres %4$s karakterláncot. A %1$s „%2$s” formátumú definíciókat a rendszer kihagyja: %3$s. A hívás többi mezőjét a rendszer tárolja."
+
+#: wp-includes/class-wp-entity-fields-registry.php:729
+msgid "The fields must be a list of non-empty field definitions."
+msgstr "A mezőknek egy nem üres meződefiníciókból álló listának kell lenniük."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids, each with the error of its type.
+#: wp-includes/class-wp-entity-fields-registry.php:685
+msgid "These fields of %1$s \"%2$s\" have a type DataViews does not provide, so they render without a control: %3$s"
+msgstr "A %1$s „%2$s” mezők típusa nem szerepel a DataViews-ban, ezért vezérlőelem nélkül jelennek meg: %3$s"
+
+#. translators: %s: wp_entity_fields_api_init
+#: wp-includes/class-wp-entity-fields-registry.php:645
+msgid "Fields can only be registered, updated, and unregistered on the %s action."
+msgstr "A mezőket kizárólag a %s művelet során lehet regisztrálni, frissíteni és törölni."
+
+#. translators: 1: init, 2: wp_entity_fields_api_init
+#: wp-includes/class-wp-entity-fields-registry.php:584
+msgid "The registered fields cannot be read until the %1$s action has completed: the post types and supports they derive from are registered on %1$s. Read them once %1$s has completed, or hook %2$s."
+msgstr "A regisztrált mezők addig nem olvashatók, amíg a %1$s művelet be nem fejeződik: a bejegyzéstípusok és azok alapjául szolgáló támogatások a %1$s-en vannak regisztrálva. Olvassa be őket, miután a %1$s befejeződött, vagy használja a %2$s hookot."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids. 4: register()
+#: wp-includes/class-wp-entity-fields-registry.php:281
+msgid "Only registered fields can be updated. These fields of %1$s \"%2$s\" are skipped because they are not registered: %3$s. Use %4$s to add a field."
+msgstr "Csak a regisztrált mezők frissíthetők. A %1$s „%2$s” következő mezőit a rendszer kihagyja, mivel nincsenek regisztrálva: %3$s. Mező hozzáadásához használja a %4$s parancsot."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids. 4: update()
+#: wp-includes/class-wp-entity-fields-registry.php:180
+msgid "A field can only be registered once. These fields of %1$s \"%2$s\" are skipped because they are already registered: %3$s. Use %4$s to change a registered field, or unregister it first to replace it."
+msgstr "Egy mezőt csak egyszer lehet regisztrálni. A %1$s „%2$s” mezőket a rendszer kihagyja, mivel azok már regisztrálva vannak: %3$s. A regisztrált mező módosításához használja a %4$s parancsot, vagy először törölje a regisztrációt, ha le szeretné cserélni."
 
 #: wp-includes/assets/icon-library-manifest.php:807
 msgctxt "icon label"

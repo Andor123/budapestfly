@@ -6,6 +6,7 @@ use SuperbAddons\Admin\Controllers\DashboardController;
 use SuperbAddons\Admin\Controllers\RewriteCheckController;
 use SuperbAddons\Admin\Utils\AdminLinkSource;
 use SuperbAddons\Admin\Utils\AdminLinkUtil;
+use SuperbAddons\Config\Capabilities;
 use SuperbAddons\Data\Controllers\KeyController;
 
 defined('ABSPATH') || exit();
@@ -18,6 +19,7 @@ class Navigation
     private $has_premium = false;
     private $hide_navigation_items = false;
     private $theme_designer = false;
+    private $premium_page_tab = false;
 
     public function __construct($hide_navigation_items = false, $theme_designer = false)
     {
@@ -54,6 +56,11 @@ class Navigation
             DashboardController::SETTINGS => __("Settings", "superb-blocks"),
             DashboardController::SUPPORT => __("Get Help", "superb-blocks"),
         ));
+        // Only this plugin's own Premium page gets the crown: the premium plugin adds its page under the same slug.
+        if (DashboardController::IsPremiumPageAvailable() && current_user_can(Capabilities::ADMIN)) {
+            $this->pages[DashboardController::PREMIUM] = __("Premium", "superb-blocks");
+            $this->premium_page_tab = true;
+        }
         $this->Render();
     }
 
@@ -106,7 +113,11 @@ class Navigation
             <?php if (!$this->hide_navigation_items) : ?>
                 <div class="superbaddons-admindashboard-navigation-bottomlevel">
                     <?php foreach ($this->pages as $pagekey => $pagetitle) : ?>
+                        <?php $is_premium_page_tab = $this->premium_page_tab && $pagekey === DashboardController::PREMIUM; ?>
                         <a href="<?php echo esc_url(admin_url('admin.php?page=' . $pagekey)); ?>" class="superbaddons-admindashboard-navigation-bottomlevel-item <?php echo $pagekey == $this->active_page ? 'superbaddons-admindashboard-active' : ''; ?>">
+                            <?php if ($is_premium_page_tab) : ?>
+                                <img class="superbaddons-admindashboard-navigation-bottomlevel-item-premium-img" src="<?php echo esc_url(SUPERBADDONS_ASSETS_PATH . '/img/color-crown.svg'); ?>" alt="" aria-hidden="true" />
+                            <?php endif; ?>
                             <?php echo esc_html($pagetitle); ?>
                             <?php if ($pagekey == DashboardController::SUPPORT && $this->issue_detected) : ?>
                                 <img class="superbaddons-admindashboard-navigation-bottomlevel-item-issue-img" src="<?php echo esc_url(SUPERBADDONS_ASSETS_PATH . '/img/color-warning-octagon.svg'); ?>" alt="<?php echo esc_attr__("Issue Detected", "superb-blocks"); ?>" />

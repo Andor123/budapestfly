@@ -19,7 +19,7 @@ class PremiumFeatureList
             __("Countdowns", "superb-blocks"),
             __("Theme Designer", "superb-blocks"),
             __("Design Library", "superb-blocks"),
-            __("50+ WordPress Themes", "superb-blocks"),
+            __("60+ WordPress Themes", "superb-blocks"),
             __("16+ WordPress Blocks", "superb-blocks"),
             __("Visibility Conditions", "superb-blocks"),
             __("1-Click Designs", "superb-blocks"),

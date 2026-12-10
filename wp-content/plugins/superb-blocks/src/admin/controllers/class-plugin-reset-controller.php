@@ -5,6 +5,7 @@ namespace SuperbAddons\Admin\Controllers;
 defined('ABSPATH') || exit();
 
 use Exception;
+use SuperbAddons\Admin\Utils\PremiumPlans;
 use SuperbAddons\Data\Controllers\KeyController;
 use SuperbAddons\Data\Controllers\CacheController;
 use SuperbAddons\Data\Utils\ChunkLoading;
@@ -144,6 +145,7 @@ class PluginResetController
             RewriteCheckController::CHECK_NEEDED_TRANSIENT,
             RewriteCheckController::ISSUE_FOUND_TRANSIENT,
             LicenseResolveController::COOLDOWN_TRANSIENT,
+            PremiumPlans::PRICES_TRANSIENT,
         );
         foreach ($transient_keys as $transient_key) {
             delete_transient($transient_key);

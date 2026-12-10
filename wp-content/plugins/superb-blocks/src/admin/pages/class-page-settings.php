@@ -948,9 +948,16 @@ class SettingsPage
             <p>
                 <?php esc_html_e('Your license key is active, but the required premium plugin is not installed on this site. Some premium features will not be available until it is installed and activated.', "superb-blocks"); ?>
             </p>
-            <a href="<?php echo esc_url(AdminLinkUtil::GetLink(AdminLinkSource::DEFAULT_SOURCE, array("url" => "https://superbthemes.com/license-key/"))); ?>" target="_blank" rel="noopener" class="superbaddons-element-button">
-                <?php echo esc_html__("View Installation Guide", "superb-blocks"); ?>
-            </a>
+            <?php if (DashboardController::IsPremiumPageAvailable() && PremiumPage::GetState() === PremiumPage::STATE_SETUP) : ?>
+                <?php // The Premium page walks through the installation while the premium plugin is missing. ?>
+                <a href="<?php echo esc_url(DashboardController::GetPremiumPageUrl()); ?>" class="superbaddons-element-button">
+                    <?php echo esc_html__("Show Installation Steps", "superb-blocks"); ?>
+                </a>
+            <?php else : ?>
+                <a href="<?php echo esc_url(AdminLinkUtil::GetLink(AdminLinkSource::DEFAULT_SOURCE, array("url" => "https://superbthemes.com/license-key/"))); ?>" target="_blank" rel="noopener" class="superbaddons-element-button">
+                    <?php echo esc_html__("View Installation Guide", "superb-blocks"); ?>
+                </a>
+            <?php endif; ?>
         </div>
     <?php
     }

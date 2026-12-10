@@ -98,11 +98,14 @@ class GutenbergDynamicContentController
             $post_id = max(0, intval(get_the_ID()));
             $resolved = self::ResolveValue($type, $post_id, $format);
             if (empty($resolved) && !empty($fallback_text)) {
-                $resolved = $fallback_text;
+                // The author's own text from the page, as it is shown without a dynamic value
+                $text = esc_html($fallback_text);
+            } else {
+                $text = self::ValueAsText($resolved);
             }
 
             // Replace text content inside, preserving inner span wrappers (e.g. typing animation)
-            $inner = self::ReplaceTextContent($span['inner'], esc_html($resolved));
+            $inner = self::ReplaceTextContent($span['inner'], $text);
 
             // Unwrap: replace the full dynamic-value span with just its (modified) inner HTML
             $content = substr_replace($content, $inner, $span['start'], $span['end'] - $span['start']);
@@ -149,6 +152,16 @@ class GutenbergDynamicContentController
         }
 
         return $content;
+    }
+
+    /**
+     * A resolved value as page text. A value is data (a title, a profile field, a URL parameter), so it is shown
+     * as it is written: HTML is escaped, and square brackets are written as character references. A browser shows
+     * those as brackets, and the content filters WordPress runs after the blocks do not read them as a shortcode.
+     */
+    private static function ValueAsText($value)
+    {
+        return str_replace(array('[', ']'), array('&#91;', '&#93;'), esc_html((string) $value));
     }
 
     /**

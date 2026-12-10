@@ -9,6 +9,7 @@ use SuperbAddons\Admin\Controllers\Wizard\WizardController;
 use SuperbAddons\Admin\Controllers\Wizard\WizardRestorationPointController;
 use SuperbAddons\Admin\Utils\AdminLinkSource;
 use SuperbAddons\Admin\Utils\AdminLinkUtil;
+use SuperbAddons\Admin\Utils\VisitorRestCheck;
 use SuperbAddons\Commerce\CommerceController;
 use SuperbAddons\Data\Controllers\CompatibilitySettingsOptionKey;
 use SuperbAddons\Data\Controllers\KeyController;
@@ -481,6 +482,12 @@ class GutenbergController
             'allowedFileTypes' => FormFileHandler::GetAllowedFileTypes(),
             'maxUploadSizeMb' => max(1, (int) floor(wp_max_upload_size() / (1024 * 1024))),
         ), JSON_HEX_TAG) . ';', 'before');
+
+        // Visitor access check for the Form and Add to Cart blocks: administrators only (empty for other users)
+        $visitor_rest_script = VisitorRestCheck::GetInlineScript();
+        if ($visitor_rest_script !== '') {
+            wp_add_inline_script('superb-addons-gutenberg-library', $visitor_rest_script, 'before');
+        }
 
         // Popup registry — pass registered popups to the block editor
         wp_add_inline_script('superb-addons-gutenberg-library', 'window.superbPopupsEditorConfig = ' . wp_json_encode(array(

@@ -84,8 +84,10 @@ class FormRegistry
     /**
      * Filter: wp_insert_post_data — give a copied form its own formId when another post holds the form and
      * the acting user can't edit that post, as the editor does for duplicates (the form keeps its name), so
-     * each form keeps its own settings. Forms the post already held keep their formIds; MayClaimForm
-     * checks those. A staging copy keeps the forms of the post it stands in for (see GetCopyOriginalId).
+     * each form keeps its own settings. The same goes for a live or scheduled copy of a form that another live
+     * post holds, whoever saves it (see IsCopyOfLiveForm). Forms the post already held keep their formIds;
+     * MayClaimForm checks those. A staging copy keeps the forms of the post it stands in for (see
+     * GetCopyOriginalId).
      *
      * @param array $data    Slashed post data about to be inserted.
      * @param array $postarr Raw post data array (includes ID for updates).
@@ -138,6 +140,8 @@ class FormRegistry
             'post_mime_type' => isset($data['post_mime_type']) ? $data['post_mime_type'] : '',
             'comment_count' => isset($postarr['comment_count']) ? $postarr['comment_count'] : 0,
         ));
+        $post_status = isset($data['post_status']) ? $data['post_status'] : '';
+        $keeps_copies = self::SaveKeepsNewForms($post_id > 0);
         $renamed = $content;
         foreach (array_keys(self::CollectFormIds(parse_blocks($content))) as $form_id) {
             $form_id = (string) $form_id;
@@ -147,7 +151,10 @@ class FormRegistry
             }
             // A form whose source visitors can't see follows the live page that shows it before the checks
             self::FollowLiveHolder($form_id);
-            if (!self::MayHoldForm($form_id, $post_id, $user_id, $original_id)) {
+            if (
+                !self::MayHoldForm($form_id, $post_id, $user_id, $original_id)
+                || ($keeps_copies && self::IsCopyOfLiveForm($form_id, $post_id, $post_status, $original_id))
+            ) {
                 $renamed = self::RenameForm($renamed, $form_id, $post_id);
             }
         }
@@ -1538,6 +1545,54 @@ class FormRegistry
             }
         }
         return true;
+    }
+
+    /**
+     * Whether the post being saved would show visitors a second copy of a form whose source is another live post
+     * that still holds it: a page written outside the editor with another page's content (a translation, an
+     * import). The copy gets its own formId, as the editor gives a duplicate, so the two pages don't replace
+     * each other's form settings with every save. Only for a formId the post didn't hold before the save, and
+     * only when the post is live or scheduled: a draft keeps the formId until it is opened in the editor, since
+     * a staging copy can't be told from another draft at the moment it is created (see GetCopyOriginalId).
+     */
+    private static function IsCopyOfLiveForm($form_id, $post_id, $post_status, $original_id)
+    {
+        if (self::StatusRank($post_status) < 1) {
+            return false;
+        }
+        $entry = self::Get($form_id);
+        if (!is_array($entry) || !empty($entry['pending_delete']) || empty($entry['source_post_id'])) {
+            return false;
+        }
+        $source_id = intval($entry['source_post_id']);
+        if ($source_id === intval($post_id) || (intval($original_id) > 0 && $source_id === intval($original_id))) {
+            return false;
+        }
+        $source = get_post($source_id);
+        if (!$source || self::StatusRank($source->post_status) < 2 || self::IsCopyOf($source, $post_id)) {
+            return false;
+        }
+        return self::PostContainsForm($form_id, $source);
+    }
+
+    /**
+     * Whether a form that is new to the post is stored as the save sends it. With access control on, a new form
+     * of a user without the permissions to create and configure forms is removed or loses settings
+     * (FormAccessControl), so a copy of that user's keeps the formId it came with and is checked against the
+     * form it copies, as before.
+     *
+     * @param bool $is_update Whether the save updates an existing post.
+     */
+    private static function SaveKeepsNewForms($is_update)
+    {
+        if (!FormAccessControl::IsEnabled()) {
+            return true;
+        }
+        if (!is_user_logged_in()) {
+            // Cron or WP-CLI updating a post isn't checked as a role's edit
+            return self::IsSystemUpdate($is_update);
+        }
+        return FormPermissions::Can('create') && FormPermissions::Can('configure');
     }
 
     /**

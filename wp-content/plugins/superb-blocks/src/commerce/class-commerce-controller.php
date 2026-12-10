@@ -712,6 +712,11 @@ class CommerceController
      * Adds the requested product(s) to the cart, applies coupon inline if present,
      * and returns a summary array suitable for the AJAX response, or WP_Error.
      *
+     * Reads four fields of $params and no others: product_id, variation_id and qty as whole numbers, and coupon,
+     * a code WooCommerce applies only when it is one of the shop's own coupons. Before the cart is asked: the
+     * product is purchasable and of a supported type, the variation belongs to the product, the stock covers the
+     * quantity, and WooCommerce's add to cart validation filter agrees.
+     *
      * Public so premium controllers (e.g. direct-checkout) can reuse the same
      * validation + add pipeline without re-implementing it.
      */
@@ -723,15 +728,9 @@ class CommerceController
             return self::ErrorResponse('cart_unavailable', __('Could not access cart.', 'superb-blocks'), 500);
         }
 
-        $product_id = isset($params['product_id']) ? intval($params['product_id']) : 0;
-        $variation_id = isset($params['variation_id']) ? intval($params['variation_id']) : 0;
-        $qty = isset($params['qty']) ? max(1, intval($params['qty'])) : 1;
-        $variation_attrs = array();
-        if (isset($params['variation_attributes']) && is_array($params['variation_attributes'])) {
-            foreach ($params['variation_attributes'] as $k => $v) {
-                $variation_attrs[sanitize_text_field((string) $k)] = sanitize_text_field((string) $v);
-            }
-        }
+        $product_id = self::WholeNumber($params, 'product_id');
+        $variation_id = self::WholeNumber($params, 'variation_id');
+        $qty = max(1, self::WholeNumber($params, 'qty'));
 
         if ($product_id <= 0) {
             return self::ErrorResponse('invalid_product', __('Invalid product.', 'superb-blocks'), 400);
@@ -741,6 +740,15 @@ class CommerceController
         if (!$product) {
             return self::ErrorResponse('not_found', __('Product not found.', 'superb-blocks'), 404);
         }
+        // A variation named as the product stands for its parent with that variation, as WooCommerce reads it.
+        if ($product->is_type('variation')) {
+            $variation_id = $product_id;
+            $product_id = intval($product->get_parent_id());
+            $product = $product_id > 0 ? wc_get_product($product_id) : null;
+            if (!$product) {
+                return self::ErrorResponse('not_found', __('Product not found.', 'superb-blocks'), 404);
+            }
+        }
         $type = $product->get_type();
         if (in_array($type, array('grouped', 'external'), true)) {
             return self::ErrorResponse('unsupported_type', __('This product type is not supported.', 'superb-blocks'), 400);
@@ -749,8 +757,20 @@ class CommerceController
             return self::ErrorResponse('not_purchasable', __('This product cannot be purchased.', 'superb-blocks'), 400);
         }
 
-        $resolve = $variation_id > 0 ? wc_get_product($variation_id) : $product;
-        if (!$resolve) {
+        // The product and the variation are checked as a pair before anything about the variation is read or
+        // answered: a variation has to be one of this product's own, and a product with variations needs one.
+        // Not every WooCommerce version this plugin supports makes both checks itself.
+        $resolve = $product;
+        if ($variation_id > 0) {
+            $resolve = wc_get_product($variation_id);
+            $is_variation = $resolve && ($resolve->is_type('variation') || $resolve instanceof \WC_Product_Variation);
+            if (!$is_variation || intval($resolve->get_parent_id()) !== $product_id) {
+                return self::ErrorResponse('invalid_variation', __('Invalid variation.', 'superb-blocks'), 400);
+            }
+            if (!$resolve->is_purchasable()) {
+                return self::ErrorResponse('not_purchasable', __('This product cannot be purchased.', 'superb-blocks'), 400);
+            }
+        } elseif ($product->is_type('variable') || $product instanceof \WC_Product_Variable) {
             return self::ErrorResponse('invalid_variation', __('Invalid variation.', 'superb-blocks'), 400);
         }
         if (!$resolve->is_in_stock()) {
@@ -775,29 +795,27 @@ class CommerceController
         // a first read after the add would put the stored items in place of it.
         $cart->get_cart();
 
-        $cart_item_key = $cart->add_to_cart($product_id, $qty, $variation_id, $variation_attrs);
+        // Other plugins decide through this WooCommerce filter whether an item may be added (required product
+        // options, quantity rules, purchase rules). WooCommerce applies it to its own add to cart requests, so it
+        // is applied here in the same way, with the variation's own attributes.
+        $variation_attributes = $variation_id > 0 ? (array) $resolve->get_variation_attributes() : array();
+        // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound
+        $passed_validation = apply_filters('woocommerce_add_to_cart_validation', true, $product_id, $qty, $variation_id, $variation_attributes);
+        if (!$passed_validation) {
+            return self::ErrorResponse('add_failed', self::TakeErrorNotices(), 400);
+        }
+
+        // A request names the product, the variation and the quantity, nothing else about the item. WooCommerce
+        // reads a variation's attributes from the variation itself, and a product without variations has none,
+        // so the cart item holds only what the shop defined for the product.
+        $cart_item_key = $cart->add_to_cart($product_id, $qty, $variation_id);
         if (!$cart_item_key) {
-            // Collect WC notices if any, otherwise generic
-            $notices_msg = '';
-            if (function_exists('wc_get_notices')) {
-                $notices = wc_get_notices('error');
-                if (is_array($notices) && !empty($notices)) {
-                    foreach ($notices as $n) {
-                        $notices_msg .= ' ' . (is_array($n) && isset($n['notice']) ? wp_strip_all_tags((string) $n['notice']) : wp_strip_all_tags((string) $n));
-                    }
-                    wc_clear_notices();
-                }
-            }
-            return self::ErrorResponse(
-                'add_failed',
-                trim($notices_msg) !== '' ? trim($notices_msg) : __('Could not add the item to the cart.', 'superb-blocks'),
-                400
-            );
+            return self::ErrorResponse('add_failed', self::TakeErrorNotices(), 400);
         }
 
         // Apply coupon inline (never blocks the add).
         // Coupon outcome is not surfaced — admins diagnose via their WC cart view.
-        $coupon_code = isset($params['coupon']) ? sanitize_text_field((string) $params['coupon']) : '';
+        $coupon_code = is_array($params) && isset($params['coupon']) && is_scalar($params['coupon']) ? sanitize_text_field((string) $params['coupon']) : '';
         if ($coupon_code !== '') {
             $cart->apply_coupon($coupon_code);
             if (function_exists('wc_get_notices')) {
@@ -808,6 +826,34 @@ class CommerceController
         return array(
             'cart_item_key' => $cart_item_key,
         );
+    }
+
+    /**
+     * A request field as a whole number: 0 when the field is missing or is not a plain value (a list, an object).
+     */
+    private static function WholeNumber($params, $key)
+    {
+        return is_array($params) && isset($params[$key]) && is_scalar($params[$key]) ? intval($params[$key]) : 0;
+    }
+
+    /**
+     * The error notices WooCommerce holds for this request as one line of plain text, or a general message when
+     * it holds none. The notices are cleared: they belong to this answer, not to the next page the visitor opens.
+     */
+    private static function TakeErrorNotices()
+    {
+        $text = '';
+        if (function_exists('wc_get_notices')) {
+            $notices = wc_get_notices('error');
+            if (is_array($notices) && !empty($notices)) {
+                foreach ($notices as $n) {
+                    $text .= ' ' . (is_array($n) && isset($n['notice']) ? wp_strip_all_tags((string) $n['notice']) : wp_strip_all_tags((string) $n));
+                }
+                wc_clear_notices();
+            }
+        }
+        $text = trim($text);
+        return $text !== '' ? $text : __('Could not add the item to the cart.', 'superb-blocks');
     }
 
     /**

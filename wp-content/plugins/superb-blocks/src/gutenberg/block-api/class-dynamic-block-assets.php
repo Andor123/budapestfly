@@ -64,10 +64,35 @@ class DynamicBlockAssets
                 $existing .= ';';
             }
             $processor->set_attribute('style', $existing . 'visibility:hidden;');
+
+            $target = !empty($attr['targetDate']) ? $attr['targetDate'] : $processor->get_attribute('data-target');
+            $target_time = self::CountdownTargetTime($target);
+            if ($target_time !== '') {
+                $processor->set_attribute('data-target-time', $target_time);
+            }
+
             $content = $processor->get_updated_html();
         }
 
         return $content;
+    }
+
+    /**
+     * The countdown's target as a Unix timestamp (a string; empty when the value is no date and time).
+     * The editor stores the picked date and time without a time zone. They are read in the site's time
+     * zone, so the countdown ends at the same moment for every visitor.
+     */
+    private static function CountdownTargetTime($target)
+    {
+        if (!is_string($target) || !preg_match('/^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:?\d{2})?$/', $target)) {
+            return '';
+        }
+        try {
+            $date = new \DateTime($target, wp_timezone());
+        } catch (\Exception $e) {
+            return '';
+        }
+        return $date->format('U');
     }
 
     public static function EnqueueProgressBar($attr, $content)
@@ -145,7 +170,13 @@ class DynamicBlockAssets
         static $localized = false;
         if (!$localized) {
             $localized = true;
-            $config = array('restUrl' => \get_rest_url(null, 'superbaddons/'));
+            $config = array(
+                'restUrl' => \get_rest_url(null, 'superbaddons/'),
+                // The site's time zone (a name, or empty when the site uses a fixed offset) and its offset
+                // in hours: date fields count "today" in it, as the server does when it checks a submission
+                'timeZone' => (string) get_option('timezone_string'),
+                'gmtOffset' => (string) (float) get_option('gmt_offset'),
+            );
             $siteKeys = array(
                 'hcaptchaSiteKey' => FormSettings::Get(FormSettings::OPTION_HCAPTCHA_SITE_KEY),
                 'recaptchaSiteKey' => FormSettings::Get(FormSettings::OPTION_RECAPTCHA_SITE_KEY),
@@ -165,7 +196,8 @@ class DynamicBlockAssets
     /**
      * Visitors submit the data-form-id of the element with the block's class (form.js), so the block's form tag
      * and every other tag that carries a data-form-id get the block's formId. The block's form tag also gets the
-     * form-wide default message for empty required fields. Markup the tag processor can't read is left as it is.
+     * form-wide default message for empty required fields, and an onsubmit attribute that keeps a submit on the
+     * page while the form's script has not started. Markup the tag processor can't read is left as it is.
      */
     private static function SyncFormMarkup($content, $attr, $block_name)
     {
@@ -193,6 +225,11 @@ class DynamicBlockAssets
                 }
                 if ($is_form) {
                     $found_form = true;
+                    // Until the form's script has started, a submit stays on the page: the browser would
+                    // otherwise post the fields to the page's own address, where nothing stores them.
+                    // The script takes the attribute away when it starts.
+                    $processor->set_attribute('onsubmit', 'return false');
+                    $changed = true;
                     if (!empty($attr['requiredMessage'])) {
                         $processor->set_attribute('data-required-message', sanitize_text_field($attr['requiredMessage']));
                         $changed = true;

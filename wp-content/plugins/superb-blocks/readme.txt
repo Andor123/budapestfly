@@ -2,9 +2,9 @@
 Contributors: SuPlugins, superbaddons
 Tags: blocks, gutenberg blocks, forms, popups, animations
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 4.2.7
+Stable tag: 4.2.8
 License: GPL-3.0+
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
@@ -285,7 +285,7 @@ Yes, we've made sure the plugin doesn't break any GDPR or privacy laws, so you c
 
 = Does Superb Addons connect to any external services? =
 
-Only when you actively use a feature that requires it — no data is sent by simply installing or activating the plugin. Design Library and pattern content is fetched from our own API at [superbthemes.com](https://superbthemes.com/) (fallback: superbdemo.com — [Privacy](https://superbthemes.com/privacy-policy/)). No account, registration, or API key is required for this, and no personal information about you, your visitors, or your site content is sent — it's a standard web request from your server, like fetching any web page. If you protect a form with a captcha or connect it to a service using your own API keys or webhook URL, the data needed for that feature (captcha tokens or the submitted form fields) is exchanged with the service you chose: [hCaptcha](https://www.hcaptcha.com/) ([Privacy](https://www.hcaptcha.com/privacy)), [Google reCAPTCHA](https://www.google.com/recaptcha/about/) ([Privacy](https://policies.google.com/privacy)), [Cloudflare Turnstile](https://www.cloudflare.com/application-services/products/turnstile/) ([Privacy](https://www.cloudflare.com/privacypolicy/)), [Mailchimp](https://mailchimp.com/) ([Privacy](https://mailchimp.com/legal/privacy/)), [Brevo](https://www.brevo.com/) ([Privacy](https://www.brevo.com/legal/privacypolicy/)), [Google Sheets](https://workspace.google.com/products/sheets/) ([Privacy](https://policies.google.com/privacy)), [Slack](https://slack.com/) ([Privacy](https://slack.com/privacy-policy)), or a custom webhook URL you configure yourself.
+Only when you actively use a feature that requires it — no data is sent by simply installing or activating the plugin. Design Library and pattern content is fetched from our own API at [superbthemes.com](https://superbthemes.com/) (fallback: superbdemo.com — [Privacy](https://superbthemes.com/privacy-policy/)). Current plan prices are fetched from the same API, only on the Premium page. No account, registration, or API key is required for either, and no personal information about you, your visitors, or your site content is sent — it's a standard web request from your server, like fetching any web page. If you protect a form with a captcha or connect it to a service using your own API keys or webhook URL, the data needed for that feature (captcha tokens or the submitted form fields) is exchanged with the service you chose: [hCaptcha](https://www.hcaptcha.com/) ([Privacy](https://www.hcaptcha.com/privacy)), [Google reCAPTCHA](https://www.google.com/recaptcha/about/) ([Privacy](https://policies.google.com/privacy)), [Cloudflare Turnstile](https://www.cloudflare.com/application-services/products/turnstile/) ([Privacy](https://www.cloudflare.com/privacypolicy/)), [Mailchimp](https://mailchimp.com/) ([Privacy](https://mailchimp.com/legal/privacy/)), [Brevo](https://www.brevo.com/) ([Privacy](https://www.brevo.com/legal/privacypolicy/)), [Google Sheets](https://workspace.google.com/products/sheets/) ([Privacy](https://policies.google.com/privacy)), [Slack](https://slack.com/) ([Privacy](https://slack.com/privacy-policy)), or a custom webhook URL you configure yourself.
 
 = What features are you working on? =
 
@@ -337,6 +337,17 @@ Superb Addons is designed for anyone looking to supercharge their WordPress webs
 6. Power Up Gutenberg
 
 == Changelog ==
+= 4.2.8 =
+* Security fix in the Add to Cart block's request handling.
+* The Add to Cart block now has rules for required product options and quantity limits.
+* Dynamic Content now shows every value as plain text.
+* Admins are now warned when a plugin or firewall blocks forms or Add to Cart buttons for visitors, with instructions to fix it.
+* Popup buttons now work with the keyboard.
+* Countdowns and date fields now use the site's time zone instead of each visitor's.
+* Fixed blocks not working when an optimization plugin delays JavaScript, such as Flying Scripts or LiteSpeed Cache.
+* Fixed forms reloading the page and losing the visitor's input when the form's script failed to load.
+* Fixed forms on translated pages (for example with Polylang) overwriting each other's settings.
+
 = 4.2.7 =
 * Security hardening and reliability improvements.
 * Custom CSS is now managed by the same users as Additional CSS in WordPress. On multisite networks, that means network administrators. CSS that is already saved keeps working on every site.
