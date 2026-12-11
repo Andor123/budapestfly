@@ -16,7 +16,6 @@ class WPZOOM_Forms_AI_Tip {
 
 	const SCREEN      = 'edit-wpzf-form';
 	const HIDDEN_META = 'wpzf_ai_tip_hidden';
-	const PLUGIN_FILE = 'wpzoom-ai-connect/wpzoom-ai-connect.php';
 
 	public static function init() {
 		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'styles' ), 110 );
@@ -33,24 +32,6 @@ class WPZOOM_Forms_AI_Tip {
 			&& ! get_user_meta( get_current_user_id(), self::HIDDEN_META, true );
 	}
 
-	/** Install, activate or open AI Connect, depending on its state; null when the user can do none of them. */
-	private static function action() {
-		if ( ! function_exists( 'is_plugin_active' ) ) {
-			require_once ABSPATH . 'wp-admin/includes/plugin.php';
-		}
-		if ( is_plugin_active( self::PLUGIN_FILE ) ) {
-			return array( __( 'Open AI Connect', 'wpzoom-forms' ), add_query_arg( array( 'page' => 'wpzoom-ai-connect', 'ref' => 'wpzoom-forms' ), admin_url( 'admin.php' ) ) );
-		}
-		if ( file_exists( WP_PLUGIN_DIR . '/' . self::PLUGIN_FILE ) ) {
-			return current_user_can( 'activate_plugin', self::PLUGIN_FILE )
-				? array( __( 'Activate AI Connect', 'wpzoom-forms' ), wp_nonce_url( admin_url( 'plugins.php?action=activate&plugin=' . rawurlencode( self::PLUGIN_FILE ) ), 'activate-plugin_' . self::PLUGIN_FILE ) )
-				: null;
-		}
-		return current_user_can( 'install_plugins' )
-			? array( __( 'Install AI Connect', 'wpzoom-forms' ), admin_url( 'plugin-install.php?s=wpzoom%2520ai%2520connect&tab=search&type=term' ) )
-			: null;
-	}
-
 	public static function styles() {
 		if ( ! self::visible() ) {
 			return;
@@ -61,7 +42,8 @@ class WPZOOM_Forms_AI_Tip {
 			. '.wpzf-ai-tip__text em{font-style:normal;font-weight:600}'
 			. '.wpzf-ai-tip__actions{display:flex;align-items:center;gap:14px;flex:0 0 auto}'
 			. '.wpzf-ai-tip__actions a.wpzf-ai-tip__hide{color:#646970;text-decoration:none}'
-			. '.wpzf-ai-tip__actions a.wpzf-ai-tip__hide:hover{color:#1d2327}';
+			. '.wpzf-ai-tip__actions a.wpzf-ai-tip__hide:hover{color:#1d2327}'
+			. '.wpzf-ai-tip__actions .wpzoom-aic-status:empty{display:none}.wpzf-ai-tip__actions .wpzoom-aic-status.is-error{color:#d63638}';
 		wp_register_style( 'wpzoom-forms-ai-tip', false, array(), WPZOOM_FORMS_VERSION );
 		wp_enqueue_style( 'wpzoom-forms-ai-tip' );
 		wp_add_inline_style( 'wpzoom-forms-ai-tip', $css );
@@ -71,7 +53,6 @@ class WPZOOM_Forms_AI_Tip {
 		if ( ! self::visible() ) {
 			return;
 		}
-		$action   = self::action();
 		$hide_url = wp_nonce_url( add_query_arg( 'action', 'wpzf_hide_ai_tip', admin_url( 'admin-post.php' ) ), 'wpzf_hide_ai_tip' );
 		?>
 		<div class="wpzf-ai-tip" role="note">
@@ -90,10 +71,8 @@ class WPZOOM_Forms_AI_Tip {
 				?>
 			</p>
 			<span class="wpzf-ai-tip__actions">
-				<?php if ( $action ) : ?>
-					<a class="button button-primary" href="<?php echo esc_url( $action[1] ); ?>"><?php echo esc_html( $action[0] ); ?></a>
-				<?php endif; ?>
-				<a href="https://www.wpzoom.com/ai-connect/" target="_blank"><?php esc_html_e( 'Learn more', 'wpzoom-forms' ); ?></a>
+				<?php WPZOOM_Forms_AI::button(); ?>
+				<a href="https://www.wpzoom.com/plugins/ai-connect/" target="_blank" rel="noopener"><?php esc_html_e( 'Learn more', 'wpzoom-forms' ); ?></a>
 				<a class="wpzf-ai-tip__hide" href="<?php echo esc_url( $hide_url ); ?>"><?php esc_html_e( 'Hide', 'wpzoom-forms' ); ?></a>
 			</span>
 		</div>

@@ -2,14 +2,14 @@
 # This file is distributed under the GPL2+.
 msgid ""
 msgstr ""
-"Project-Id-Version: WPZOOM Forms 2.0.5\n"
+"Project-Id-Version: WPZOOM Forms 2.0.14\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wpzoom-forms\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-21T06:16:57+00:00\n"
+"POT-Creation-Date: 2026-12-10T18:09:19+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: wpzoom-forms\n"
@@ -18,8 +18,8 @@ msgstr ""
 #: wpzoom-forms.php
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:169
 #: elementor/wpzoom-forms-elementor.php:113
-#: wpzoom-forms.php:198
-#: wpzoom-forms.php:729
+#: wpzoom-forms.php:208
+#: wpzoom-forms.php:743
 msgid "WPZOOM Forms"
 msgstr ""
 
@@ -35,13 +35,239 @@ msgstr ""
 
 #. Author of the plugin
 #: wpzoom-forms.php
-#: wpzoom-forms.php:2706
+#: classes/class-wpzoom-forms-abilities.php:42
+#: wpzoom-forms.php:2815
 msgid "WPZOOM"
 msgstr ""
 
 #. Author URI of the plugin
 #: wpzoom-forms.php
 msgid "https://www.wpzoom.com"
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:43
+msgid "Read and change content and settings of WPZOOM themes and plugins."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:92
+msgid "Form ID, from wpzoom-forms/list-forms."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:98
+msgid "List forms"
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:99
+msgid "Lists WPZOOM Forms forms with ID, title, status, number of fields, number of entries, last change, shortcode and builder link. Filter with \"search\". Use the IDs with wpzoom-forms/get-form."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:106
+msgid "Only forms whose title contains this text."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:140
+msgid "Get a form"
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:141
+msgid "One form in full: its fields (type, label, required, options), submit button text, and notification settings (where emails go, email subject, success and error messages), plus the block and shortcode to embed it."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:159
+msgid "List form entries"
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:160
+msgid "The submissions forms received, newest first: entry ID, form, date and the visitor's answers by field label. Filter by form_id and by date with \"since\" (YYYY-MM-DD). Works only when the site owner turned on \"Let AI read form entries\" in Forms > Settings > AI. Entries are personal data: use them for the task at hand only."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:165
+msgid "Only entries of this form."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:168
+msgid "Only entries from this day on, YYYY-MM-DD."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:173
+msgid "Also return entries marked as spam."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:201
+msgid "Reading form entries is turned off. The site owner can allow it in WordPress under Forms > Settings > AI, \"Let AI read form entries\"."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:215
+msgid "Update form notifications"
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:216
+msgid "Changes where a form's emails go and what the visitor sees: recipient_email, subject, success_message, error_message. Send only what changes. Returns the values before and after. Works only when the site owner turned on \"Let AI change forms\" in Forms > Settings > AI. Live immediately, so confirm with the user first."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:225
+msgid "Where submissions are emailed."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:229
+msgid "Subject of the notification email."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:233
+msgid "Shown to the visitor after a successful submission."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:237
+msgid "Shown to the visitor when sending fails."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:249
+msgid "Changing forms is turned off. The site owner can allow it in WordPress under Forms > Settings > AI, \"Let AI change forms\"."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:336
+#: classes/class-wpzoom-forms-abilities.php:461
+#: classes/class-wpzoom-forms-renderer.php:29
+#: classes/class-wpzoom-forms-rest.php:281
+#: classes/class-wpzoom-forms-rest.php:318
+#: classes/class-wpzoom-forms-rest.php:374
+#: classes/class-wpzoom-forms-rest.php:388
+#: classes/class-wpzoom-forms-submission-handler.php:55
+msgid "Form not found."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:415
+msgid "Send \"since\" as a date, YYYY-MM-DD."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:477
+msgid "recipient_email is not a valid email address."
+msgstr ""
+
+#: classes/class-wpzoom-forms-abilities.php:485
+msgid "Send at least one of recipient_email, subject, success_message, error_message."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai-tip.php:64
+msgid "Build forms by chatting with AI."
+msgstr ""
+
+#. translators: %s: an example request, in quotes
+#: classes/class-wpzoom-forms-ai-tip.php:68
+#, php-format
+msgid "With our free WPZOOM AI Connect plugin, ask Claude or ChatGPT something like %s and it builds the form here for you."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai-tip.php:69
+msgid "\"Create a contact form with name, email, budget and message\""
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai-tip.php:75
+msgid "Learn more"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai-tip.php:76
+msgid "Hide"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:56
+msgid "Install AI Connect"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:57
+msgid "Activate AI Connect"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:58
+msgid "Connect your AI"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:59
+msgid "Installing AI Connect…"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:60
+msgid "Activating…"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:61
+msgid "Done. Opening AI Connect…"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:62
+msgid "That did not work:"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:63
+msgid "Install it from WordPress instead"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:64
+msgid "WPZOOM AI Connect needs WordPress 6.9 or newer."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:65
+msgid "You are not allowed to install plugins on this site."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:66
+msgid "You are not allowed to activate plugins on this site."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:67
+msgid "WordPress could not write the plugin files here."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:68
+msgid "Works with"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:69
+msgid "Learn more about AI Connect"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:70
+msgid "AI features need WordPress 6.9 or newer."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:112
+msgid "AI"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:125
+msgid "Let AI change forms"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:130
+msgid "Allow AI assistants to change a form's email recipient, email subject and success or error message."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:136
+msgid "Let AI read form entries"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:141
+msgid "Allow AI assistants to read the submissions your forms received. Entries hold your visitors' names, emails and messages, so turn this on only when you need it. IP addresses and browser details are never shared."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:160
+msgid "Manage your forms with AI"
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:161
+msgid "Connect Claude or ChatGPT to this site with the free WPZOOM AI Connect plugin, then ask in plain words. It asks you before it changes anything."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:163
+msgid "Create a contact form with name, email, budget and message, and add it to my Contact page."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:164
+msgid "Send the emails from my Quote form to sales@example.com and change its thank-you message."
+msgstr ""
+
+#: classes/class-wpzoom-forms-ai.php:165
+msgid "Summarize this week's entries from my Contact form."
 msgstr ""
 
 #: classes/class-wpzoom-forms-builder-page.php:35
@@ -55,6 +281,9 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-migration.php:58
 #: classes/class-wpzoom-forms-schema.php:50
+#: build/builder/script.js:1
+#: build/fields/submit/index.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/Canvas.jsx:165
 #: src/fields/submit/edit.js:36
 #: src/main/backend/script.js:658
@@ -66,16 +295,19 @@ msgid "Submit"
 msgstr ""
 
 #: classes/class-wpzoom-forms-migration.php:159
+#: build/builder/script.js:1
 #: src/builder/components/LeftSidebar.jsx:42
 msgid "Heading"
 msgstr ""
 
 #: classes/class-wpzoom-forms-option-lists.php:19
+#: build/fields/select/index.js:1
 #: src/fields/select/edit.js:204
 msgid "Countries"
 msgstr ""
 
 #: classes/class-wpzoom-forms-option-lists.php:24
+#: build/fields/select/index.js:1
 #: src/fields/select/edit.js:205
 msgid "US States"
 msgstr ""
@@ -84,27 +316,18 @@ msgstr ""
 msgid "Invalid form id."
 msgstr ""
 
-#: classes/class-wpzoom-forms-renderer.php:29
-#: classes/class-wpzoom-forms-rest.php:229
-#: classes/class-wpzoom-forms-rest.php:266
-#: classes/class-wpzoom-forms-rest.php:322
-#: classes/class-wpzoom-forms-rest.php:336
-#: classes/class-wpzoom-forms-submission-handler.php:55
-msgid "Form not found."
-msgstr ""
-
 #: classes/class-wpzoom-forms-renderer.php:32
 msgid "This form is not published."
 msgstr ""
 
 #: classes/class-wpzoom-forms-renderer.php:57
-#: classes/class-wpzoom-forms-rest.php:219
+#: classes/class-wpzoom-forms-rest.php:271
 #: classes/class-wpzoom-forms-submission-handler.php:189
 msgid "Thanks! We've received your submission."
 msgstr ""
 
 #: classes/class-wpzoom-forms-renderer.php:58
-#: classes/class-wpzoom-forms-rest.php:220
+#: classes/class-wpzoom-forms-rest.php:272
 #: classes/class-wpzoom-forms-submission-handler.php:208
 msgid "Sorry, something went wrong. Please try again."
 msgstr ""
@@ -113,38 +336,39 @@ msgstr ""
 msgid "— Select —"
 msgstr ""
 
-#: classes/class-wpzoom-forms-rest.php:186
+#: classes/class-wpzoom-forms-rest.php:235
 msgid "This template is only available in WPZOOM Forms PRO."
 msgstr ""
 
-#: classes/class-wpzoom-forms-rest.php:193
-#: wpzoom-forms.php:205
+#: classes/class-wpzoom-forms-rest.php:242
+#: wpzoom-forms.php:215
 msgid "New Form"
 msgstr ""
 
-#: classes/class-wpzoom-forms-rest.php:205
+#: classes/class-wpzoom-forms-rest.php:254
 msgid "Could not create form."
 msgstr ""
 
-#: classes/class-wpzoom-forms-rest.php:218
+#: classes/class-wpzoom-forms-rest.php:270
 #: classes/class-wpzoom-forms-submission-handler.php:321
-#: wpzoom-forms.php:338
-#: wpzoom-forms.php:448
+#: wpzoom-forms.php:352
+#: wpzoom-forms.php:462
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:494
 msgid "New Form Submission"
 msgstr ""
 
-#: classes/class-wpzoom-forms-rest.php:327
+#: classes/class-wpzoom-forms-rest.php:379
 msgid "Could not delete form."
 msgstr ""
 
 #. translators: %s: original form title
-#: classes/class-wpzoom-forms-rest.php:343
+#: classes/class-wpzoom-forms-rest.php:395
 #, php-format
 msgid "%s (Copy)"
 msgstr ""
 
-#: classes/class-wpzoom-forms-rest.php:348
+#: classes/class-wpzoom-forms-rest.php:400
 msgid "Could not duplicate form."
 msgstr ""
 
@@ -162,6 +386,9 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-schema.php:84
 #: classes/class-wpzoom-forms-schema.php:127
+#: build/builder/script.js:1
+#: build/fields/plain/index.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/FieldSettings.jsx:78
 #: src/builder/components/FieldSettings.jsx:98
 #: src/builder/components/LeftSidebar.jsx:30
@@ -174,6 +401,9 @@ msgid "Text"
 msgstr ""
 
 #: classes/class-wpzoom-forms-schema.php:90
+#: build/builder/script.js:1
+#: build/fields/plain/index.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/LeftSidebar.jsx:35
 #: src/builder/components/LeftSidebar.jsx:56
 #: src/fields/plain/edit.js:45
@@ -185,6 +415,8 @@ msgid "Number"
 msgstr ""
 
 #: classes/class-wpzoom-forms-schema.php:95
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/LeftSidebar.jsx:41
 #: src/main/backend/script.js:685
 #: src/main/backend/script.js:688
@@ -227,8 +459,11 @@ msgid "I agree to the terms"
 msgstr ""
 
 #: classes/class-wpzoom-forms-schema.php:114
-#: classes/class-wpzoom-forms-settings-page.php:1194
-#: wpzoom-forms.php:1257
+#: classes/class-wpzoom-forms-settings-page.php:1200
+#: wpzoom-forms.php:1271
+#: build/builder/script.js:1
+#: build/fields/plain/index.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/Canvas.jsx:119
 #: src/builder/components/LeftSidebar.jsx:32
 #: src/fields/plain/edit.js:49
@@ -242,6 +477,8 @@ msgid "Email"
 msgstr ""
 
 #: classes/class-wpzoom-forms-schema.php:118
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/LeftSidebar.jsx:33
 #: src/main/backend/script.js:620
 #: src/main/backend/script.js:623
@@ -251,6 +488,8 @@ msgid "Phone"
 msgstr ""
 
 #: classes/class-wpzoom-forms-schema.php:121
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/LeftSidebar.jsx:34
 #: src/main/backend/script.js:676
 #: src/main/backend/script.js:679
@@ -260,7 +499,21 @@ msgid "Website"
 msgstr ""
 
 #: classes/class-wpzoom-forms-schema.php:124
-#: wpzoom-forms.php:1256
+#: wpzoom-forms.php:1270
+#: build/builder/script.js:1
+#: build/fields/checkbox/index.js:1
+#: build/fields/datepicker/index.js:1
+#: build/fields/email/index.js:1
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/name/index.js:1
+#: build/fields/phone/index.js:1
+#: build/fields/plain/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: build/fields/submit/index.js:1
+#: build/fields/textarea/index.js:1
+#: build/fields/website/index.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/Canvas.jsx:118
 #: src/builder/components/LeftSidebar.jsx:31
 #: src/fields/checkbox/edit.js:28
@@ -285,6 +538,7 @@ msgid "Name"
 msgstr ""
 
 #: classes/class-wpzoom-forms-schema.php:131
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:738
 #: src/main/backend/script.js:1214
 msgid "Hidden Field"
@@ -315,6 +569,7 @@ msgid "Coming Soon"
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:241
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:42
 msgid "General"
 msgstr ""
@@ -353,7 +608,7 @@ msgid "Google reCAPTCHA"
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:303
-#: classes/class-wpzoom-forms-settings-page.php:1140
+#: classes/class-wpzoom-forms-settings-page.php:1146
 msgid "Cloudflare Turnstile"
 msgstr ""
 
@@ -364,6 +619,7 @@ msgid "%1$sClick here%2$s to generate your reCAPTCHA keys and enter them below."
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:323
+#: build/fields/plain/index.js:1
 #: src/fields/plain/edit.js:37
 msgid "Type"
 msgstr ""
@@ -475,11 +731,13 @@ msgid "Sending..."
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:502
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:504
 msgid "Success Message"
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:506
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:506
 msgid "Thank you! Your message has been sent."
 msgstr ""
@@ -498,6 +756,7 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:517
 #: classes/class-wpzoom-forms-settings-page.php:519
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:515
 msgid "Oops! Something went wrong. Please try again."
 msgstr ""
@@ -574,16 +833,17 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:761
 #: classes/class-wpzoom-forms-settings-page.php:791
-#: classes/class-wpzoom-forms-settings-page.php:1012
+#: classes/class-wpzoom-forms-settings-page.php:1011
 #: classes/class-wpzoom-forms-settings-upsell.php:18
 #: classes/class-wpzoom-forms-settings-upsell.php:282
 #: classes/class-wpzoom-forms-template-manager.php:174
-#: wpzoom-forms.php:2267
-#: wpzoom-forms.php:2371
-#: wpzoom-forms.php:3278
-#: src/builder/components/TemplatePicker.jsx:95
-#: src/builder/components/TemplatePicker.jsx:143
-#: src/builder/components/TemplatePicker.jsx:174
+#: wpzoom-forms.php:2370
+#: wpzoom-forms.php:2474
+#: wpzoom-forms.php:3387
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:105
+#: src/builder/components/TemplatePicker.jsx:189
+#: src/builder/components/TemplatePicker.jsx:222
 msgid "Upgrade to PRO"
 msgstr ""
 
@@ -700,98 +960,82 @@ msgid "Detected, Not Configured"
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:993
-msgid "Upgrade to Activate"
+msgid "Connected & Active"
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:998
-msgid "Advanced Akismet Integration"
+msgid "Akismet Anti-Spam"
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:1000
 #, php-format
-msgid "Akismet is the best way to protect your forms from spam. <a href=\"%s\" target=\"_blank\">Install and activate Akismet</a> first, then upgrade to WPZOOM Forms PRO to enable automatic spam filtering."
+msgid "Akismet is the best way to protect your forms from spam. <a href=\"%s\" target=\"_blank\">Install and activate Akismet</a> and WPZOOM Forms will automatically check every submission against it — no extra setup needed."
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:1002
 #, php-format
-msgid "Akismet is installed but not configured. <a href=\"%s\">Enter your API key</a> to prepare for spam protection, then upgrade to WPZOOM Forms PRO to enable the integration."
+msgid "Akismet is installed but not configured. <a href=\"%s\">Enter your API key</a> and WPZOOM Forms will start checking every submission automatically."
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:1004
-msgid "Akismet is installed and configured on your site. Upgrade to WPZOOM Forms PRO to enable automatic spam filtering on all form submissions."
+msgid "Akismet is connected. Every form submission is checked automatically, and anything Akismet flags is filed as spam instead of being emailed to you."
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1007
-msgid "Automatic spam detection on all submissions"
+#: classes/class-wpzoom-forms-settings-page.php:1006
+msgid "Advanced Akismet Tools"
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:1008
-msgid "Mark submissions as spam or not spam"
+msgid "Mark submissions as spam or not spam from the Submissions screen"
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-page.php:1009
-msgid "Report missed spam to improve accuracy"
+msgid "Report missed spam and false positives back to Akismet to improve accuracy"
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1010
-msgid "Works silently in the background"
-msgstr ""
-
-#: classes/class-wpzoom-forms-settings-page.php:1134
+#: classes/class-wpzoom-forms-settings-page.php:1140
 msgid "Google reCAPTCHA v3"
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1135
-msgid "Runs silently in the background and scores each submission to detect spam. Once enabled, it applies to all forms by default. You can disable it per form in the settings."
+#: classes/class-wpzoom-forms-settings-page.php:1141
+msgid "Runs silently in the background and scores each submission to detect spam. Once enabled, it is applied automatically to all your forms — no extra fields or per-form setup required."
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1137
+#: classes/class-wpzoom-forms-settings-page.php:1143
 msgid "Google reCAPTCHA v2 (Invisible)"
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1138
-msgid "Displays a small badge and only shows a challenge (like selecting images) when suspicious activity is detected. Requires v2 site keys — not checkbox keys. Add the CAPTCHA field manually in the form editor."
+#: classes/class-wpzoom-forms-settings-page.php:1144
+msgid "Displays a small badge and only shows a challenge (like selecting images) when suspicious activity is detected. Requires v2 site keys — not v3 keys. Once enabled, the CAPTCHA is added automatically to all your forms."
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1141
-msgid "A privacy-first alternative to reCAPTCHA. No cookies or tracking involved. Works invisibly and only challenges users when necessary. To use Turnstile, enter your site and secret keys in the settings and add a Turnstile field to your form."
+#: classes/class-wpzoom-forms-settings-page.php:1147
+msgid "A privacy-first alternative to reCAPTCHA. No cookies or tracking involved. Works invisibly and only challenges users when necessary. Enter your site and secret keys above and the Turnstile widget is added automatically to all your forms."
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1152
+#: classes/class-wpzoom-forms-settings-page.php:1158
 msgid "Enable seamless form submissions without page reloads"
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1161
+#: classes/class-wpzoom-forms-settings-page.php:1167
 msgid "Connect your forms to email marketing services and automatically grow your subscriber list"
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1187
+#: classes/class-wpzoom-forms-settings-page.php:1193
 msgid "Stay Updated on WPZOOM Forms"
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1188
+#: classes/class-wpzoom-forms-settings-page.php:1194
 msgid "Subscribe to get notified about new plugin updates and features. We’ll also send you useful tips, tutorials, and limited-time promotions."
 msgstr ""
 
-#: classes/class-wpzoom-forms-settings-page.php:1200
+#: classes/class-wpzoom-forms-settings-page.php:1206
 msgid "Subscribe"
-msgstr ""
-
-#: classes/class-wpzoom-forms-settings-page.php:1201
-msgid "Loading..."
-msgstr ""
-
-#: classes/class-wpzoom-forms-settings-page.php:1208
-msgid "Thank you!"
-msgstr ""
-
-#: classes/class-wpzoom-forms-settings-page.php:1209
-msgid "You have successfully joined our subscriber list."
 msgstr ""
 
 #: classes/class-wpzoom-forms-settings-upsell.php:14
 #: classes/class-wpzoom-forms-settings-upsell.php:16
-#: wpzoom-forms.php:3271
+#: wpzoom-forms.php:3380
 msgid "Upgrade to WPZOOM Forms PRO"
 msgstr ""
 
@@ -813,7 +1057,9 @@ msgstr ""
 #: classes/class-wpzoom-forms-settings-upsell.php:115
 #: classes/class-wpzoom-forms-settings-upsell.php:132
 #: classes/class-wpzoom-forms-template-manager.php:204
-#: wpzoom-forms.php:3339
+#: wpzoom-forms.php:3453
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/FormSettings.jsx:211
 #: src/main/backend/script.js:773
 #: src/main/backend/script.js:1249
@@ -871,7 +1117,7 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-settings-upsell.php:74
 #: classes/class-wpzoom-forms-settings-upsell.php:179
-#: wpzoom-forms.php:3260
+#: wpzoom-forms.php:3369
 msgid "AI Form Generator"
 msgstr ""
 
@@ -885,7 +1131,7 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-settings-upsell.php:85
 #: classes/class-wpzoom-forms-settings-upsell.php:192
-#: wpzoom-forms.php:3263
+#: wpzoom-forms.php:3372
 msgid "Mailchimp Integration"
 msgstr ""
 
@@ -899,7 +1145,7 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-settings-upsell.php:96
 #: classes/class-wpzoom-forms-settings-upsell.php:205
-#: wpzoom-forms.php:3264
+#: wpzoom-forms.php:3373
 msgid "Import/Export Forms"
 msgstr ""
 
@@ -913,7 +1159,7 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-settings-upsell.php:107
 #: classes/class-wpzoom-forms-settings-upsell.php:218
-#: wpzoom-forms.php:3265
+#: wpzoom-forms.php:3374
 msgid "Export Submissions to CSV"
 msgstr ""
 
@@ -927,7 +1173,9 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-settings-upsell.php:118
 #: classes/class-wpzoom-forms-settings-upsell.php:267
-#: wpzoom-forms.php:3262
+#: wpzoom-forms.php:3371
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/FieldSettings.jsx:274
 #: src/main/backend/conditional-logic-placeholder.js:51
 msgid "Conditional Logic"
@@ -1011,7 +1259,7 @@ msgid "Sent from %1$s using the %2$s plugin."
 msgstr ""
 
 #: classes/class-wpzoom-forms-submission-view.php:40
-#: wpzoom-forms.php:1647
+#: wpzoom-forms.php:1668
 msgid "Submission Details"
 msgstr ""
 
@@ -1025,13 +1273,14 @@ msgstr ""
 
 #: classes/class-wpzoom-forms-submission-view.php:84
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:200
-#: wpzoom-forms.php:1259
+#: wpzoom-forms.php:1273
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/edit.js:63
 msgid "Form"
 msgstr ""
 
 #: classes/class-wpzoom-forms-submission-view.php:86
-#: wpzoom-forms.php:525
+#: wpzoom-forms.php:539
 msgid "Submitted"
 msgstr ""
 
@@ -1056,17 +1305,20 @@ msgid "Select a Template"
 msgstr ""
 
 #: classes/class-wpzoom-forms-template-manager.php:169
-#: src/builder/components/TemplatePicker.jsx:92
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:102
 msgid "Generate Forms with AI"
 msgstr ""
 
 #: classes/class-wpzoom-forms-template-manager.php:170
-#: src/builder/components/TemplatePicker.jsx:93
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:103
 msgid "Describe your form in simple words and let AI create it for you instantly."
 msgstr ""
 
 #: classes/class-wpzoom-forms-template-manager.php:217
-#: src/builder/components/TemplatePicker.jsx:126
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:166
 msgid "View All 30+ Templates"
 msgstr ""
 
@@ -1075,6 +1327,10 @@ msgid "Explore our complete collection of professional form templates"
 msgstr ""
 
 #: classes/class-wpzoom-forms-template-manager.php:225
+#: build/builder/script.js:1
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
 #: src/builder/components/Canvas.jsx:181
 #: src/builder/components/FieldCard.jsx:53
 #: src/builder/components/FieldSettings.jsx:474
@@ -1085,6 +1341,7 @@ msgid "Cancel"
 msgstr ""
 
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:67
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/edit.js:124
 #: src/form-block/backend/script.js:31
 msgid "Contact Form by WPZOOM"
@@ -1095,6 +1352,7 @@ msgid "Select a Form"
 msgstr ""
 
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:218
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:20
 #: src/form-block/backend/controls/fields.js:20
 msgid "Text Color"
@@ -1105,12 +1363,14 @@ msgid "Padding"
 msgstr ""
 
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:246
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/fields.js:51
 msgid "Fields"
 msgstr ""
 
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:264
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:345
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:129
 #: src/form-block/backend/controls/button.js:135
 #: src/form-block/backend/controls/fields.js:137
@@ -1126,6 +1386,7 @@ msgstr ""
 
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:290
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:371
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:34
 #: src/form-block/backend/controls/fields.js:41
 msgid "Background Color"
@@ -1136,13 +1397,16 @@ msgid "Labels"
 msgstr ""
 
 #: elementor/widgets/wpzoom-forms-cpt/wpzoom-forms-cpt.php:329
+#: build/fields/plain/index.js:1
+#: build/form-block/backend/script.js:1
 #: src/fields/plain/edit.js:53
 #: src/form-block/backend/controls/button.js:44
 msgid "Button"
 msgstr ""
 
 #: templates/templates.php:6
-#: wpzoom-forms.php:2166
+#: wpzoom-forms.php:2269
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:867
 msgid "Contact Form"
 msgstr ""
@@ -1391,660 +1655,759 @@ msgstr ""
 msgid "Collect wholesale and bulk order inquiries from businesses and resellers."
 msgstr ""
 
-#: wpzoom-forms.php:200
+#: wpzoom-forms.php:53
+msgid "WPZOOM Notice Center"
+msgstr ""
+
+#: wpzoom-forms.php:54
+msgid "Stay updated with the latest from WPZOOM products and services!"
+msgstr ""
+
+#: wpzoom-forms.php:55
+msgid "Dismiss this notice"
+msgstr ""
+
+#: wpzoom-forms.php:56
+msgid "Dismiss this notice."
+msgstr ""
+
+#: wpzoom-forms.php:210
 msgctxt "post type general name"
 msgid "WPZOOM Forms"
 msgstr ""
 
-#: wpzoom-forms.php:201
+#: wpzoom-forms.php:211
 msgctxt "post type singular name"
 msgid "Form"
 msgstr ""
 
-#: wpzoom-forms.php:202
-#: wpzoom-forms.php:246
+#: wpzoom-forms.php:212
+#: wpzoom-forms.php:256
 msgctxt "post"
 msgid "Add New"
 msgstr ""
 
-#: wpzoom-forms.php:203
-#: wpzoom-forms.php:3503
+#: wpzoom-forms.php:213
+#: wpzoom-forms.php:3622
 msgid "Add New Form"
 msgstr ""
 
-#: wpzoom-forms.php:204
+#: wpzoom-forms.php:214
 msgid "Edit Form"
 msgstr ""
 
-#: wpzoom-forms.php:206
+#: wpzoom-forms.php:216
 msgid "View Form"
 msgstr ""
 
-#: wpzoom-forms.php:207
+#: wpzoom-forms.php:217
 msgid "View Forms"
 msgstr ""
 
-#: wpzoom-forms.php:208
+#: wpzoom-forms.php:218
 msgid "Search Forms"
 msgstr ""
 
-#: wpzoom-forms.php:209
+#: wpzoom-forms.php:219
 msgid "No forms found."
 msgstr ""
 
-#: wpzoom-forms.php:210
+#: wpzoom-forms.php:220
 msgid "No forms found in Trash."
 msgstr ""
 
-#: wpzoom-forms.php:211
-#: wpzoom-forms.php:1301
+#: wpzoom-forms.php:221
+#: wpzoom-forms.php:1315
 msgid "All Forms"
 msgstr ""
 
-#: wpzoom-forms.php:212
+#: wpzoom-forms.php:222
 msgid "Form Archives"
 msgstr ""
 
-#: wpzoom-forms.php:213
+#: wpzoom-forms.php:223
 msgid "Form Attributes"
 msgstr ""
 
-#: wpzoom-forms.php:214
+#: wpzoom-forms.php:224
 msgid "Insert into form"
 msgstr ""
 
-#: wpzoom-forms.php:215
+#: wpzoom-forms.php:225
 msgid "Uploaded to this form"
 msgstr ""
 
-#: wpzoom-forms.php:216
-#: wpzoom-forms.php:260
+#: wpzoom-forms.php:226
+#: wpzoom-forms.php:270
 msgctxt "post"
 msgid "Featured image"
 msgstr ""
 
-#: wpzoom-forms.php:217
-#: wpzoom-forms.php:261
+#: wpzoom-forms.php:227
+#: wpzoom-forms.php:271
 msgctxt "post"
 msgid "Set featured image"
 msgstr ""
 
-#: wpzoom-forms.php:218
-#: wpzoom-forms.php:262
+#: wpzoom-forms.php:228
+#: wpzoom-forms.php:272
 msgctxt "post"
 msgid "Remove featured image"
 msgstr ""
 
-#: wpzoom-forms.php:219
-#: wpzoom-forms.php:263
+#: wpzoom-forms.php:229
+#: wpzoom-forms.php:273
 msgctxt "post"
 msgid "Use as featured image"
 msgstr ""
 
-#: wpzoom-forms.php:220
+#: wpzoom-forms.php:230
 msgid "Filter forms list"
 msgstr ""
 
-#: wpzoom-forms.php:221
+#: wpzoom-forms.php:231
 msgid "Forms list navigation"
 msgstr ""
 
-#: wpzoom-forms.php:222
+#: wpzoom-forms.php:232
 msgid "Forms list"
 msgstr ""
 
-#: wpzoom-forms.php:223
+#: wpzoom-forms.php:233
 msgid "Form saved."
 msgstr ""
 
-#: wpzoom-forms.php:224
+#: wpzoom-forms.php:234
 msgid "Form saved privately."
 msgstr ""
 
-#: wpzoom-forms.php:225
+#: wpzoom-forms.php:235
 msgid "Form reverted to draft."
 msgstr ""
 
-#: wpzoom-forms.php:226
+#: wpzoom-forms.php:236
 msgid "Form scheduled."
 msgstr ""
 
-#: wpzoom-forms.php:227
+#: wpzoom-forms.php:237
 msgid "Form updated."
 msgstr ""
 
-#: wpzoom-forms.php:242
+#: wpzoom-forms.php:252
 msgid "WPZOOM Form Submissions"
 msgstr ""
 
-#: wpzoom-forms.php:244
+#: wpzoom-forms.php:254
 msgctxt "post type general name"
 msgid "WPZOOM Form Submissions"
 msgstr ""
 
-#: wpzoom-forms.php:245
+#: wpzoom-forms.php:255
 msgctxt "post type singular name"
 msgid "WPZOOM Form Submission"
 msgstr ""
 
-#: wpzoom-forms.php:247
+#: wpzoom-forms.php:257
 msgid "Add New Submission"
 msgstr ""
 
-#: wpzoom-forms.php:248
+#: wpzoom-forms.php:258
 msgid "WPZOOM Form Submission"
 msgstr ""
 
-#: wpzoom-forms.php:249
+#: wpzoom-forms.php:259
 msgid "New Submission"
 msgstr ""
 
-#: wpzoom-forms.php:250
+#: wpzoom-forms.php:260
 msgid "View Submission"
 msgstr ""
 
-#: wpzoom-forms.php:251
+#: wpzoom-forms.php:261
+#: build/builder/script.js:1
 #: src/builder/components/Topbar.jsx:51
 msgid "View Submissions"
 msgstr ""
 
-#: wpzoom-forms.php:252
+#: wpzoom-forms.php:262
 msgid "Search Submissions"
 msgstr ""
 
-#: wpzoom-forms.php:253
+#: wpzoom-forms.php:263
 msgid "No submissions found."
 msgstr ""
 
-#: wpzoom-forms.php:254
+#: wpzoom-forms.php:264
 msgid "No submissions found in Trash."
 msgstr ""
 
-#: wpzoom-forms.php:255
-#: wpzoom-forms.php:2362
+#: wpzoom-forms.php:265
+#: wpzoom-forms.php:2465
+#: build/builder/script.js:1
 #: src/builder/components/Topbar.jsx:55
 msgid "Submissions"
 msgstr ""
 
-#: wpzoom-forms.php:256
+#: wpzoom-forms.php:266
 msgid "Submission Archives"
 msgstr ""
 
-#: wpzoom-forms.php:257
+#: wpzoom-forms.php:267
 msgid "Submission Attributes"
 msgstr ""
 
-#: wpzoom-forms.php:258
+#: wpzoom-forms.php:268
 msgid "Insert into submission"
 msgstr ""
 
-#: wpzoom-forms.php:259
+#: wpzoom-forms.php:269
 msgid "Uploaded to this submission"
 msgstr ""
 
-#: wpzoom-forms.php:264
+#: wpzoom-forms.php:274
 msgid "Filter form submission list"
 msgstr ""
 
-#: wpzoom-forms.php:265
+#: wpzoom-forms.php:275
 msgid "Form Submissions list navigation"
 msgstr ""
 
-#: wpzoom-forms.php:266
+#: wpzoom-forms.php:276
 msgid "Form Submissions list"
 msgstr ""
 
-#: wpzoom-forms.php:267
+#: wpzoom-forms.php:277
 msgid "Form Submission saved."
 msgstr ""
 
-#: wpzoom-forms.php:268
+#: wpzoom-forms.php:278
 msgid "Form Submission saved privately."
 msgstr ""
 
-#: wpzoom-forms.php:269
+#: wpzoom-forms.php:279
 msgid "Form Submission reverted to draft."
 msgstr ""
 
-#: wpzoom-forms.php:270
+#: wpzoom-forms.php:280
 msgid "Form Submission scheduled."
 msgstr ""
 
-#: wpzoom-forms.php:271
+#: wpzoom-forms.php:281
 msgid "Form Submission updated."
 msgstr ""
 
-#: wpzoom-forms.php:296
+#: wpzoom-forms.php:310
 msgctxt "post"
 msgid "Spam"
 msgstr ""
 
-#: wpzoom-forms.php:297
+#: wpzoom-forms.php:311
 #, php-format
 msgid "Spam <span class=\"count\">(%s)</span>"
 msgid_plural "Spam <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
-#: wpzoom-forms.php:352
-#: wpzoom-forms.php:449
-#: wpzoom-forms.php:1966
+#: wpzoom-forms.php:366
+#: wpzoom-forms.php:463
+#: wpzoom-forms.php:1999
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:188
 msgid "Thanks! We've received your submission!"
 msgstr ""
 
-#: wpzoom-forms.php:368
-#: wpzoom-forms.php:450
-#: wpzoom-forms.php:1969
+#: wpzoom-forms.php:382
+#: wpzoom-forms.php:464
+#: wpzoom-forms.php:2002
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:189
 msgid "Submission failed!"
 msgstr ""
 
-#: wpzoom-forms.php:413
+#: wpzoom-forms.php:427
 msgid "Example Form"
 msgstr ""
 
-#: wpzoom-forms.php:471
+#: wpzoom-forms.php:485
+#: build/builder/script.js:1
 #: src/builder/components/Topbar.jsx:135
 msgid "Saved"
 msgstr ""
 
-#: wpzoom-forms.php:472
-#: wpzoom-forms.php:473
-#: wpzoom-forms.php:474
-#: wpzoom-forms.php:475
+#: wpzoom-forms.php:486
+#: wpzoom-forms.php:487
+#: wpzoom-forms.php:488
+#: wpzoom-forms.php:489
 #, php-format
 msgid "Saved <span class=\"count\">(%s)</span>"
 msgstr ""
 
-#: wpzoom-forms.php:492
+#: wpzoom-forms.php:506
 msgid "Last Modified"
 msgstr ""
 
-#: wpzoom-forms.php:495
+#: wpzoom-forms.php:509
 #, php-format
 msgid "%1$s at %2$s"
 msgstr ""
 
-#: wpzoom-forms.php:496
+#: wpzoom-forms.php:510
 msgid "Y/m/d"
 msgstr ""
 
-#: wpzoom-forms.php:497
+#: wpzoom-forms.php:511
 msgid "g:i a"
 msgstr ""
 
-#: wpzoom-forms.php:743
+#: wpzoom-forms.php:757
 msgid "WPZOOM Blocks"
 msgstr ""
 
-#: wpzoom-forms.php:765
+#: wpzoom-forms.php:779
 msgid "WPZOOM Forms Settings Page"
 msgstr ""
 
-#: wpzoom-forms.php:770
-#: wpzoom-forms.php:2367
-#: wpzoom-forms.php:3330
+#: wpzoom-forms.php:784
+#: wpzoom-forms.php:2470
+#: wpzoom-forms.php:3444
+#: build/builder/script.js:1
 #: src/builder/components/Topbar.jsx:123
 msgid "Settings"
 msgstr ""
 
-#: wpzoom-forms.php:779
-#: wpzoom-forms.php:3338
+#: wpzoom-forms.php:793
+#: wpzoom-forms.php:3452
 msgid "UPGRADE"
 msgstr ""
 
-#: wpzoom-forms.php:787
-#: wpzoom-forms.php:788
-#: wpzoom-forms.php:2375
+#: wpzoom-forms.php:801
+#: wpzoom-forms.php:802
+#: wpzoom-forms.php:2478
 msgid "Import & Export"
 msgstr ""
 
-#: wpzoom-forms.php:1199
+#: wpzoom-forms.php:1213
 msgid "View"
 msgstr ""
 
-#: wpzoom-forms.php:1237
+#: wpzoom-forms.php:1251
 msgid "Title"
 msgstr ""
 
-#: wpzoom-forms.php:1238
+#: wpzoom-forms.php:1252
 msgid "Responses"
 msgstr ""
 
-#: wpzoom-forms.php:1239
+#: wpzoom-forms.php:1253
 msgid "Shortcode"
 msgstr ""
 
-#: wpzoom-forms.php:1255
+#: wpzoom-forms.php:1269
 msgid "ID"
 msgstr ""
 
-#: wpzoom-forms.php:1258
+#: wpzoom-forms.php:1272
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:1342
 #: src/main/backend/script.js:1345
 msgid "Subject"
 msgstr ""
 
-#: wpzoom-forms.php:1402
-#: wpzoom-forms.php:1656
-#: wpzoom-forms.php:3151
-#: wpzoom-forms.php:3154
+#: wpzoom-forms.php:1423
+#: wpzoom-forms.php:1677
+#: wpzoom-forms.php:3260
+#: wpzoom-forms.php:3263
 msgid "Submission"
 msgstr ""
 
-#: wpzoom-forms.php:1492
-#: wpzoom-forms.php:1677
-#: wpzoom-forms.php:1803
+#: wpzoom-forms.php:1513
+#: wpzoom-forms.php:1698
+#: wpzoom-forms.php:1824
 msgid "[Unknown]"
 msgstr ""
 
-#: wpzoom-forms.php:1505
-#: wpzoom-forms.php:1692
+#: wpzoom-forms.php:1526
+#: wpzoom-forms.php:1713
 msgid "Untitled Form"
 msgstr ""
 
-#: wpzoom-forms.php:1506
-#: wpzoom-forms.php:1693
+#: wpzoom-forms.php:1527
+#: wpzoom-forms.php:1714
 msgid "Trashed"
 msgstr ""
 
-#: wpzoom-forms.php:1628
-#: wpzoom-forms.php:2417
+#: wpzoom-forms.php:1649
+#: wpzoom-forms.php:2526
 msgid "Add new form"
 msgstr ""
 
-#: wpzoom-forms.php:1701
+#: wpzoom-forms.php:1722
 #, php-format
 msgid "Submitted on %1$s at %2$s"
 msgstr ""
 
-#: wpzoom-forms.php:1712
+#: wpzoom-forms.php:1733
 msgid "Delete Permanently"
 msgstr ""
 
-#: wpzoom-forms.php:1715
+#: wpzoom-forms.php:1736
 msgctxt "verb"
 msgid "Move to Trash"
 msgstr ""
 
-#: wpzoom-forms.php:1763
+#: wpzoom-forms.php:1784
 msgid "Submission ID:"
 msgstr ""
 
-#: wpzoom-forms.php:1767
+#: wpzoom-forms.php:1788
 msgid "Form:"
 msgstr ""
 
-#: wpzoom-forms.php:1775
+#: wpzoom-forms.php:1796
 msgid "Date:"
 msgstr ""
 
-#: wpzoom-forms.php:1815
+#: wpzoom-forms.php:1836
 #, php-format
 msgid "Form: %s"
 msgstr ""
 
-#: wpzoom-forms.php:1826
+#: wpzoom-forms.php:1847
 msgid "Submission is empty&hellip;"
 msgstr ""
 
-#: wpzoom-forms.php:1899
+#: wpzoom-forms.php:1920
 #, php-format
 msgid "Contact form not found (ID: %d). Please select a different form or create a new one."
 msgstr ""
 
-#: wpzoom-forms.php:1904
+#: wpzoom-forms.php:1925
 #, php-format
 msgid "Invalid form type (ID: %d). Please select a valid WPZOOM form."
 msgstr ""
 
-#: wpzoom-forms.php:1909
+#: wpzoom-forms.php:1930
 #, php-format
 msgid "Contact form \"%s\" is in trash (ID: %d). Please restore it or select a different form."
 msgstr ""
 
-#: wpzoom-forms.php:1915
+#: wpzoom-forms.php:1936
 #, php-format
 msgid "Contact form \"%s\" is not published (ID: %d). Please publish it or select a different form."
 msgstr ""
 
-#: wpzoom-forms.php:1930
+#: wpzoom-forms.php:1951
 msgid "WPZOOM Forms Admin Notice"
 msgstr ""
 
-#: wpzoom-forms.php:1933
+#: wpzoom-forms.php:1954
 msgid "Manage Forms"
 msgstr ""
 
-#: wpzoom-forms.php:2150
+#: wpzoom-forms.php:2253
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
-#: wpzoom-forms.php:2156
+#: wpzoom-forms.php:2259
 msgid "Import & Export Forms"
 msgstr ""
 
-#: wpzoom-forms.php:2163
+#: wpzoom-forms.php:2266
 msgid "Export Forms"
 msgstr ""
 
-#: wpzoom-forms.php:2165
+#: wpzoom-forms.php:2268
 msgid "Select forms to export..."
 msgstr ""
 
-#: wpzoom-forms.php:2167
+#: wpzoom-forms.php:2270
 msgid "Newsletter Form"
 msgstr ""
 
-#: wpzoom-forms.php:2171
+#: wpzoom-forms.php:2274
 msgid "Export Format"
 msgstr ""
 
-#: wpzoom-forms.php:2180
+#: wpzoom-forms.php:2283
 msgid "Import Forms"
 msgstr ""
 
-#: wpzoom-forms.php:2184
+#: wpzoom-forms.php:2287
 msgid "Export Submissions"
 msgstr ""
 
-#: wpzoom-forms.php:2186
+#: wpzoom-forms.php:2289
 msgid "Select form..."
 msgstr ""
 
-#: wpzoom-forms.php:2191
+#: wpzoom-forms.php:2294
 msgid "Export"
 msgstr ""
 
-#: wpzoom-forms.php:2192
+#: wpzoom-forms.php:2295
 msgid "Import"
 msgstr ""
 
-#: wpzoom-forms.php:2193
+#: wpzoom-forms.php:2296
 msgid "Export CSV"
 msgstr ""
 
-#: wpzoom-forms.php:2212
+#: wpzoom-forms.php:2315
 msgid "Unlock Import & Export"
 msgstr ""
 
-#: wpzoom-forms.php:2217
+#: wpzoom-forms.php:2320
 msgid "Transfer your forms between sites, back up your work, and export submissions for analysis. Manage your forms with powerful import and export tools."
 msgstr ""
 
-#: wpzoom-forms.php:2228
+#: wpzoom-forms.php:2331
 msgid "Export forms to JSON files for backup or migration"
 msgstr ""
 
-#: wpzoom-forms.php:2236
+#: wpzoom-forms.php:2339
 msgid "Import forms from JSON files to quickly set up new sites"
 msgstr ""
 
-#: wpzoom-forms.php:2244
+#: wpzoom-forms.php:2347
 msgid "Export form submissions to CSV for data analysis"
 msgstr ""
 
-#: wpzoom-forms.php:2252
+#: wpzoom-forms.php:2355
 msgid "Transfer forms between multiple WordPress sites"
 msgstr ""
 
-#: wpzoom-forms.php:2260
+#: wpzoom-forms.php:2363
 msgid "Backup your forms before making major changes"
 msgstr ""
 
-#: wpzoom-forms.php:2273
+#: wpzoom-forms.php:2376
 msgid "Part of the WPZOOM Forms PRO plugin"
 msgstr ""
 
-#: wpzoom-forms.php:2333
+#: wpzoom-forms.php:2436
 msgid "WPZOOM Forms <small>Lite</small>"
 msgstr ""
 
-#: wpzoom-forms.php:2343
+#: wpzoom-forms.php:2446
 #, php-format
 msgid "v %s"
 msgstr ""
 
-#: wpzoom-forms.php:2358
+#: wpzoom-forms.php:2461
 msgid "Forms"
 msgstr ""
 
 #. translators: %1$s = possible class attribute, %2$s = page url, %3$s = page name.
-#: wpzoom-forms.php:2384
+#: wpzoom-forms.php:2493
 #, php-format
 msgctxt "Main menu page item"
 msgid "<li%1$s><a href=\"%2$s\">%3$s</a></li>"
 msgstr ""
 
-#: wpzoom-forms.php:2405
+#: wpzoom-forms.php:2514
 msgid "Hi there!"
 msgstr ""
 
-#: wpzoom-forms.php:2409
+#: wpzoom-forms.php:2518
 msgid "It appears that you haven&rsquo;t made any forms yet."
 msgstr ""
 
-#: wpzoom-forms.php:2413
+#: wpzoom-forms.php:2522
 msgid "With WPZOOM Forms, you have the ability to create contact forms, surveys, and various other types of forms effortlessly and swiftly."
 msgstr ""
 
-#: wpzoom-forms.php:2705
+#: wpzoom-forms.php:2814
 msgid "WPZOOM - WordPress themes with modern features and professional support"
 msgstr ""
 
-#: wpzoom-forms.php:2712
+#: wpzoom-forms.php:2821
 msgid "Check out our themes"
 msgstr ""
 
-#: wpzoom-forms.php:2713
+#: wpzoom-forms.php:2822
 msgid "Our Themes"
 msgstr ""
 
-#: wpzoom-forms.php:2718
+#: wpzoom-forms.php:2827
 msgid "Check out our plugins"
 msgstr ""
 
-#: wpzoom-forms.php:2719
+#: wpzoom-forms.php:2828
 msgid "Our Plugins"
 msgstr ""
 
-#: wpzoom-forms.php:2724
+#: wpzoom-forms.php:2833
 msgid "See the latest updates on our blog"
 msgstr ""
 
-#: wpzoom-forms.php:2725
+#: wpzoom-forms.php:2834
 msgid "Blog"
 msgstr ""
 
-#: wpzoom-forms.php:2730
-#: wpzoom-forms.php:2731
+#: wpzoom-forms.php:2839
+#: wpzoom-forms.php:2840
 msgid "Documentation"
 msgstr ""
 
-#: wpzoom-forms.php:2736
+#: wpzoom-forms.php:2845
 msgid "Get support"
 msgstr ""
 
-#: wpzoom-forms.php:2737
+#: wpzoom-forms.php:2846
 msgid "Support"
 msgstr ""
 
-#: wpzoom-forms.php:3049
-#: wpzoom-forms.php:3118
+#: wpzoom-forms.php:3158
+#: wpzoom-forms.php:3227
 msgid "Unnamed Input"
 msgstr ""
 
-#: wpzoom-forms.php:3068
+#: wpzoom-forms.php:3177
 #, php-format
 msgid " - %s"
 msgstr ""
 
-#: wpzoom-forms.php:3258
+#: wpzoom-forms.php:3367
 msgid "Unlock powerful features to build smarter, more flexible forms:"
 msgstr ""
 
-#: wpzoom-forms.php:3260
+#: wpzoom-forms.php:3369
 msgid "Describe your form in simple words and let AI create it for you!"
 msgstr ""
 
-#: wpzoom-forms.php:3261
+#: wpzoom-forms.php:3370
 msgid "30+ Pre-built Templates"
 msgstr ""
 
-#: wpzoom-forms.php:3261
+#: wpzoom-forms.php:3370
 msgid "Healthcare, education, real estate, restaurant, HR, and more categories."
 msgstr ""
 
-#: wpzoom-forms.php:3262
+#: wpzoom-forms.php:3371
 msgid "Show or hide fields dynamically based on user selections."
 msgstr ""
 
-#: wpzoom-forms.php:3263
+#: wpzoom-forms.php:3372
 msgid "Automatically add subscribers to your Mailchimp audiences."
 msgstr ""
 
-#: wpzoom-forms.php:3264
+#: wpzoom-forms.php:3373
 msgid "Easily transfer forms between sites or back up your work."
 msgstr ""
 
-#: wpzoom-forms.php:3265
+#: wpzoom-forms.php:3374
 msgid "Download form submissions as CSV files for reporting."
 msgstr ""
 
-#: wpzoom-forms.php:3283
+#: wpzoom-forms.php:3392
 msgid "Learn More"
 msgstr ""
 
-#: src/builder/App.jsx:41
-msgid "Form saved"
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:90
+#: src/builder/components/Topbar.jsx:43
+msgid "Back to forms"
 msgstr ""
 
-#: src/builder/App.jsx:130
-msgid "Could not load form"
+#: build/builder/script.js:1
+#: src/builder/components/Topbar.jsx:63
+msgid "Form title"
 msgstr ""
 
-#: src/builder/App.jsx:145
-msgid "Could not save"
+#: build/builder/script.js:1
+#: src/builder/components/Topbar.jsx:85
+msgid "Rename form"
 msgstr ""
 
-#: src/builder/App.jsx:190
-#: src/builder/components/TemplatePicker.jsx:67
-msgid "Loading…"
+#: build/builder/script.js:1
+#: src/builder/components/Topbar.jsx:88
+msgid "Untitled form"
 msgstr ""
 
-#: src/builder/App.jsx:196
-msgid "Could not load form."
+#: build/builder/script.js:1
+#: src/builder/components/Topbar.jsx:99
+msgid "Embed"
 msgstr ""
 
-#: src/builder/components/Canvas.jsx:115
-msgid "Drop your first field"
+#: build/builder/script.js:1
+#: src/builder/components/Topbar.jsx:108
+#: src/builder/components/Topbar.jsx:112
+msgid "Notifications"
 msgstr ""
 
-#: src/builder/components/Canvas.jsx:116
-msgid "Drag a field from the left panel, or click any field type to add it."
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/FormSettings.jsx:134
+#: src/builder/components/Topbar.jsx:119
+#: src/main/backend/script.js:457
+msgid "Form Settings"
 msgstr ""
 
+#: build/builder/script.js:1
+#: src/builder/components/Topbar.jsx:135
+msgid "Saving…"
+msgstr ""
+
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/Topbar.jsx:135
+#: src/main/backend/script.js:824
+msgid "Save"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/ProModal.jsx:9
+msgid "Pro Feature"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/ProModal.jsx:15
+msgid "The"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/ProModal.jsx:15
+msgid "is available in WPZOOM Forms Pro. Upgrade to unlock it along with more features, advanced integrations, and priority support."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/ProModal.jsx:16
+msgid "This feature is available in WPZOOM Forms Pro. Upgrade to unlock more features, advanced integrations, and priority support."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/ProModal.jsx:24
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/ProModal.jsx:27
+msgid "Maybe Later"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/LeftSidebar.jsx:9
+msgid "Standard Fields"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/LeftSidebar.jsx:14
+msgid "Choice Fields"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/FieldSettings.jsx:43
+#: src/builder/components/LeftSidebar.jsx:19
+msgid "Advanced"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/LeftSidebar.jsx:24
+msgid "Layout"
+msgstr ""
+
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/Canvas.jsx:120
 #: src/builder/components/LeftSidebar.jsx:36
 #: src/main/backend/script.js:666
@@ -2056,70 +2419,184 @@ msgstr ""
 msgid "Message"
 msgstr ""
 
-#: src/builder/components/Canvas.jsx:174
-#: src/builder/components/FieldCard.jsx:46
-msgid "Remove field"
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/LeftSidebar.jsx:37
+#: src/main/backend/script.js:648
+#: src/main/backend/script.js:651
+#: src/main/backend/script.js:1124
+#: src/main/backend/script.js:1127
+msgid "Select"
 msgstr ""
 
-#: src/builder/components/Canvas.jsx:178
-#: src/builder/components/FieldCard.jsx:50
-msgid "Are you sure you want to remove this field? This action cannot be undone."
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/LeftSidebar.jsx:38
+#: src/main/backend/script.js:638
+#: src/main/backend/script.js:641
+#: src/main/backend/script.js:1114
+#: src/main/backend/script.js:1117
+msgid "Radio"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/LeftSidebar.jsx:39
+#: src/main/backend/script.js:575
+#: src/main/backend/script.js:578
+#: src/main/backend/script.js:1051
+#: src/main/backend/script.js:1054
+msgid "Multichoice"
+msgstr ""
+
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/LeftSidebar.jsx:40
+#: src/main/backend/script.js:585
+#: src/main/backend/script.js:588
+#: src/main/backend/script.js:1061
+#: src/main/backend/script.js:1064
+msgid "Checkbox"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/LeftSidebar.jsx:43
+msgid "Paragraph"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/LeftSidebar.jsx:44
+msgid "Divider"
+msgstr ""
+
+#: build/builder/script.js:1
+#: build/fields/plain/index.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/LeftSidebar.jsx:57
+#: src/fields/plain/edit.js:61
+#: src/main/backend/script.js:734
+#: src/main/backend/script.js:1210
+msgid "Hidden"
+msgstr ""
+
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/LeftSidebar.jsx:58
+#: src/main/backend/script.js:694
+#: src/main/backend/script.js:698
+#: src/main/backend/script.js:1170
+#: src/main/backend/script.js:1174
+msgid "Upload"
+msgstr ""
+
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/LeftSidebar.jsx:59
+#: src/main/backend/script.js:714
+#: src/main/backend/script.js:718
+#: src/main/backend/script.js:1190
+#: src/main/backend/script.js:1194
+msgid "Time"
+msgstr ""
+
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
+#: src/builder/components/LeftSidebar.jsx:60
+#: src/main/backend/script.js:724
+#: src/main/backend/script.js:1200
+msgid "GDPR"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/LeftSidebar.jsx:94
+msgid "Premium Fields"
+msgstr ""
+
+#. translators: %s: field type label
+#: build/builder/script.js:1
+#: src/builder/components/LeftSidebar.jsx:102
+#, js-format
+msgid "%s (Pro)"
+msgstr ""
+
+#. translators: %s: field type label
+#: build/builder/script.js:1
+#: src/builder/components/LeftSidebar.jsx:115
+#, js-format
+msgid "%s Field"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/FieldCard.jsx:23
+#: src/builder/components/FieldSettings.jsx:378
+msgid "Drag to reorder"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/FieldCard.jsx:36
+msgid "Duplicate"
+msgstr ""
+
+#: build/builder/script.js:1
 #: src/builder/components/Canvas.jsx:184
 #: src/builder/components/FieldCard.jsx:39
 #: src/builder/components/FieldCard.jsx:56
 msgid "Delete"
 msgstr ""
 
-#: src/builder/components/EmbedModal.jsx:32
-msgid "Embed your form"
+#: build/builder/script.js:1
+#: src/builder/components/Canvas.jsx:174
+#: src/builder/components/FieldCard.jsx:46
+msgid "Remove field"
 msgstr ""
 
-#: src/builder/components/EmbedModal.jsx:36
-msgid "Paste this shortcode into any post or page to display the form:"
+#: build/builder/script.js:1
+#: src/builder/components/Canvas.jsx:178
+#: src/builder/components/FieldCard.jsx:50
+msgid "Are you sure you want to remove this field? This action cannot be undone."
 msgstr ""
 
-#: src/builder/components/EmbedModal.jsx:44
-msgid "Copied!"
+#: build/builder/script.js:1
+#: src/builder/components/Canvas.jsx:115
+msgid "Drop your first field"
 msgstr ""
 
-#: src/builder/components/EmbedModal.jsx:44
-msgid "Copy"
+#: build/builder/script.js:1
+#: src/builder/components/Canvas.jsx:116
+msgid "Drag a field from the left panel, or click any field type to add it."
 msgstr ""
 
-#: src/builder/components/EmbedModal.jsx:47
-msgid "You can also insert the form via the WPZOOM Forms block in the Gutenberg editor."
-msgstr ""
-
-#: src/builder/components/FieldCard.jsx:23
-#: src/builder/components/FieldSettings.jsx:378
-msgid "Drag to reorder"
-msgstr ""
-
-#: src/builder/components/FieldCard.jsx:36
-msgid "Duplicate"
-msgstr ""
-
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:28
 msgid "Full"
 msgstr ""
 
-#: src/builder/components/FieldSettings.jsx:43
-#: src/builder/components/LeftSidebar.jsx:19
-msgid "Advanced"
-msgstr ""
-
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:52
 msgid "Field Settings"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:55
 #: src/builder/components/FormSettings.jsx:135
 #: src/builder/components/NotificationsTab.jsx:23
 msgid "Show Welcome Guide"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/checkbox/index.js:1
+#: build/fields/datepicker/index.js:1
+#: build/fields/email/index.js:1
+#: build/fields/label/index.js:1
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/name/index.js:1
+#: build/fields/phone/index.js:1
+#: build/fields/plain/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: build/fields/textarea/index.js:1
+#: build/fields/website/index.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/FieldSettings.jsx:69
 #: src/builder/components/FieldSettings.jsx:392
 #: src/fields/checkbox/edit.js:50
@@ -2152,14 +2629,23 @@ msgstr ""
 msgid "Label"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:83
 msgid "Heading Level"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:99
 msgid "Basic HTML is allowed, e.g. <strong>, <em>, <a>, <br>, <span>, <code>."
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/email/index.js:1
+#: build/fields/name/index.js:1
+#: build/fields/phone/index.js:1
+#: build/fields/plain/index.js:1
+#: build/fields/textarea/index.js:1
+#: build/fields/website/index.js:1
 #: src/builder/components/FieldSettings.jsx:108
 #: src/fields/email/edit.js:29
 #: src/fields/name/edit.js:30
@@ -2170,6 +2656,10 @@ msgstr ""
 msgid "Placeholder"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
 #: src/builder/components/FieldSettings.jsx:116
 #: src/fields/multi-checkbox/edit.js:171
 #: src/fields/radio/edit.js:161
@@ -2177,59 +2667,89 @@ msgstr ""
 msgid "Default Value"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/textarea/index.js:1
 #: src/builder/components/FieldSettings.jsx:124
 #: src/fields/textarea/edit.js:47
 msgid "Rows"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:136
 msgid "Min"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:142
 msgid "Max"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:148
 msgid "Step"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/datepicker/index.js:1
 #: src/builder/components/FieldSettings.jsx:160
 #: src/fields/datepicker/edit.js:36
 msgid "Mode"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/datepicker/index.js:1
 #: src/builder/components/FieldSettings.jsx:166
 #: src/fields/datepicker/edit.js:40
 msgid "Single"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/datepicker/index.js:1
 #: src/builder/components/FieldSettings.jsx:167
 #: src/fields/datepicker/edit.js:44
 msgid "Multiple"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/datepicker/index.js:1
 #: src/builder/components/FieldSettings.jsx:168
 #: src/fields/datepicker/edit.js:48
 msgid "Range"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:171
 msgid "Date Format"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:182
 msgid "Checkbox Label"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:190
 msgid "Use as reply-to address"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:198
 msgid "Use as email subject"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/checkbox/index.js:1
+#: build/fields/datepicker/index.js:1
+#: build/fields/email/index.js:1
+#: build/fields/label/index.js:1
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/name/index.js:1
+#: build/fields/phone/index.js:1
+#: build/fields/plain/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: build/fields/textarea/index.js:1
+#: build/fields/website/index.js:1
 #: src/builder/components/FieldSettings.jsx:216
 #: src/fields/checkbox/edit.js:57
 #: src/fields/datepicker/edit.js:108
@@ -2246,40 +2766,65 @@ msgstr ""
 msgid "Required"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:224
 msgid "Help text"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:232
 msgid "Width"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:248
 msgid "CSS Class"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:255
 msgid "Additional CSS"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:259
 msgid "Use \"selector\" to target this field's wrapper. Example: selector { border-radius: 8px; }"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:265
 msgid "Field ID"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/FieldSettings.jsx:279
 #: src/main/backend/conditional-logic-placeholder.js:88
 msgid "Show or hide this field based on the value of another field."
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/FieldSettings.jsx:286
 #: src/main/backend/conditional-logic-placeholder.js:101
 msgid "Unlock this feature"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/fields/checkbox/index.js:1
+#: build/fields/datepicker/index.js:1
+#: build/fields/email/index.js:1
+#: build/fields/label/index.js:1
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/name/index.js:1
+#: build/fields/phone/index.js:1
+#: build/fields/plain/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: build/fields/submit/index.js:1
+#: build/fields/textarea/index.js:1
+#: build/fields/website/index.js:1
+#: build/form-block/backend/script.js:1
 #: src/builder/components/FieldSettings.jsx:362
 #: src/fields/checkbox/edit.js:26
 #: src/fields/datepicker/edit.js:26
@@ -2298,30 +2843,37 @@ msgstr ""
 msgid "Options"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:364
 msgid "Bulk Edit"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:387
 msgid "Set as default"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:402
 msgid "Remove option"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:410
 msgid "Add option below"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:452
 msgid "Bulk Edit Options"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:457
 msgid "Each line is a new option. Values are generated from labels."
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:461
 msgid ""
 "Option one\n"
@@ -2329,472 +2881,476 @@ msgid ""
 "Option three"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:465
 msgid "Predefined lists:"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FieldSettings.jsx:475
 msgid "Apply"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:20
 #: src/builder/components/FormSettings.jsx:175
 msgid "Default"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:26
 msgid "Minimal"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:32
 msgid "Modern"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:38
 msgid "Bold"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:44
 msgid "Rounded"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:50
 msgid "Flat"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:56
 msgid "Soft"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:62
 msgid "Ink"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:68
 msgid "Outline"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:74
 msgid "Custom Style"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:85
 msgid "Form Style"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:120
 msgid "style"
 msgstr ""
 
-#: src/builder/components/FormSettings.jsx:134
-#: src/builder/components/Topbar.jsx:119
-#: src/main/backend/script.js:457
-msgid "Form Settings"
-msgstr ""
-
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:139
 msgid "Submit Button Text"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:145
 msgid "Submit Button Alignment"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:157
 msgid "Labels Position"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:169
 msgid "Form Layout"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:176
 msgid "Horizontal"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:177
 msgid "Compact"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:186
 msgid "Show required-field asterisk (*)"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:192
 msgid "Enable spam honeypot field"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:198
 msgid "Integrations"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:208
 msgid "Mailchimp"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:209
 msgid "Subscribe users to your audience"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/FormSettings.jsx:218
 msgid "Mailchimp integration"
 msgstr ""
 
-#: src/builder/components/Inspector.jsx:13
-msgid "You can customize the form button colors in the Styling options of the block on the page where the form is embedded."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:14
-msgid "Switch the form theme under Form Settings — pick from styles like Default, Minimal, and Modern to match your site."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:15
-msgid "Set the form to Wide or Full width using the block alignment toolbar on the page where it is embedded."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:16
-msgid "Embed any form anywhere with the shortcode [wpzf_form id=\"123\"] — just use the form ID."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:17
-msgid "Enable the Honeypot option in Form Settings to block spam bots without bothering real visitors."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:18
-msgid "Protect your forms from spam with reCAPTCHA or Cloudflare Turnstile in the plugin settings."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:19
-msgid "Each field has a Custom CSS box — use the \"selector\" keyword to target just that field."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:20
-msgid "Customize the success and failure messages visitors see after submitting in Form Settings."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:21
-msgid "Change where labels sit (above or beside fields) and the form layout under Form Settings."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:22
-msgid "All submissions are saved in WordPress, so you never lose a lead even if an email fails to send."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:23
-msgid "Set who receives notification emails in the Notifications tab."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:24
-msgid "Enable \"Use as reply-to address\" on an Email field so you can reply straight to the person who submitted the form."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:25
-msgid "Speed things up with keyboard shortcuts: press Cmd/Ctrl+S to save, or Delete/Backspace to remove the selected field."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:55
-msgid "Select a field"
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:56
-msgid "Click any field in the form preview to edit its properties here."
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:61
-msgid "Edit Form Settings"
-msgstr ""
-
-#: src/builder/components/Inspector.jsx:69
-msgid "Did you know?"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:9
-msgid "Standard Fields"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:14
-msgid "Choice Fields"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:24
-msgid "Layout"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:37
-#: src/main/backend/script.js:648
-#: src/main/backend/script.js:651
-#: src/main/backend/script.js:1124
-#: src/main/backend/script.js:1127
-msgid "Select"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:38
-#: src/main/backend/script.js:638
-#: src/main/backend/script.js:641
-#: src/main/backend/script.js:1114
-#: src/main/backend/script.js:1117
-msgid "Radio"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:39
-#: src/main/backend/script.js:575
-#: src/main/backend/script.js:578
-#: src/main/backend/script.js:1051
-#: src/main/backend/script.js:1054
-msgid "Multichoice"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:40
-#: src/main/backend/script.js:585
-#: src/main/backend/script.js:588
-#: src/main/backend/script.js:1061
-#: src/main/backend/script.js:1064
-msgid "Checkbox"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:43
-msgid "Paragraph"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:44
-msgid "Divider"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:57
-#: src/fields/plain/edit.js:61
-#: src/main/backend/script.js:734
-#: src/main/backend/script.js:1210
-msgid "Hidden"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:58
-#: src/main/backend/script.js:694
-#: src/main/backend/script.js:698
-#: src/main/backend/script.js:1170
-#: src/main/backend/script.js:1174
-msgid "Upload"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:59
-#: src/main/backend/script.js:714
-#: src/main/backend/script.js:718
-#: src/main/backend/script.js:1190
-#: src/main/backend/script.js:1194
-msgid "Time"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:60
-#: src/main/backend/script.js:724
-#: src/main/backend/script.js:1200
-msgid "GDPR"
-msgstr ""
-
-#: src/builder/components/LeftSidebar.jsx:94
-msgid "Premium Fields"
-msgstr ""
-
-#. translators: %s: field type label
-#: src/builder/components/LeftSidebar.jsx:102
-#, js-format
-msgid "%s (Pro)"
-msgstr ""
-
-#. translators: %s: field type label
-#: src/builder/components/LeftSidebar.jsx:115
-#, js-format
-msgid "%s Field"
-msgstr ""
-
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/NotificationsTab.jsx:13
 #: src/main/backend/script.js:468
 msgid "Email Only"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/NotificationsTab.jsx:14
 msgid "Database Only"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/NotificationsTab.jsx:15
 msgid "Email + Database"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/NotificationsTab.jsx:22
 msgid "Notifications & Confirmation"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/NotificationsTab.jsx:27
 msgid "How to handle submissions"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/NotificationsTab.jsx:38
 msgid "Send notifications to"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/NotificationsTab.jsx:46
 msgid "Email subject"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/NotificationsTab.jsx:55
 msgid "Success message"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/NotificationsTab.jsx:63
 msgid "Failure message"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/NotificationsTab.jsx:79
 #: src/main/backend/script.js:539
 msgid "Customize Notification Email"
 msgstr ""
 
+#: build/builder/script.js:1
+#: build/main/backend/script.js:1
 #: src/builder/components/NotificationsTab.jsx:83
 #: src/main/backend/script.js:550
 msgid "Edit the template for emails sent to you when a new form entry is submitted."
 msgstr ""
 
-#: src/builder/components/ProModal.jsx:9
-msgid "Pro Feature"
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:13
+msgid "You can customize the form button colors in the Styling options of the block on the page where the form is embedded."
 msgstr ""
 
-#: src/builder/components/ProModal.jsx:15
-msgid "The"
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:14
+msgid "Switch the form theme under Form Settings — pick from styles like Default, Minimal, and Modern to match your site."
 msgstr ""
 
-#: src/builder/components/ProModal.jsx:15
-msgid "is available in WPZOOM Forms Pro. Upgrade to unlock it along with more features, advanced integrations, and priority support."
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:15
+msgid "Set the form to Wide or Full width using the block alignment toolbar on the page where it is embedded."
 msgstr ""
 
-#: src/builder/components/ProModal.jsx:16
-msgid "This feature is available in WPZOOM Forms Pro. Upgrade to unlock more features, advanced integrations, and priority support."
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:16
+msgid "Embed any form anywhere with the shortcode [wpzf_form id=\"123\"] — just use the form ID."
 msgstr ""
 
-#: src/builder/components/ProModal.jsx:24
-msgid "Upgrade to Pro"
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:17
+msgid "Enable the Honeypot option in Form Settings to block spam bots without bothering real visitors."
 msgstr ""
 
-#: src/builder/components/ProModal.jsx:27
-msgid "Maybe Later"
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:18
+msgid "Protect your forms from spam with reCAPTCHA or Cloudflare Turnstile in the plugin settings."
 msgstr ""
 
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:19
+msgid "Each field has a Custom CSS box — use the \"selector\" keyword to target just that field."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:20
+msgid "Customize the success and failure messages visitors see after submitting in Form Settings."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:21
+msgid "Change where labels sit (above or beside fields) and the form layout under Form Settings."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:22
+msgid "All submissions are saved in WordPress, so you never lose a lead even if an email fails to send."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:23
+msgid "Set who receives notification emails in the Notifications tab."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:24
+msgid "Enable \"Use as reply-to address\" on an Email field so you can reply straight to the person who submitted the form."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:25
+msgid "Speed things up with keyboard shortcuts: press Cmd/Ctrl+S to save, or Delete/Backspace to remove the selected field."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:55
+msgid "Select a field"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:56
+msgid "Click any field in the form preview to edit its properties here."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:61
+msgid "Edit Form Settings"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/Inspector.jsx:69
+msgid "Did you know?"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/EmbedModal.jsx:32
+msgid "Embed your form"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/EmbedModal.jsx:36
+msgid "Paste this shortcode into any post or page to display the form:"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/EmbedModal.jsx:44
+msgid "Copied!"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/EmbedModal.jsx:44
+msgid "Copy"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/EmbedModal.jsx:47
+msgid "You can also insert the form via the WPZOOM Forms block in the Gutenberg editor."
+msgstr ""
+
+#: build/builder/script.js:1
 #: src/builder/components/TemplatePicker.jsx:8
 msgid "Blank Form"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/TemplatePicker.jsx:9
 msgid "Start from scratch with an empty canvas."
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:37
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:38
 msgid "Could not load templates"
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:57
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:58
 msgid "Could not create form"
 msgstr ""
 
+#: build/builder/script.js:1
+#: src/builder/App.jsx:190
 #: src/builder/components/TemplatePicker.jsx:68
+msgid "Loading…"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:69
 msgid "Creating your form…"
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:80
-#: src/builder/components/Topbar.jsx:43
-msgid "Back to forms"
-msgstr ""
-
-#: src/builder/components/TemplatePicker.jsx:84
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:94
 msgid "Choose a template"
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:85
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:95
 msgid "Pick a template to preview it, then click \"Use This Template\" to start building."
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:127
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:120
+msgid "Search templates…"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:123
+msgid "Search templates"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:130
+msgid "Clear search"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:139
+msgid "No templates match your search."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:167
 msgid "Explore our complete collection of professional form templates."
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:147
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:193
 msgid "Use This Template"
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:147
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:193
 msgid "Start Blank"
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:171
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:175
+msgid "No templates match your search. Try a different keyword."
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:219
 msgid "This template plus dozens more are unlocked in WPZOOM Forms PRO — along with AI form generation, conditional logic, file uploads, Mailchimp integration and more."
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:172
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:220
 msgid "This template is available in WPZOOM Forms PRO."
 msgstr ""
 
-#: src/builder/components/TemplatePicker.jsx:187
+#: build/builder/script.js:1
+#: src/builder/components/TemplatePicker.jsx:235
 msgid "A blank canvas. Drag in any field from the palette once you start."
 msgstr ""
 
-#: src/builder/components/Topbar.jsx:63
-msgid "Form title"
-msgstr ""
-
-#: src/builder/components/Topbar.jsx:85
-msgid "Rename form"
-msgstr ""
-
-#: src/builder/components/Topbar.jsx:88
-msgid "Untitled form"
-msgstr ""
-
-#: src/builder/components/Topbar.jsx:99
-msgid "Embed"
-msgstr ""
-
-#: src/builder/components/Topbar.jsx:108
-#: src/builder/components/Topbar.jsx:112
-msgid "Notifications"
-msgstr ""
-
-#: src/builder/components/Topbar.jsx:135
-msgid "Saving…"
-msgstr ""
-
-#: src/builder/components/Topbar.jsx:135
-#: src/main/backend/script.js:824
-msgid "Save"
-msgstr ""
-
+#: build/builder/script.js:1
 #: src/builder/components/WelcomeGuide.jsx:42
 msgid "Welcome to the Form Builder"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/WelcomeGuide.jsx:45
 msgid "Create powerful forms in a focused, full-screen environment designed specifically around the way you build forms."
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/WelcomeGuide.jsx:57
 msgid "Drag, Drop & Reorder"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/WelcomeGuide.jsx:60
 msgid "Pull any field from the left panel onto the canvas. Drag to reorder, click to configure, or duplicate any field in one click."
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/WelcomeGuide.jsx:72
 msgid "Configure Your Form"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/WelcomeGuide.jsx:75
 msgid "Use the Settings panel to change the submit button text, customize form layouts, adjust styles... and more."
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/WelcomeGuide.jsx:88
 msgid "Embed Your Form Anywhere"
 msgstr ""
 
+#: build/builder/script.js:1
 #: src/builder/components/WelcomeGuide.jsx:91
 msgid "Copy the shortcode and paste it into any page, post, or page builder. Your form is live instantly, wherever you need it."
 msgstr ""
 
+#: build/builder/script.js:1
+#: src/builder/App.jsx:41
+msgid "Form saved"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/App.jsx:130
+msgid "Could not load form"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/App.jsx:145
+msgid "Could not save"
+msgstr ""
+
+#: build/builder/script.js:1
+#: src/builder/App.jsx:196
+msgid "Could not load form."
+msgstr ""
+
+#: build/fields/checkbox/index.js:1
+#: build/fields/datepicker/index.js:1
+#: build/fields/email/index.js:1
+#: build/fields/label/index.js:1
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/name/index.js:1
+#: build/fields/phone/index.js:1
+#: build/fields/plain/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: build/fields/textarea/index.js:1
+#: build/fields/website/index.js:1
 #: src/fields/checkbox/deprecated.js:92
 #: src/fields/checkbox/edit.js:85
 #: src/fields/checkbox/save.js:29
@@ -2825,15 +3381,29 @@ msgstr ""
 msgid "*"
 msgstr ""
 
+#: build/fields/checkbox/index.js:1
+#: build/fields/multi-checkbox/index.js:1
 #: src/fields/checkbox/edit.js:30
 #: src/fields/multi-checkbox/edit.js:72
 msgid "e.g. My Checkbox Field"
 msgstr ""
 
+#: build/fields/checkbox/index.js:1
 #: src/fields/checkbox/edit.js:36
 msgid "Checked By Default"
 msgstr ""
 
+#: build/fields/checkbox/index.js:1
+#: build/fields/datepicker/index.js:1
+#: build/fields/email/index.js:1
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/name/index.js:1
+#: build/fields/phone/index.js:1
+#: build/fields/plain/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: build/fields/textarea/index.js:1
+#: build/fields/website/index.js:1
 #: src/fields/checkbox/edit.js:43
 #: src/fields/datepicker/edit.js:94
 #: src/fields/email/edit.js:36
@@ -2848,60 +3418,96 @@ msgstr ""
 msgid "Show Label"
 msgstr ""
 
+#: build/fields/datepicker/index.js:1
+#: build/fields/plain/index.js:1
 #: src/fields/datepicker/edit.js:30
 #: src/fields/plain/edit.js:30
 msgid "e.g. My Text Field"
 msgstr ""
 
+#: build/fields/datepicker/index.js:1
 #: src/fields/datepicker/edit.js:57
 msgid "Format"
 msgstr ""
 
+#: build/fields/datepicker/index.js:1
 #: src/fields/datepicker/edit.js:61
 msgid "Y-m-d"
 msgstr ""
 
+#: build/fields/datepicker/index.js:1
 #: src/fields/datepicker/edit.js:65
 msgid "F j, Y"
 msgstr ""
 
+#: build/fields/datepicker/index.js:1
 #: src/fields/datepicker/edit.js:69
 msgid "m/d/Y"
 msgstr ""
 
+#: build/fields/datepicker/index.js:1
 #: src/fields/datepicker/edit.js:73
 msgid "d/m/Y"
 msgstr ""
 
+#: build/fields/datepicker/index.js:1
 #: src/fields/datepicker/edit.js:77
 msgid "Custom"
 msgstr ""
 
+#: build/fields/datepicker/index.js:1
 #: src/fields/datepicker/edit.js:86
 msgid "Custom Format"
 msgstr ""
 
+#: build/fields/email/index.js:1
+#: build/fields/phone/index.js:1
 #: src/fields/email/edit.js:23
 #: src/fields/phone/edit.js:30
 msgid "e.g. My Email Field"
 msgstr ""
 
+#: build/fields/email/index.js:1
 #: src/fields/email/edit.js:57
 msgid "Is Reply-To Address"
 msgstr ""
 
+#: build/fields/email/index.js:1
 #: src/fields/email/edit.js:58
 msgid "Whether this email field should be used as the reply-to address in the form (useful for contact forms)."
 msgstr ""
 
+#: build/fields/label/index.js:1
 #: src/fields/label/edit.js:41
 msgid "For Input"
 msgstr ""
 
+#: build/fields/label/index.js:1
 #: src/fields/label/edit.js:46
 msgid "No inputs found..."
 msgstr ""
 
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: src/fields/multi-checkbox/edit.js:79
+#: src/fields/radio/edit.js:79
+#: src/fields/select/edit.js:148
+msgid "Items"
+msgstr ""
+
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: src/fields/multi-checkbox/edit.js:83
+#: src/fields/radio/edit.js:83
+#: src/fields/select/edit.js:151
+msgid "Add Item"
+msgstr ""
+
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
 #: src/fields/multi-checkbox/edit.js:21
 #: src/fields/radio/edit.js:20
 #: src/fields/select/edit.js:83
@@ -2909,18 +3515,10 @@ msgstr ""
 msgid "Item #%s"
 msgstr ""
 
-#: src/fields/multi-checkbox/edit.js:79
-#: src/fields/radio/edit.js:79
-#: src/fields/select/edit.js:148
-msgid "Items"
-msgstr ""
-
-#: src/fields/multi-checkbox/edit.js:83
-#: src/fields/radio/edit.js:83
-#: src/fields/select/edit.js:151
-msgid "Add Item"
-msgstr ""
-
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
+#: build/main/backend/script.js:1
 #: src/fields/multi-checkbox/edit.js:103
 #: src/fields/radio/edit.js:103
 #: src/fields/select/edit.js:50
@@ -2928,6 +3526,9 @@ msgstr ""
 msgid "Delete Item"
 msgstr ""
 
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
 #: src/fields/multi-checkbox/edit.js:117
 #: src/fields/multi-checkbox/edit.js:122
 #: src/fields/multi-checkbox/edit.js:127
@@ -2940,292 +3541,378 @@ msgstr ""
 msgid "Add Bulk Options"
 msgstr ""
 
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
 #: src/fields/multi-checkbox/edit.js:135
 #: src/fields/radio/edit.js:135
 #: src/fields/select/edit.js:189
 msgid "Bulk Options"
 msgstr ""
 
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
 #: src/fields/multi-checkbox/edit.js:136
 #: src/fields/radio/edit.js:136
 #: src/fields/select/edit.js:190
 msgid "Each line break is a new option."
 msgstr ""
 
+#: build/fields/multi-checkbox/index.js:1
+#: build/fields/radio/index.js:1
+#: build/fields/select/index.js:1
 #: src/fields/multi-checkbox/edit.js:162
 #: src/fields/radio/edit.js:152
 #: src/fields/select/edit.js:214
 msgid "Bulk Add"
 msgstr ""
 
+#: build/fields/name/index.js:1
 #: src/fields/name/edit.js:23
 msgid "e.g. My Name Field"
 msgstr ""
 
+#: build/fields/plain/index.js:1
 #: src/fields/plain/edit.js:57
 msgid "URL"
 msgstr ""
 
+#: build/fields/plain/index.js:1
 #: src/fields/plain/edit.js:104
 msgid "Is Subject"
 msgstr ""
 
+#: build/fields/plain/index.js:1
 #: src/fields/plain/edit.js:105
 msgid "Whether this text field should be used as the subject field in the form (useful for contact forms)."
 msgstr ""
 
+#: build/fields/radio/index.js:1
 #: src/fields/radio/edit.js:71
 msgid "e.g. My Radio Field"
 msgstr ""
 
+#: build/fields/select/index.js:1
+#: build/main/backend/script.js:1
 #: src/fields/select/edit.js:30
 #: src/main/backend/script.js:828
 msgid "Re-arrange Item"
 msgstr ""
 
+#: build/fields/select/index.js:1
 #: src/fields/select/edit.js:140
 msgid "e.g. My Dropdown Select Field"
 msgstr ""
 
+#: build/fields/select/index.js:1
 #: src/fields/select/edit.js:202
 msgid "Predefined Lists"
 msgstr ""
 
+#: build/fields/select/index.js:1
 #: src/fields/select/edit.js:251
 msgid "Allow Multiple Selections"
 msgstr ""
 
+#: build/fields/textarea/index.js:1
 #: src/fields/textarea/edit.js:30
 msgid "e.g. My Textarea Field"
 msgstr ""
 
+#: build/fields/textarea/index.js:1
 #: src/fields/textarea/edit.js:37
 msgid "Columns"
 msgstr ""
 
+#: build/fields/website/index.js:1
 #: src/fields/website/edit.js:30
 msgid "e.g. My Website Field"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
+#: src/form-block/backend/controls/fields.js:27
+msgid "Label Color"
+msgstr ""
+
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:27
 #: src/form-block/backend/controls/fields.js:34
 msgid "Border Color"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:89
 #: src/form-block/backend/controls/fields.js:97
 msgid "Border"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:95
 #: src/form-block/backend/controls/fields.js:103
 msgid "Border Width"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:103
 #: src/form-block/backend/controls/fields.js:111
 msgid "Border Style"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:112
 #: src/form-block/backend/controls/fields.js:120
 msgid "Solid"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:117
 #: src/form-block/backend/controls/fields.js:125
 msgid "Dashed"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/controls/button.js:122
 #: src/form-block/backend/controls/fields.js:130
 msgid "Dotted"
 msgstr ""
 
-#: src/form-block/backend/controls/fields.js:27
-msgid "Label Color"
-msgstr ""
-
-#: src/form-block/backend/edit.js:64
-msgid "No forms exist..."
-msgstr ""
-
-#: src/form-block/backend/edit.js:64
-msgid "Select a form..."
-msgstr ""
-
-#: src/form-block/backend/edit.js:80
-msgid "Edit form"
-msgstr ""
-
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/script.js:32
 msgid "A contact form block for accepting submissions from users."
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/script.js:34
 msgid "contact"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/script.js:35
 msgid "form"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
 #: src/form-block/backend/script.js:36
 msgid "survey"
 msgstr ""
 
+#: build/form-block/backend/script.js:1
+#: src/form-block/backend/edit.js:64
+msgid "No forms exist..."
+msgstr ""
+
+#: build/form-block/backend/script.js:1
+#: src/form-block/backend/edit.js:64
+msgid "Select a form..."
+msgstr ""
+
+#: build/form-block/backend/script.js:1
+#: src/form-block/backend/edit.js:80
+msgid "Edit form"
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:45
+msgid "WPZOOM Forms Welcome Guide"
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:58
+msgid "Welcome to WPZOOM Forms"
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:60
+msgid "Easily build custom forms in WordPress using the intuitive block editor — no coding needed."
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:71
+msgid "Drag & Drop Fields"
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:73
+msgid "Edit your form visually. Add, remove, or rearrange fields directly in the editor with a simple drag-and-drop interface."
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:84
+msgid "Embed Forms Anywhere."
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:86
+msgid "Insert your forms using a block or shortcode, on pages, posts, or inside page builders."
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:97
+msgid "Customize Settings."
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/welcome.js:99
+msgid "Fine-tune each form and field from the sidebar to match your style and needs."
+msgstr ""
+
+#: build/main/backend/script.js:1
 #: src/main/backend/conditional-logic-placeholder.js:68
 msgid "Pro"
 msgstr ""
 
+#: build/main/backend/script.js:1
+#: src/main/backend/script.js:113
+msgid "This field is available in the PRO version"
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/script.js:159
+msgid "Field added to your Contact Form. Select a form field first to insert right after it."
+msgstr ""
+
+#: build/main/backend/script.js:1
+#: src/main/backend/script.js:133
+#: src/main/backend/script.js:269
+msgid "Could not find a Contact Form block to insert this field."
+msgstr ""
+
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:101
 #: src/main/backend/script.js:765
 #: src/main/backend/script.js:1241
 msgid "This field can only be used once per form"
 msgstr ""
 
-#: src/main/backend/script.js:113
-msgid "This field is available in the PRO version"
-msgstr ""
-
-#: src/main/backend/script.js:133
-#: src/main/backend/script.js:269
-msgid "Could not find a Contact Form block to insert this field."
-msgstr ""
-
-#: src/main/backend/script.js:159
-msgid "Field added to your Contact Form. Select a form field first to insert right after it."
-msgstr ""
-
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:327
 msgid "Field added to your Contact Form. Drop over the form to place it more precisely."
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:460
 msgid "Form Method"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:464
 msgid "Save to Database Only"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:472
 msgid "Save to Database & Email"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:478
 msgid "Choose how form submissions are handled."
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:483
 msgid "Send To"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:485
 msgid "someone@somedomain.com"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:487
 msgid "Email address where submissions will be sent."
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:492
 msgid "Email Subject"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:499
 msgid "Your form already includes a field that is marked as the Subject. Uncheck its \"Is Subject\" option if you want to set a custom subject here."
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:508
 msgid "This message is shown when the form is submitted successfully."
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:513
 msgid "Failure Message"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:517
 msgid "This message is shown if the form fails to submit."
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:558
 #: src/main/backend/script.js:1045
 msgid "Form Fields"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:569
 #: src/main/backend/script.js:1263
 msgid "Click or drag a field to add it to your form."
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:728
 #: src/main/backend/script.js:1204
 msgid "I consent to having this website store my submitted information so they can respond to my inquiry."
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:785
 msgid "Form Shortcode"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:805
 msgid "Copy shortcode"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:868
 msgid "Add a simple contact form"
 msgstr ""
 
+#: build/main/backend/script.js:1
 #: src/main/backend/script.js:1399
 msgid "Fields marked with <strong class=\"has-accent-color has-text-color\">*</strong> are required."
 msgstr ""
 
-#: src/main/backend/welcome.js:45
-msgid "WPZOOM Forms Welcome Guide"
-msgstr ""
-
-#: src/main/backend/welcome.js:58
-msgid "Welcome to WPZOOM Forms"
-msgstr ""
-
-#: src/main/backend/welcome.js:60
-msgid "Easily build custom forms in WordPress using the intuitive block editor — no coding needed."
-msgstr ""
-
-#: src/main/backend/welcome.js:71
-msgid "Drag & Drop Fields"
-msgstr ""
-
-#: src/main/backend/welcome.js:73
-msgid "Edit your form visually. Add, remove, or rearrange fields directly in the editor with a simple drag-and-drop interface."
-msgstr ""
-
-#: src/main/backend/welcome.js:84
-msgid "Embed Forms Anywhere."
-msgstr ""
-
-#: src/main/backend/welcome.js:86
-msgid "Insert your forms using a block or shortcode, on pages, posts, or inside page builders."
-msgstr ""
-
-#: src/main/backend/welcome.js:97
-msgid "Customize Settings."
-msgstr ""
-
-#: src/main/backend/welcome.js:99
-msgid "Fine-tune each form and field from the sidebar to match your style and needs."
-msgstr ""
-
+#: build/fields/checkbox/block.json
 #: src/fields/checkbox/block.json
 msgctxt "block title"
 msgid "Checkbox"
 msgstr ""
 
+#: build/fields/checkbox/block.json
 #: src/fields/checkbox/block.json
 msgctxt "block description"
 msgid "A checkbox input field."
 msgstr ""
 
+#: build/fields/checkbox/block.json
+#: build/fields/datepicker/block.json
+#: build/fields/email/block.json
+#: build/fields/label/block.json
+#: build/fields/multi-checkbox/block.json
+#: build/fields/name/block.json
+#: build/fields/phone/block.json
+#: build/fields/plain/block.json
+#: build/fields/radio/block.json
+#: build/fields/select/block.json
+#: build/fields/submit/block.json
+#: build/fields/textarea/block.json
+#: build/fields/website/block.json
 #: src/fields/checkbox/block.json
 #: src/fields/datepicker/block.json
 #: src/fields/email/block.json
@@ -3243,6 +3930,19 @@ msgctxt "block keyword"
 msgid "wpzoom"
 msgstr ""
 
+#: build/fields/checkbox/block.json
+#: build/fields/datepicker/block.json
+#: build/fields/email/block.json
+#: build/fields/label/block.json
+#: build/fields/multi-checkbox/block.json
+#: build/fields/name/block.json
+#: build/fields/phone/block.json
+#: build/fields/plain/block.json
+#: build/fields/radio/block.json
+#: build/fields/select/block.json
+#: build/fields/submit/block.json
+#: build/fields/textarea/block.json
+#: build/fields/website/block.json
 #: src/fields/checkbox/block.json
 #: src/fields/datepicker/block.json
 #: src/fields/email/block.json
@@ -3260,6 +3960,19 @@ msgctxt "block keyword"
 msgid "form"
 msgstr ""
 
+#: build/fields/checkbox/block.json
+#: build/fields/datepicker/block.json
+#: build/fields/email/block.json
+#: build/fields/label/block.json
+#: build/fields/multi-checkbox/block.json
+#: build/fields/name/block.json
+#: build/fields/phone/block.json
+#: build/fields/plain/block.json
+#: build/fields/radio/block.json
+#: build/fields/select/block.json
+#: build/fields/submit/block.json
+#: build/fields/textarea/block.json
+#: build/fields/website/block.json
 #: src/fields/checkbox/block.json
 #: src/fields/datepicker/block.json
 #: src/fields/email/block.json
@@ -3277,12 +3990,27 @@ msgctxt "block keyword"
 msgid "input"
 msgstr ""
 
+#: build/fields/checkbox/block.json
+#: build/fields/multi-checkbox/block.json
 #: src/fields/checkbox/block.json
 #: src/fields/multi-checkbox/block.json
 msgctxt "block keyword"
 msgid "checkbox"
 msgstr ""
 
+#: build/fields/checkbox/block.json
+#: build/fields/datepicker/block.json
+#: build/fields/email/block.json
+#: build/fields/label/block.json
+#: build/fields/multi-checkbox/block.json
+#: build/fields/name/block.json
+#: build/fields/phone/block.json
+#: build/fields/plain/block.json
+#: build/fields/radio/block.json
+#: build/fields/select/block.json
+#: build/fields/submit/block.json
+#: build/fields/textarea/block.json
+#: build/fields/website/block.json
 #: src/fields/checkbox/block.json
 #: src/fields/datepicker/block.json
 #: src/fields/email/block.json
@@ -3300,6 +4028,19 @@ msgctxt "block style label"
 msgid "Modern"
 msgstr ""
 
+#: build/fields/checkbox/block.json
+#: build/fields/datepicker/block.json
+#: build/fields/email/block.json
+#: build/fields/label/block.json
+#: build/fields/multi-checkbox/block.json
+#: build/fields/name/block.json
+#: build/fields/phone/block.json
+#: build/fields/plain/block.json
+#: build/fields/radio/block.json
+#: build/fields/select/block.json
+#: build/fields/submit/block.json
+#: build/fields/textarea/block.json
+#: build/fields/website/block.json
 #: src/fields/checkbox/block.json
 #: src/fields/datepicker/block.json
 #: src/fields/email/block.json
@@ -3317,22 +4058,32 @@ msgctxt "block style label"
 msgid "Classic"
 msgstr ""
 
+#: build/fields/datepicker/block.json
 #: src/fields/datepicker/block.json
 msgctxt "block title"
 msgid "Date"
 msgstr ""
 
+#: build/fields/datepicker/block.json
 #: src/fields/datepicker/block.json
 msgctxt "block description"
 msgid "Allow users to enter a date"
 msgstr ""
 
+#: build/fields/datepicker/block.json
+#: build/fields/plain/block.json
 #: src/fields/datepicker/block.json
 #: src/fields/plain/block.json
 msgctxt "block keyword"
 msgid "plain"
 msgstr ""
 
+#: build/fields/datepicker/block.json
+#: build/fields/email/block.json
+#: build/fields/name/block.json
+#: build/fields/phone/block.json
+#: build/fields/plain/block.json
+#: build/fields/website/block.json
 #: src/fields/datepicker/block.json
 #: src/fields/email/block.json
 #: src/fields/name/block.json
@@ -3343,166 +4094,199 @@ msgctxt "block keyword"
 msgid "text"
 msgstr ""
 
+#: build/fields/datepicker/block.json
 #: src/fields/datepicker/block.json
 msgctxt "block keyword"
 msgid "date"
 msgstr ""
 
+#: build/fields/datepicker/block.json
 #: src/fields/datepicker/block.json
 msgctxt "block keyword"
 msgid "picker"
 msgstr ""
 
+#: build/fields/email/block.json
 #: src/fields/email/block.json
 msgctxt "block title"
 msgid "Email"
 msgstr ""
 
+#: build/fields/email/block.json
 #: src/fields/email/block.json
 msgctxt "block description"
 msgid "A text input field for inputting an email address."
 msgstr ""
 
+#: build/fields/email/block.json
 #: src/fields/email/block.json
 msgctxt "block keyword"
 msgid "email"
 msgstr ""
 
+#: build/fields/label/block.json
 #: src/fields/label/block.json
 msgctxt "block title"
 msgid "Label"
 msgstr ""
 
+#: build/fields/label/block.json
 #: src/fields/label/block.json
 msgctxt "block description"
 msgid "A label which is linked to an input field."
 msgstr ""
 
+#: build/fields/label/block.json
 #: src/fields/label/block.json
 msgctxt "block keyword"
 msgid "label"
 msgstr ""
 
+#: build/fields/multi-checkbox/block.json
 #: src/fields/multi-checkbox/block.json
 msgctxt "block title"
 msgid "Multi Checkbox"
 msgstr ""
 
+#: build/fields/multi-checkbox/block.json
 #: src/fields/multi-checkbox/block.json
 msgctxt "block description"
 msgid "A multi checkbox input field."
 msgstr ""
 
+#: build/fields/name/block.json
 #: src/fields/name/block.json
 msgctxt "block title"
 msgid "Name"
 msgstr ""
 
+#: build/fields/name/block.json
 #: src/fields/name/block.json
 msgctxt "block description"
 msgid "A text input field for inputting names of people."
 msgstr ""
 
+#: build/fields/name/block.json
 #: src/fields/name/block.json
 msgctxt "block keyword"
 msgid "name"
 msgstr ""
 
+#: build/fields/phone/block.json
 #: src/fields/phone/block.json
 msgctxt "block title"
 msgid "Phone"
 msgstr ""
 
+#: build/fields/phone/block.json
 #: src/fields/phone/block.json
 msgctxt "block description"
 msgid "A text input field for inputting a phone number."
 msgstr ""
 
+#: build/fields/phone/block.json
 #: src/fields/phone/block.json
 msgctxt "block keyword"
 msgid "phone"
 msgstr ""
 
+#: build/fields/plain/block.json
 #: src/fields/plain/block.json
 msgctxt "block title"
 msgid "Text Field"
 msgstr ""
 
+#: build/fields/plain/block.json
 #: src/fields/plain/block.json
 msgctxt "block description"
 msgid "A text input field for inputting plain text."
 msgstr ""
 
+#: build/fields/radio/block.json
 #: src/fields/radio/block.json
 msgctxt "block title"
 msgid "Radio"
 msgstr ""
 
+#: build/fields/radio/block.json
 #: src/fields/radio/block.json
 msgctxt "block description"
 msgid "A radio input field."
 msgstr ""
 
+#: build/fields/radio/block.json
 #: src/fields/radio/block.json
 msgctxt "block keyword"
 msgid "radio"
 msgstr ""
 
+#: build/fields/select/block.json
 #: src/fields/select/block.json
 msgctxt "block title"
 msgid "Select"
 msgstr ""
 
+#: build/fields/select/block.json
 #: src/fields/select/block.json
 msgctxt "block description"
 msgid "A select dropdown input field."
 msgstr ""
 
+#: build/fields/select/block.json
 #: src/fields/select/block.json
 msgctxt "block keyword"
 msgid "select"
 msgstr ""
 
+#: build/fields/submit/block.json
 #: src/fields/submit/block.json
 msgctxt "block title"
 msgid "Submit"
 msgstr ""
 
+#: build/fields/submit/block.json
 #: src/fields/submit/block.json
 msgctxt "block description"
 msgid "A submit button input field."
 msgstr ""
 
+#: build/fields/submit/block.json
 #: src/fields/submit/block.json
 msgctxt "block keyword"
 msgid "submit"
 msgstr ""
 
+#: build/fields/textarea/block.json
 #: src/fields/textarea/block.json
 msgctxt "block title"
 msgid "Textarea"
 msgstr ""
 
+#: build/fields/textarea/block.json
 #: src/fields/textarea/block.json
 msgctxt "block description"
 msgid "A textarea input field."
 msgstr ""
 
+#: build/fields/textarea/block.json
 #: src/fields/textarea/block.json
 msgctxt "block keyword"
 msgid "textarea"
 msgstr ""
 
+#: build/fields/website/block.json
 #: src/fields/website/block.json
 msgctxt "block title"
 msgid "Website"
 msgstr ""
 
+#: build/fields/website/block.json
 #: src/fields/website/block.json
 msgctxt "block description"
 msgid "A text input field for inputting an website URL."
 msgstr ""
 
+#: build/fields/website/block.json
 #: src/fields/website/block.json
 msgctxt "block keyword"
 msgid "website"

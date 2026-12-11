@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - WPForms &#8211; AI Form Builder for WordPress &#8211; Contact Forms, Payment Forms, Survey Form, Quiz &amp; More - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-03 00:18:43+0000\n"
+"PO-Revision-Date: 2026-12-10 22:10:17+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -487,6 +487,14 @@ msgstr "Überprüfe deine Formulare:"
 msgid "Possible card testing detected"
 msgstr "Möglicher Kartentest erkannt"
 
+#: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:49
+msgid "Recommended action:"
+msgstr "Empfohlene Maßnahme:"
+
+#: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:50
+msgid "Enable the \"Minimum Price\" option on any Payment Single Item fields used in your forms to make low-amount card testing unprofitable for attackers."
+msgstr "Aktiviere die Option „Mindestpreis“ in allen Feldern für Einzelzahlungen, die in deinen Formularen verwendet werden, damit sich Kartentests mit geringen Beträgen für Angreifer nicht lohnen."
+
 #: templates/integrations/stripe/emails/stripe-card-testing-alert-body-plain.php:21
 #: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:36
 msgid "WPForms has detected an unusual number of low-amount Stripe payment attempts on your site within a short period of time. This pattern is often associated with card testing — automated probing of stolen card numbers using low-value charges to avoid detection."
@@ -498,14 +506,6 @@ msgstr "WPForms hat auf deiner Website innerhalb kurzer Zeit eine ungewöhnlich 
 #: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:42
 msgid "As a precaution, WPForms has temporarily blocked all Stripe payments with an amount at or below %1$s for the next %2$s. Payments above this threshold continue to process normally. The block will lift automatically."
 msgstr "Als Vorsichtsmaßnahme hat WPForms vorübergehend alle Stripe-Zahlungen mit einem Betrag von %1$s oder weniger für die nächsten %2$s gesperrt. Zahlungen, die diesen Schwellenwert überschreiten, werden weiterhin wie gewohnt abgewickelt. Die Sperre wird automatisch aufgehoben."
-
-#: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:49
-msgid "Recommended action:"
-msgstr "Empfohlene Maßnahme:"
-
-#: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:50
-msgid "Enable the \"Minimum Price\" option on any Payment Single Item fields used in your forms to make low-amount card testing unprofitable for attackers."
-msgstr "Aktiviere die Option „Mindestpreis“ in allen Feldern für Einzelzahlungen, die in deinen Formularen verwendet werden, damit sich Kartentests mit geringen Beträgen für Angreifer nicht lohnen."
 
 #: templates/integrations/stripe/emails/stripe-card-testing-alert-body.php:59
 msgid "Affected forms"
@@ -1117,56 +1117,52 @@ msgstr "Eine Seite suchen"
 msgid "Sorry, this SVG file could not be sanitized, so it was not uploaded."
 msgstr "Tut mir leid, diese SVG-Datei konnte nicht bereinigt werden und wurde daher nicht hochgeladen."
 
-#: src/Integrations/Abilities/Abilities.php:602
-msgid "Form write abilities are disabled."
-msgstr "Die Schreibfunktionen für Formulare sind deaktiviert."
-
-#: src/Integrations/Abilities/Abilities.php:736
+#: src/Integrations/Abilities/Abilities.php:747
 msgid "Describe Editing Schema"
 msgstr "Beschreibe das Bearbeitungsschema"
 
-#: src/Integrations/Abilities/Abilities.php:737
+#: src/Integrations/Abilities/Abilities.php:748
 msgid "Describe which field types, field properties and form settings can be created or edited."
 msgstr "Beschreibe, welche Feldtypen, Feldeigenschaften und Formulareinstellungen erstellt oder bearbeitet werden können."
 
-#: src/Integrations/Abilities/Abilities.php:781
+#: src/Integrations/Abilities/Abilities.php:792
 msgid "Create a new WPForms form with an optional set of fields and settings."
 msgstr "Erstelle ein neues WPForms-Formular mit optionalen Feldern und Einstellungen."
 
-#: src/Integrations/Abilities/Abilities.php:790
+#: src/Integrations/Abilities/Abilities.php:801
 #: src/Integrations/Abilities/SettingsRegistry.php:24
 msgid "The form title."
 msgstr "Der Titel des Formulars."
 
-#: src/Integrations/Abilities/Abilities.php:794
+#: src/Integrations/Abilities/Abilities.php:805
 msgid "Optional initial fields."
 msgstr "Optionale Anfangsfelder."
 
-#: src/Integrations/Abilities/Abilities.php:799
+#: src/Integrations/Abilities/Abilities.php:810
 msgid "Optional initial settings."
 msgstr "Optionale Anfangseinstellungen."
 
-#: src/Integrations/Abilities/Abilities.php:830
+#: src/Integrations/Abilities/Abilities.php:841
 msgid "Update Form Settings"
 msgstr "Formulareinstellungen aktualisieren"
 
-#: src/Integrations/Abilities/Abilities.php:831
+#: src/Integrations/Abilities/Abilities.php:842
 msgid "Update safe form settings (title, description, submit button text)."
 msgstr "Aktualisiere die Sicherheitseinstellungen des Formulars (Titel, Beschreibung, Text des Buttons „Senden“)."
 
-#: src/Integrations/Abilities/Abilities.php:877
+#: src/Integrations/Abilities/Abilities.php:888
 msgid "Add Field"
 msgstr "Feld hinzufügen"
 
-#: src/Integrations/Abilities/Abilities.php:878
+#: src/Integrations/Abilities/Abilities.php:889
 msgid "Add a new field to a form. Call describe-editing-schema for supported types and properties."
 msgstr "Füge einem Formular ein neues Feld hinzu. Rufe „describe-editing-schema“ auf, um die unterstützten Typen und Eigenschaften anzuzeigen."
 
-#: src/Integrations/Abilities/Abilities.php:929
+#: src/Integrations/Abilities/Abilities.php:940
 msgid "Update Field"
 msgstr "Feld aktualisieren"
 
-#: src/Integrations/Abilities/Abilities.php:930
+#: src/Integrations/Abilities/Abilities.php:941
 msgid "Update properties of an existing field. Call describe-editing-schema for supported properties."
 msgstr "Eigenschaften eines bestehenden Feldes aktualisieren. Rufe „describe-editing-schema“ auf, um die unterstützten Eigenschaften anzuzeigen."
 
@@ -1209,7 +1205,7 @@ msgstr "Die Beschriftung des „Senden“-Buttons."
 msgid "Saved"
 msgstr "Gespeichert"
 
-#: src/Integrations/AiMcp/AiMcp.php:293
+#: src/Integrations/AiMcp/AiMcp.php:310
 msgid "You do not have permission to change this setting."
 msgstr "Du hast keine Berechtigung, diese Einstellung zu ändern."
 
@@ -1298,6 +1294,7 @@ msgstr "Zu WPVibe gehen"
 msgid "Set Up WPVibe"
 msgstr "WPVibe einrichten"
 
+#: src/Integrations/Abilities/Abilities.php:608
 #: templates/admin/tools/ai-mcp.php:167
 msgid "Enable MCP Write Access"
 msgstr "MCP-Schreibzugriff aktivieren"
@@ -2910,7 +2907,7 @@ msgid "You do not have permission to view this form."
 msgstr "Du hast keine Berechtigung, dieses Formular anzuzeigen."
 
 #: src/Integrations/Abilities/Abilities.php:372
-#: src/Integrations/Abilities/Abilities.php:680
+#: src/Integrations/Abilities/Abilities.php:691
 msgid "Invalid form ID."
 msgstr "Ungültige Formular-ID."
 
@@ -9877,7 +9874,7 @@ msgid "Remove from Favorites"
 msgstr "Aus Favoriten entfernen"
 
 #: src/Admin/Forms/UserTemplates.php:333 src/Admin/Traits/FormTemplates.php:499
-#: src/Integrations/Abilities/Abilities.php:780
+#: src/Integrations/Abilities/Abilities.php:791
 msgid "Create Form"
 msgstr "Formular erstellen"
 
@@ -10980,11 +10977,6 @@ msgstr "Wird von über 4 Millionen Websites genutzt."
 msgid "Build powerful automations that control what happens on form submission. Connect your forms to Google Sheets, Zoom, social media, membership plugins, elearning platforms, and more with Uncanny Automator."
 msgstr "Erstelle leistungsstarke Automatisierungen, die steuern, was beim Absenden des Formulars passiert. Verbinde deine Formulare mit Google Sheets, Zoom, sozialen Medien, Mitgliedschafts-Plugins, E-Learning-Plattformen und mehr mit Uncanny Automator."
 
-#. translators: %s - plugin name.
-#: src/Integrations/UncannyAutomator/UncannyAutomator.php:150
-msgid "%s plugin"
-msgstr "%s Plugin"
-
 #: src/Admin/Pages/UncannyAutomator.php:368
 #: src/Integrations/UncannyAutomator/UncannyAutomator.php:69
 msgid "Uncanny Automator"
@@ -11074,6 +11066,11 @@ msgstr "Es ist ein Fehler aufgetreten"
 #: lite/templates/admin/setup-wizard/welcome.php:43
 msgid "Accept payments with Stripe, Square & PayPal."
 msgstr "Akzeptiere Zahlungen über Stripe, Square und PayPal."
+
+#. translators: %s - plugin name.
+#: src/Integrations/UncannyAutomator/UncannyAutomator.php:150
+msgid "%s plugin"
+msgstr "%s Plugin"
 
 #: src/Lite/Admin/Education/Builder/Confirmations.php:75
 msgid "Show Entry Preview"
@@ -17990,7 +17987,7 @@ msgstr "Auf PRO upgraden"
 
 #: src/Admin/Builder/Ajax/PanelLoader.php:64 src/Admin/Education/Core.php:105
 #: src/Admin/Forms/Ajax/Columns.php:64
-#: src/Integrations/Abilities/Abilities.php:635
+#: src/Integrations/Abilities/Abilities.php:646
 #: src/Integrations/ConstantContact/V3/Auth.php:78
 #: src/Integrations/ConstantContact/V3/Migration/Migration.php:268
 #: src/Providers/Provider/Settings/FormBuilder.php:320

@@ -65,12 +65,19 @@ class WPZOOM_Elementor_Widgets {
 	 */
 	public function init() {
 
+		// The base class of the Academica widgets (includes/widgets/academica-*), also read by the category title.
+		require_once __DIR__ . '/academica-widget-base.php';
+
 		// Add Plugin actions
 		add_action( 'elementor/elements/categories_registered', [ $this, 'add_widget_categories' ] );
 		add_action( 'elementor/widgets/register', [ $this, 'init_widgets' ] );
 
 		// Add editor assets for pro upsell
 		add_action( 'elementor/editor/before_enqueue_scripts', [ $this, 'enqueue_editor_assets' ] );
+
+		// Academica: Elementor's default headings, text and buttons in the theme's style.
+		add_action( 'elementor/frontend/after_enqueue_styles', [ $this, 'enqueue_academica_styles' ] );
+		add_action( 'admin_init', [ $this, 'academica_inherit_theme_styles' ] );
 	}
 
 	/**
@@ -180,6 +187,21 @@ class WPZOOM_Elementor_Widgets {
 				]
 			);
 		}
+        if ( self::is_supported_theme( 'academica' ) ) {
+            // Academica widgets print the Academica PRO and Academica Companion shortcodes.
+            // Without PRO the group title links to it, as the WPZOOM PRO group does.
+            $academica_title = __( 'Academica', 'wpzoom-elementor-addons' );
+            if ( ! function_exists( 'academica_pro_shortcodes' ) ) {
+                $academica_title .= ' <a href="' . esc_url( Academica_Widget::PRO_URL ) . '" target="_blank" class="wpzoom-upgrade-link" title="' . esc_attr__( 'Get Academica PRO', 'wpzoom-elementor-addons' ) . '">' . esc_html__( 'Get PRO', 'wpzoom-elementor-addons' ) . '</a>';
+            }
+            $elements_manager->add_category(
+                'wpzoom-elementor-addons-academica',
+                [
+                    'title' => $academica_title,
+                    'icon'  => 'fa fa-plug',
+                ]
+            );
+        }
         if( self::is_supported_theme( 'reel' ) ) {
             $elements_manager->add_category(
                 'wpzoom-elementor-addons-reel',
@@ -233,6 +255,12 @@ class WPZOOM_Elementor_Widgets {
 					return true;
 				}
 			break;	
+            case 'academica':
+                // The free theme from WordPress.org; its PRO features come from the Academica PRO plugin.
+                if ( 'academica' === $current_theme ) {
+                    return true;
+                }
+            break;
             case 'reel':
                 if( 'wpzoom-reel' === $current_theme || 'wpzoom/wpzoom-reel' === $current_theme && class_exists( 'WPZOOM' ) ) {
                     return true;
@@ -337,6 +365,38 @@ class WPZOOM_Elementor_Widgets {
 	 * @since 1.0.0
 	 * @access public
 	 */
+	/**
+	 * Academica: switch on Elementor's "Disable Default Colors" and "Disable Default Fonts"
+	 * (Elementor > Settings), which in Elementor's words make it inherit the theme's colours
+	 * and fonts. Without them the editor paints every new heading in Elementor's default blue
+	 * while the published page shows the theme's colours. Done once, and only on a site where
+	 * neither setting was ever saved, so a choice made in Elementor's settings is kept, also
+	 * if it is changed back later.
+	 *
+	 * @return void
+	 */
+	public function academica_inherit_theme_styles() {
+		if ( ! self::is_supported_theme( 'academica' ) || get_option( 'wpzoom_elementor_academica_defaults' ) || ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+		update_option( 'wpzoom_elementor_academica_defaults', 1 );
+		if ( false === get_option( 'elementor_disable_color_schemes' ) && false === get_option( 'elementor_disable_typography_schemes' ) ) {
+			update_option( 'elementor_disable_color_schemes', 'yes' );
+			update_option( 'elementor_disable_typography_schemes', 'yes' );
+		}
+	}
+
+	/**
+	 * Academica: assets/css/academica.css, on Elementor pages while the theme is active.
+	 *
+	 * @return void
+	 */
+	public function enqueue_academica_styles() {
+		if ( self::is_supported_theme( 'academica' ) ) {
+			wp_enqueue_style( 'wpzoom-elementor-addons-academica', WPZOOM_EL_ADDONS_URL . 'assets/css/academica.css', array(), WPZOOM_EL_ADDONS_VER );
+		}
+	}
+
 	public function enqueue_editor_assets() {
 		// Enqueue editor CSS for upgrade links
 		wp_enqueue_style(

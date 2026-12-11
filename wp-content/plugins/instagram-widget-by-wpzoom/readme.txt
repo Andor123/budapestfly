@@ -5,7 +5,7 @@ Tags: instagram, instagram feed, instagram gallery, instagram photos, instagram 
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.6.2
+Stable tag: 2.6.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -106,6 +106,10 @@ Take full control of which Instagram posts appear in your feed:
 * Divi Builder
 * WPBakery Page Builder
 * Any theme or page builder with shortcode support
+
+= Works with AI =
+
+Connect Claude, ChatGPT or another AI assistant to your site with the free [WPZOOM AI Connect](https://wordpress.org/plugins/wpzoom-ai-connect/) plugin, then ask it to show your Instagram feed as a carousel with 12 posts. WPZOOM Social Feed registers its own abilities, so any MCP connector that supports the WordPress Abilities API can use them.
 
 = Smash Balloon Alternative =
 
@@ -228,6 +232,9 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 
 == Changelog ==
+
+= 2.6.3 =
+* New: "Manage your Instagram feeds with AI" in Settings, with example prompts and one-click setup of WPZOOM AI Connect
 
 = 2.6.2 =
 * New: The `wpz-insta_feed-only-media-ids` filter limits a feed to a given list of posts, for developers and add-ons

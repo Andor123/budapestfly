@@ -5,7 +5,7 @@ Author URI:			https://www.wpzoom.com/
 Requires at least: 	6.5
 Tested up to: 		7.2
 Requires PHP: 		7.4  
-Stable tag: 		1.9.0
+Stable tag: 		1.9.1
 License: 			GPLv2 or later  
 License URI: 		https://www.gnu.org/licenses/gpl-2.0.html
 Tags: 				starter sites, templates, demo importer, elementor, gutenberg
@@ -69,6 +69,10 @@ Inspiro Starter Sites is optimized to work with the [Inspiro Lite](https://wordp
 After installing and activating the theme, click on the Starter Sites button from the theme banner or go to Inspiro -> Import Demo and click on the Install Inspiro Starter Sites button.
 Choose the demo you want to use and click on Import Demo. 
 Follow the steps of the installer. 
+
+= Works with AI =
+
+Connect Claude, ChatGPT or another AI assistant to your site with the free [WPZOOM AI Connect](https://wordpress.org/plugins/wpzoom-ai-connect/) plugin, then ask it to replace the demo text and photos with your own, or to import a different starter site. It is offered as an optional step in the import, and you can add it later.
 
 = Additional Resources =
 
@@ -145,6 +149,9 @@ Yes, all templates can be customized using either Gutenberg or Elementor, depend
 4. Demo Imported message
 
 == Changelog ==
+
+= 1.9.1 =
+* New: one-click AI Connect setup after an import and next to the AI Demo Generator
 
 = 1.9.0 =
 * New: after an AI demo is generated, a short checklist of what to make your own next

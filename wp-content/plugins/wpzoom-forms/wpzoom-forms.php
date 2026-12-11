@@ -13,7 +13,7 @@
  * Description: Simple, user-friendly contact form plugin for WordPress with a dedicated drag-and-drop builder.
  * Author:      WPZOOM
  * Author URI:  https://www.wpzoom.com
- * Version:     2.0.13
+ * Version:     2.0.14
  * License:     GPL2+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  */
@@ -3479,6 +3479,11 @@ require_once WPZOOM_FORMS_PATH . 'classes/class-wpzoom-forms-renderer.php';
 require_once WPZOOM_FORMS_PATH . 'classes/class-wpzoom-forms-submission-handler.php';
 require_once WPZOOM_FORMS_PATH . 'classes/class-wpzoom-forms-builder-page.php';
 require_once WPZOOM_FORMS_PATH . 'classes/class-wpzoom-forms-submission-view.php';
+
+// AI: the shared WPZOOM AI Connect installer, the Settings > AI tab and the plugin's abilities (WordPress 6.9+).
+require_once WPZOOM_FORMS_PATH . 'classes/class-wpzoom-ai-connect-installer.php';
+require_once WPZOOM_FORMS_PATH . 'classes/class-wpzoom-forms-ai.php';
+require_once WPZOOM_FORMS_PATH . 'classes/class-wpzoom-forms-abilities.php';
 
 /**
  * Shared embed helper used by the shortcode and the Elementor widget.
