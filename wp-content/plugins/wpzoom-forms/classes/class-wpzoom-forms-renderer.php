@@ -412,9 +412,14 @@ class WPZOOM_Forms_Renderer {
 				null,
 				array( 'strategy' => 'defer' )
 			);
+			$theme = WPZOOM_Forms_Settings::get( 'wpzf_global_turnstile_widget_theme' );
+			if ( ! in_array( $theme, array( 'auto', 'light', 'dark' ), true ) ) {
+				$theme = 'auto';
+			}
 			return sprintf(
-				'<div class="wpzf-captcha"><div class="cf-turnstile" data-sitekey="%1$s"></div></div>',
-				esc_attr( $config['site_key'] )
+				'<div class="wpzf-captcha"><div class="cf-turnstile" data-sitekey="%1$s" data-theme="%2$s"></div></div>',
+				esc_attr( $config['site_key'] ),
+				esc_attr( $theme )
 			);
 		}
 

@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Elementor Agent Ready Website Builder - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-01 07:43:55+0000\n"
+"PO-Revision-Date: 2026-12-12 14:55:42+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -48,6 +48,14 @@ msgstr "エージェント対応度"
 msgid "Can AI agents find your site? Check how AI agents find, read and act on your site, free."
 msgstr "AI エージェントはサイトを見つけられていますか ? AI エージェントがサイトをどのように見つけ、読み取り、操作するかを無料で確認できます。"
 
+#: app/modules/onboarding/notices/finish-setup-notice.php:29
+msgid "Run setup"
+msgstr "セットアップを実行"
+
+#: app/modules/onboarding/notices/finish-setup-notice.php:25
+msgid "Finish setting up Elementor"
+msgstr "Elementor の設定を完了"
+
 #: modules/mcp/utils/editor-sync-state.php:144
 msgid "The Elementor editor is open on this page in the user's browser. Tell the user to choose Reload when it prompts them, before editing there again, or its next save will overwrite this change."
 msgstr "ユーザーのブラウザーでこのページに Elementor エディターが開いています。再度編集する前に、プロンプトが表示されたら「再読み込み」を選択するようにユーザーに伝えてください。そうしないと、次回の保存時にこの変更が上書きされてしまいます。"
@@ -57,17 +65,21 @@ msgid "This page was changed by AI after you opened it. Your changes were not sa
 msgstr "このページは、お客様が開いた後に AI によって変更されました。お客様の変更内容は保存されませんでした。"
 
 #: modules/agents/classes/dashboard-overview-block.php:129
-#: assets/js/agents-dashboard-widget.strings.js:276
-#: assets/js/agents-ready.strings.js:276
+#: assets/js/agents-dashboard-widget.strings.js:277
+#: assets/js/agents-ready.strings.js:277
 msgid "Strong"
 msgstr "良好"
 
 #: modules/agents/classes/dashboard-overview-block.php:128
-#: assets/js/agents-dashboard-widget.strings.js:247
-#: assets/js/agents-dashboard-widget.strings.js:275
-#: assets/js/agents-ready.strings.js:247 assets/js/agents-ready.strings.js:275
+#: assets/js/agents-dashboard-widget.strings.js:248
+#: assets/js/agents-dashboard-widget.strings.js:276
+#: assets/js/agents-ready.strings.js:248 assets/js/agents-ready.strings.js:276
 msgid "Getting there"
 msgstr "あと少し"
+
+#: modules/pro-setup-promotion/setup-state.php:215
+msgid "Connect your Pro subscription"
+msgstr "Pro プランを登録してください"
 
 #: modules/atomic-widgets/elements/atomic-list/atomic-list/atomic-list.php:141
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.js:6175
@@ -297,8 +309,8 @@ msgstr "権限がありません。"
 
 #: modules/agents/admin-menu-items/editor-one-agents-ready-menu.php:44
 #: modules/agents/classes/agents-sidebar-config.php:45
-#: assets/js/agents-dashboard-widget.strings.js:260
-#: assets/js/agents-ready.strings.js:260
+#: assets/js/agents-dashboard-widget.strings.js:261
+#: assets/js/agents-ready.strings.js:261
 msgid "Agent Ready"
 msgstr "エージェント対応"
 
@@ -334,8 +346,8 @@ msgid "New Onboarding"
 msgstr "新規オンボーディング"
 
 #: modules/agents/classes/dashboard-overview-block.php:127
-#: assets/js/agents-dashboard-widget.strings.js:274
-#: assets/js/agents-ready.strings.js:274
+#: assets/js/agents-dashboard-widget.strings.js:275
+#: assets/js/agents-ready.strings.js:275
 msgid "Needs work"
 msgstr "要改善"
 
@@ -453,8 +465,8 @@ msgid "Accordion Item"
 msgstr "アコーディオンアイテム"
 
 #: modules/audits/module.php:50
-#: assets/js/packages/editor-audits/editor-audits.js:1641
-#: assets/js/packages/editor-audits/editor-audits.strings.js:205
+#: assets/js/packages/editor-audits/editor-audits.js:1518
+#: assets/js/packages/editor-audits/editor-audits.strings.js:190
 msgid "Page Audit"
 msgstr "ページ監査"
 
@@ -974,7 +986,7 @@ msgstr "必要な機能を説明するだけで、Angie がカスタムウィジ
 msgid "No widget found for"
 msgstr "該当するウィジェットが見つかりません"
 
-#: core/files/uploads-manager.php:144 core/files/uploads-manager.php:152
+#: core/files/uploads-manager.php:145 core/files/uploads-manager.php:153
 msgid "Invalid temporary file path."
 msgstr "一時ファイルのパスが無効です。"
 
@@ -1017,10 +1029,6 @@ msgstr "`%s`を追加して、サイト全体で再利用できます。最適�
 msgid "Choose an Elementor %1$s JSON file or a .zip archive of Elementor %2$s, and add them to the list of %2$s available in your library."
 msgstr "Elementor %1$s の JSON ファイル、または Elementor %2$s の .zip アーカイブを選択して、ライブラリで利用可能な %2$s のリストに追加します。"
 
-#: core/common/modules/connect/apps/feedback.php:34
-msgid "Product Feedback"
-msgstr "製品フィードバック"
-
 #: includes/managers/elements.php:344
 #: modules/atomic-widgets/elements/atomic-form/atomic-form-promotion.php:23
 #: modules/atomic-widgets/library/atomic-form.php:54
@@ -1038,22 +1046,6 @@ msgstr "コンポーネントにはサポートされていないエレメント
 #: modules/mcp/abilities/manage-component-ability.php:370
 msgid "Components require atomic elements only. Remove widgets to create this component."
 msgstr "コンポーネントには Atomic エレメントのみが必要です。このコンポーネントを作成するには、ウィジェットを削除してください。"
-
-#: core/common/modules/connect/apps/feedback.php:22
-msgid "Enable in-editor feedback submission."
-msgstr "エディター内でのフィードバック送信を有効化。"
-
-#: core/common/modules/connect/apps/feedback.php:21
-msgid "In-Editor Feedback"
-msgstr "エディター内でのフィードバック"
-
-#: modules/feedback/module.php:55
-msgid "Failed to submit feedback."
-msgstr "フィードバックの送信に失敗しました。"
-
-#: modules/feedback/module.php:52
-msgid "Feedback submitted successfully."
-msgstr "フィードバックの送信が完了しました。"
 
 #: modules/components/components-rest-api.php:377
 #: modules/components/components-rest-api.php:624
@@ -1472,17 +1464,17 @@ msgid "Install Web Accessibility to add an accessibility widget visitors can use
 msgstr "Web Accessibility をインストールして、訪問者がサイトをナビゲートするために使用できるアクセシビリティ ウィジェットを追加します。"
 
 #. translators: %s: Platform name.
-#: modules/floating-buttons/classes/render/contact-buttons-render-base.php:270
+#: modules/floating-buttons/classes/render/contact-buttons-render-base.php:256
 msgid "Open %s"
 msgstr "%s を開く"
 
 #. translators: %s: Accessible name.
-#: modules/floating-buttons/classes/render/contact-buttons-render-base.php:87
+#: modules/floating-buttons/classes/render/contact-buttons-render-base.php:86
 msgid "Toggle %s"
 msgstr "%s に切り替える"
 
 #. translators: %s: Accessible name.
-#: modules/floating-buttons/classes/render/contact-buttons-render-base.php:112
+#: modules/floating-buttons/classes/render/contact-buttons-render-base.php:111
 #: modules/floating-buttons/classes/render/floating-bars-core-render.php:112
 msgid "Close %s"
 msgstr "%sを閉じる"
@@ -1950,7 +1942,7 @@ msgid "Cloud Templates"
 msgstr "クラウドテンプレート"
 
 #. translators: %d: Maximum allowed items.
-#: modules/global-classes/global-classes-rest-api.php:340
+#: modules/global-classes/global-classes-rest-api.php:346
 #: modules/mcp/abilities/manage-classes-ability.php:539
 msgid "Global classes limit exceeded. Maximum allowed: %d"
 msgstr "グローバルクラスの上限を超えました。許可されている最大数: %d"
@@ -2464,7 +2456,7 @@ msgstr "CTA リンク"
 msgid "Instances"
 msgstr "インスタンス"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1545
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1548
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.js:4847
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:230
 msgid "Dimensions"
@@ -2487,7 +2479,7 @@ msgid "Single Chat"
 msgstr "シングルチャット"
 
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:215
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1026
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1029
 msgid "Image Links"
 msgstr "画像リンク"
 
@@ -2511,7 +2503,7 @@ msgstr "サイト全体から削除"
 msgid "After publishing this widget, you will be able to set it as visible on the entire site in the Admin Table."
 msgstr "このウィジェットを公開した後、管理者テーブルでサイト全体に表示するように設定できます。"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:3082
+#: modules/floating-buttons/base/widget-contact-button-base.php:3085
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1488
 msgid "CSS"
 msgstr "CSS"
@@ -2534,7 +2526,7 @@ msgstr "すべての %s"
 msgid "Tooltip"
 msgstr "ツールチップ"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2107
+#: modules/floating-buttons/base/widget-contact-button-base.php:2110
 msgid "Tooltips"
 msgstr "ツールチップ"
 
@@ -2546,8 +2538,8 @@ msgstr "今すぐお電話ください"
 #. translators: %s: Template label (plural).
 #: core/document-types/page-base.php:209
 #: includes/template-library/sources/local.php:408
-#: assets/js/agents-dashboard-widget.strings.js:107
-#: assets/js/agents-ready.strings.js:107
+#: assets/js/agents-dashboard-widget.strings.js:108
+#: assets/js/agents-ready.strings.js:108
 msgid "Search %s"
 msgstr "%sを検索"
 
@@ -2568,15 +2560,15 @@ msgstr "%s が見つかりませんでした。"
 msgid "Display Text"
 msgstr "テキストを表示"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2256
+#: modules/floating-buttons/base/widget-contact-button-base.php:2259
 msgid "Resource Links"
 msgstr "リソースリンク"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2152
+#: modules/floating-buttons/base/widget-contact-button-base.php:2155
 msgid "Button Bar"
 msgstr "ボタンバー"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2390
+#: modules/floating-buttons/base/widget-contact-button-base.php:2393
 msgid "Info Links"
 msgstr "情報リンク"
 
@@ -2584,7 +2576,7 @@ msgstr "情報リンク"
 msgid "Active Dot"
 msgstr "アクティブドット"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2440
+#: modules/floating-buttons/base/widget-contact-button-base.php:2443
 msgid "Link Spacing"
 msgstr "リンクの間隔"
 
@@ -2615,7 +2607,7 @@ msgstr "お問い合わせ詳細"
 msgid "Paste Waze link"
 msgstr "Waze リンクを貼り付ける"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2056
+#: modules/floating-buttons/base/widget-contact-button-base.php:2059
 msgid "Buttons Spacing"
 msgstr "ボタン間隔"
 
@@ -2637,29 +2629,29 @@ msgstr "説明を入力"
 msgid "No %s found in Trash."
 msgstr "ゴミ箱内に %s は見つかりませんでした。"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:3069
+#: modules/floating-buttons/base/widget-contact-button-base.php:3072
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1475
 msgid "Responsive visibility will take effect only on preview mode or live page, and not while editing in Elementor."
 msgstr "レスポンシブの表示設定は、プレビューモードまたは実際の公開ページでのみ有効になります。Elementor での編集作業中には反映されません。"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:3045
+#: modules/floating-buttons/base/widget-contact-button-base.php:3048
 msgid "Full Width on Mobile"
 msgstr "モバイルでの全幅表示"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2481
-#: modules/floating-buttons/base/widget-contact-button-base.php:2501
+#: modules/floating-buttons/base/widget-contact-button-base.php:2484
+#: modules/floating-buttons/base/widget-contact-button-base.php:2504
 msgid "Text and Icon Color"
 msgstr "テキストとアイコンの色"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2226
+#: modules/floating-buttons/base/widget-contact-button-base.php:2229
 msgid "Adjust transition duration to change the speed of the <b>hover animation on desktop</b> and the <b>click animation on touchscreen</b>."
 msgstr "トランジションの継続時間を調整して、<b>デスクトップでのホバーアニメーション</b>および<b>タッチスクリーンでのクリックアニメーション</b>の速度を変更します。"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:1830
+#: modules/floating-buttons/base/widget-contact-button-base.php:1833
 msgid "Bubble Background Color"
 msgstr "バブルの背景色"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:1487
+#: modules/floating-buttons/base/widget-contact-button-base.php:1490
 msgid "Hover animation is <b>desktop only</b>"
 msgstr "ホバーアニメーションは <b>デスクトップのみ</b> 対応しています"
 
@@ -2669,7 +2661,7 @@ msgstr "会話を開始:"
 
 #: modules/floating-buttons/base/widget-contact-button-base.php:546
 #: modules/floating-buttons/base/widget-contact-button-base.php:734
-#: modules/floating-buttons/base/widget-contact-button-base.php:1876
+#: modules/floating-buttons/base/widget-contact-button-base.php:1879
 msgid "Call to Action Text"
 msgstr "Call To Action テキスト"
 
@@ -2709,8 +2701,8 @@ msgstr "@"
 msgid "+"
 msgstr "+"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:841
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1287
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:844
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1290
 msgid "Bio"
 msgstr "プロフィール"
 
@@ -2718,7 +2710,7 @@ msgstr "プロフィール"
 msgid "SMS"
 msgstr "SMS"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:1799
+#: modules/floating-buttons/base/widget-contact-button-base.php:1802
 #: assets/js/packages/editor-controls/editor-controls.js:37878
 #: assets/js/packages/editor-controls/editor-controls.strings.js:134
 msgid "Time"
@@ -2747,9 +2739,9 @@ msgstr "メール"
 
 #: modules/editor-one/classes/menu-config.php:70
 #: modules/editor-one/classes/menu-config.php:82
-#: modules/floating-buttons/base/widget-contact-button-base.php:2264
+#: modules/floating-buttons/base/widget-contact-button-base.php:2267
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:559
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1384
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1387
 #: modules/promotions/admin-menu-items/editor-one-icons-menu.php:27
 #: assets/js/app.js:17875
 #: assets/js/packages/editor-controls/editor-controls.js:13403
@@ -2773,15 +2765,15 @@ msgstr "1日"
 msgid "14:20"
 msgstr "14:20"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2087
-#: modules/floating-buttons/base/widget-contact-button-base.php:2178
-#: modules/floating-buttons/base/widget-contact-button-base.php:2871
+#: modules/floating-buttons/base/widget-contact-button-base.php:2090
+#: modules/floating-buttons/base/widget-contact-button-base.php:2181
+#: modules/floating-buttons/base/widget-contact-button-base.php:2874
 #: modules/floating-buttons/base/widget-floating-bars-base.php:846
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:120
 msgid "Sharp"
 msgstr "シャープ"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:885
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:888
 msgid "About"
 msgstr "紹介"
 
@@ -2810,15 +2802,15 @@ msgstr "1週間"
 msgid "1 Year"
 msgstr "1年"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2081
-#: modules/floating-buttons/base/widget-contact-button-base.php:2172
-#: modules/floating-buttons/base/widget-contact-button-base.php:2865
+#: modules/floating-buttons/base/widget-contact-button-base.php:2084
+#: modules/floating-buttons/base/widget-contact-button-base.php:2175
+#: modules/floating-buttons/base/widget-contact-button-base.php:2868
 #: modules/floating-buttons/base/widget-floating-bars-base.php:840
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1159
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1162
 msgid "Corners"
 msgstr "角"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:977
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:980
 msgid "Profile"
 msgstr "プロフィール"
 
@@ -2848,17 +2840,17 @@ msgstr "チャットボックス"
 msgid "Add Icon"
 msgstr "アイコンを追加"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:886
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:889
 msgid "About Me"
 msgstr "私について"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:914
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1247
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:917
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1250
 msgid "Identity"
 msgstr "アイデンティティ"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2525
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1199
+#: modules/floating-buttons/base/widget-contact-button-base.php:2528
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1202
 msgid "Dividers"
 msgstr "区切り"
 
@@ -2916,7 +2908,7 @@ msgstr "電話"
 #: modules/floating-buttons/base/widget-contact-button-base.php:670
 #: modules/floating-buttons/base/widget-contact-button-base.php:872
 #: modules/floating-buttons/base/widget-contact-button-base.php:874
-#: modules/floating-buttons/base/widget-contact-button-base.php:1768
+#: modules/floating-buttons/base/widget-contact-button-base.php:1771
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:465
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:476
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:716
@@ -2956,7 +2948,7 @@ msgstr "時刻書式"
 msgid "Send Button"
 msgstr "送信ボタン"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:973
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:976
 msgid "Image style"
 msgstr "画像スタイル"
 
@@ -2968,18 +2960,18 @@ msgstr "X (Twitter)"
 msgid "Apple Music"
 msgstr "Apple Music"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:1643
+#: modules/floating-buttons/base/widget-contact-button-base.php:1646
 #: modules/floating-buttons/base/widget-floating-bars-base.php:295
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1036
 msgid "Close Button"
 msgstr "閉じるボタン"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1565
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1568
 msgid "Layout Width"
 msgstr "レイアウト幅"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1034
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1710
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1037
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1713
 msgid "Image Height"
 msgstr "画像の高さ"
 
@@ -2988,7 +2980,7 @@ msgid "Store Manager"
 msgstr "店舗管理者"
 
 #: modules/floating-buttons/base/widget-contact-button-base.php:613
-#: modules/floating-buttons/base/widget-contact-button-base.php:1532
+#: modules/floating-buttons/base/widget-contact-button-base.php:1535
 msgid "Profile Image"
 msgstr "プロフィール画像"
 
@@ -3012,11 +3004,11 @@ msgstr "チャットボタン"
 msgid "Get Healthy"
 msgstr "健康になる"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1674
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1677
 msgid "Image Shape"
 msgstr "画像形状"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:855
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:858
 msgid "Sara Parker"
 msgstr "サラパーカー"
 
@@ -3032,7 +3024,7 @@ msgstr "CTA リンクの追加"
 msgid "You're here!"
 msgstr "来ましたね !"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1738
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1741
 msgid "Bottom Border"
 msgstr "下枠線"
 
@@ -3040,7 +3032,7 @@ msgstr "下枠線"
 msgid "File Download"
 msgstr "ファイルダウンロード"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:880
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:883
 msgid "About Heading"
 msgstr "見出しについて"
 
@@ -3057,15 +3049,15 @@ msgid "Cache Settings"
 msgstr "キャッシュ設定"
 
 #: modules/floating-buttons/base/widget-contact-button-base.php:645
-#: modules/floating-buttons/base/widget-contact-button-base.php:1714
+#: modules/floating-buttons/base/widget-contact-button-base.php:1717
 msgid "Message Bubble"
 msgstr "メッセージバブル"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2766
+#: modules/floating-buttons/base/widget-contact-button-base.php:2769
 msgid "Open Animation"
 msgstr "アニメーションを開く"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:1657
+#: modules/floating-buttons/base/widget-contact-button-base.php:1660
 msgid "Close Button Color"
 msgstr "閉じるボタンの色"
 
@@ -3083,7 +3075,7 @@ msgstr "アイコンテキストを入力"
 msgid "Contact Buttons"
 msgstr "コンタクトボタン"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2776
+#: modules/floating-buttons/base/widget-contact-button-base.php:2779
 msgid "Close Animation"
 msgstr "アニメーションを閉じる"
 
@@ -3101,13 +3093,13 @@ msgstr "有効化できません"
 msgid "Enter your email"
 msgstr "メールアドレスを入力"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:864
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1323
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:867
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1326
 msgid "Title or Tagline"
 msgstr "タイトルまたはキャッチフレーズ"
 
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:303
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1075
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1078
 msgid "CTA Link Buttons"
 msgstr "CTA リンクボタン"
 
@@ -3128,15 +3120,11 @@ msgstr "データがキャッシュに保存される期間を指定します。
 msgid "Which Elementor Pro features do you need to bring your creative vision to life?"
 msgstr "クリエイティブなビジョンを実現するために、どの Elementor Pro 機能が必要ですか ?"
 
-#: modules/floating-buttons/classes/render/contact-buttons-render-base.php:222
-msgid "Powered by Elementor"
-msgstr "Powered by Elementor"
-
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:52
 msgid "Kitchen Chronicles"
 msgstr "キッチンクロニクル"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1612
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1615
 msgid "Full Screen Height"
 msgstr "全画面の高さ"
 
@@ -3158,7 +3146,7 @@ msgstr "カスタムアイコンで創造の自由を楽しむ %s"
 msgid "Save contact (vCard)"
 msgstr "連絡先を保存 (vCard)"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1629
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1632
 msgid "Apply Full Screen Height on"
 msgstr "全画面の高さを適用"
 
@@ -3177,7 +3165,7 @@ msgid "Join me on my journey to a healthier lifestyle"
 msgstr "より健康的なライフスタイルへの私の歩みに参加しませんか"
 
 #: modules/floating-buttons/base/widget-contact-button-base.php:737
-#: modules/floating-buttons/base/widget-contact-button-base.php:1047
+#: modules/floating-buttons/base/widget-contact-button-base.php:1050
 msgid "Type your text here"
 msgstr "ここにテキストを入力"
 
@@ -3320,21 +3308,21 @@ msgstr "タイトルの垂直方向の配置"
 msgid "Title Horizontal Alignment"
 msgstr "タイトルの水平方向の配置"
 
-#: elementor.php:114
+#: elementor.php:116
 msgid "Elementor isn’t running because WordPress is outdated."
 msgstr "WordPress のバージョンが古いため、Elementor は実行されていません。"
 
 #. translators: %s: PHP version.
 #. translators: %s: WordPress version.
-#: elementor.php:93 elementor.php:117
+#: elementor.php:95 elementor.php:119
 msgid "Update to version %s and get back to creating!"
 msgstr "バージョン %s に更新して、制作を再開しましょう !"
 
-#: elementor.php:90
+#: elementor.php:92
 msgid "Elementor isn’t running because PHP is outdated."
 msgstr "PHP のバージョンが古いため、Elementor は実行されていません。"
 
-#: core/files/uploads-manager.php:661
+#: core/files/uploads-manager.php:662
 msgid "You do not have permission to upload JSON files."
 msgstr "JSON ファイルをアップロードする権限がありません。"
 
@@ -3607,7 +3595,7 @@ msgstr "JSON ファイルのアップロードを広く許可すると、悪意�
 msgid "Enable the option to upload JSON files"
 msgstr "JSON ファイルのアップロードを許可するオプションを有効化"
 
-#: core/files/uploads-manager.php:362
+#: core/files/uploads-manager.php:363
 msgid "Invalid file name."
 msgstr "無効なファイル名です。"
 
@@ -3779,7 +3767,7 @@ msgstr "PHP バージョン %s 以上の使用を推奨します。"
 msgid "Elementor Full Width"
 msgstr "Elementor 全幅"
 
-#: modules/image-loading-optimization/module.php:240
+#: modules/image-loading-optimization/module.php:248
 msgid "An image should not be lazy-loaded and marked as high priority at the same time."
 msgstr "画像を遅延読み込みに設定しつつ、高優先度としてマークすることはできません。"
 
@@ -4011,7 +3999,7 @@ msgid "Rename"
 msgstr "名前を変更"
 
 #: includes/widgets/icon-box.php:229 includes/widgets/image-box.php:204
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1456
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1459
 msgid "Box"
 msgstr "ボックス"
 
@@ -4025,10 +4013,10 @@ msgstr "One"
 #: assets/js/ai-admin.js:30139 assets/js/ai-gutenberg.js:30190
 #: assets/js/ai-layout.js:6199 assets/js/ai-media-library.js:30147
 #: assets/js/ai-unify-product-images.js:30152 assets/js/ai.js:30232
-#: assets/js/packages/editor-audits/editor-audits.js:892
-#: assets/js/packages/editor-audits/editor-audits.js:1185
-#: assets/js/packages/editor-audits/editor-audits.strings.js:227
-#: assets/js/packages/editor-audits/editor-audits.strings.js:230
+#: assets/js/packages/editor-audits/editor-audits.js:769
+#: assets/js/packages/editor-audits/editor-audits.js:1062
+#: assets/js/packages/editor-audits/editor-audits.strings.js:212
+#: assets/js/packages/editor-audits/editor-audits.strings.js:215
 msgid "Expand"
 msgstr "展開"
 
@@ -4038,10 +4026,10 @@ msgid "Multiple"
 msgstr "複数"
 
 #: modules/nested-accordion/widgets/nested-accordion.php:261
-#: assets/js/packages/editor-audits/editor-audits.js:892
-#: assets/js/packages/editor-audits/editor-audits.js:1185
-#: assets/js/packages/editor-audits/editor-audits.strings.js:226
-#: assets/js/packages/editor-audits/editor-audits.strings.js:229
+#: assets/js/packages/editor-audits/editor-audits.js:769
+#: assets/js/packages/editor-audits/editor-audits.js:1062
+#: assets/js/packages/editor-audits/editor-audits.strings.js:211
+#: assets/js/packages/editor-audits/editor-audits.strings.js:214
 msgid "Collapse"
 msgstr "折りたたむ"
 
@@ -4499,10 +4487,10 @@ msgid "Lazy Load Background Images"
 msgstr "背景画像の遅延読み込み"
 
 #: modules/apps/admin-apps-page.php:106 modules/apps/admin-apps-page.php:137
-#: assets/js/admin.js:977 assets/js/agents-dashboard-widget.strings.js:122
-#: assets/js/agents-ready.strings.js:122 assets/js/editor-v4-opt-in.js:3063
+#: assets/js/admin.js:977 assets/js/agents-dashboard-widget.strings.js:123
+#: assets/js/agents-ready.strings.js:123 assets/js/editor-v4-opt-in.js:3063
 #: assets/js/editor-v4-opt-in.strings.js:6
-#: assets/js/packages/editor-audits/editor-audits.js:1788
+#: assets/js/packages/editor-audits/editor-audits.js:1665
 #: assets/js/packages/editor-audits/editor-audits.strings.js:23
 msgid "Activate"
 msgstr "有効化"
@@ -4595,12 +4583,12 @@ msgid "Previous Arrow Icon"
 msgstr "戻る矢印アイコン"
 
 #: includes/widgets/alert.php:394
-#: modules/floating-buttons/base/widget-contact-button-base.php:2936
+#: modules/floating-buttons/base/widget-contact-button-base.php:2939
 msgid "Horizontal Position"
 msgstr "水平位置"
 
 #: includes/widgets/alert.php:376
-#: modules/floating-buttons/base/widget-contact-button-base.php:2990
+#: modules/floating-buttons/base/widget-contact-button-base.php:2993
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1433
 msgid "Vertical Position"
 msgstr "垂直位置"
@@ -4613,8 +4601,8 @@ msgstr "閉じるアイコン"
 #: core/experiments/manager.php:380 core/experiments/manager.php:436
 #: core/experiments/manager.php:449 includes/settings/settings.php:296
 #: includes/settings/settings.php:299
-#: assets/js/packages/editor-audits/editor-audits.js:145
-#: assets/js/packages/editor-audits/editor-audits.strings.js:234
+#: assets/js/packages/editor-audits/editor-audits.js:139
+#: assets/js/packages/editor-audits/editor-audits.strings.js:219
 msgid "Performance"
 msgstr "パフォーマンス"
 
@@ -4773,7 +4761,7 @@ msgstr "コンテナ"
 msgid "Convert"
 msgstr "変換"
 
-#: core/kits/views/panel.php:36
+#: core/kits/views/panel.php:41
 msgid "Reorder"
 msgstr "並べ替え"
 
@@ -4807,7 +4795,7 @@ msgstr "除外"
 msgid "Difference"
 msgstr "差異"
 
-#: elementor.php:96 elementor.php:120 assets/js/ai-admin.js:1652
+#: elementor.php:98 elementor.php:122 assets/js/ai-admin.js:1652
 #: assets/js/ai-gutenberg.js:2278 assets/js/ai-layout.js:1729
 #: assets/js/ai-media-library.js:1714 assets/js/ai-unify-product-images.js:1841
 #: assets/js/ai.js:1760 assets/js/app.js:14020 assets/js/app.js:20673
@@ -4889,8 +4877,8 @@ msgstr "ログ"
 
 #: includes/admin-templates/beta-tester.php:53
 #: modules/agents/components/webmcp/tools/get-site-structure.php:186
-#: assets/js/agents-dashboard-widget.strings.js:155
-#: assets/js/agents-ready.strings.js:155 assets/js/ai-admin.js:3012
+#: assets/js/agents-dashboard-widget.strings.js:156
+#: assets/js/agents-ready.strings.js:156 assets/js/ai-admin.js:3012
 #: assets/js/ai-admin.js:3090 assets/js/ai-gutenberg.js:3278
 #: assets/js/ai-gutenberg.js:3356 assets/js/ai-layout.js:1607
 #: assets/js/ai-layout.js:6386 assets/js/ai-media-library.js:3018
@@ -5309,7 +5297,7 @@ msgstr "重要:"
 #: modules/atomic-widgets/css-converter/css-converter-rest-api.php:159
 #: modules/components/components-rest-api.php:692
 #: modules/default-styles/default-styles-rest-api.php:176
-#: modules/global-classes/global-classes-rest-api.php:447
+#: modules/global-classes/global-classes-rest-api.php:453
 #: modules/mcp/rest-api/mcp-proxy-rest-api.php:193
 #: assets/js/packages/editor-global-classes/editor-global-classes.js:2920
 #: assets/js/packages/editor-global-classes/editor-global-classes.strings.js:22
@@ -5367,9 +5355,9 @@ msgid "Bottom Right"
 msgstr "右下"
 
 #: includes/widgets/common-base.php:1304
-#: modules/floating-buttons/base/widget-contact-button-base.php:2085
-#: modules/floating-buttons/base/widget-contact-button-base.php:2176
-#: modules/floating-buttons/base/widget-contact-button-base.php:2869
+#: modules/floating-buttons/base/widget-contact-button-base.php:2088
+#: modules/floating-buttons/base/widget-contact-button-base.php:2179
+#: modules/floating-buttons/base/widget-contact-button-base.php:2872
 #: modules/floating-buttons/base/widget-floating-bars-base.php:844
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:118
 msgid "Round"
@@ -5571,64 +5559,64 @@ msgstr "%1$s <br> %1$s端末に追加された設定は、%2$spx以下の画面�
 msgid "With Elementor Pro, you can control user access and make sure no one messes up your design."
 msgstr "Elementor Pro を使用すると、ユーザーアクセスを管理し、デザインが誤って変更されるのを防げます。"
 
-#: core/utils/import-export/wp-import.php:1163
+#: core/utils/import-export/wp-import.php:1164
 msgid "The uploaded file could not be moved"
 msgstr "アップロードしたファイルを移動できませんでした"
 
 #. translators: %s: Max file size.
-#: core/utils/import-export/wp-import.php:1115
+#: core/utils/import-export/wp-import.php:1116
 msgid "Remote file is too large, limit is %s"
 msgstr "リモートファイルが大きすぎます。上限は %s です"
 
-#: core/utils/import-export/wp-import.php:1107
+#: core/utils/import-export/wp-import.php:1108
 msgid "Downloaded file has incorrect size"
 msgstr "ダウンロードしたファイルのサイズが間違っています"
 
-#: core/utils/import-export/wp-import.php:1101
+#: core/utils/import-export/wp-import.php:1102
 msgid "Zero size file downloaded"
 msgstr "サイズが0のファイルをダウンロードしました"
 
-#: core/utils/import-export/wp-import.php:1093
+#: core/utils/import-export/wp-import.php:1094
 msgid "Remote server did not respond"
 msgstr "リモートサーバーからの返答がありません"
 
 #. translators: 1: HTTP error message, 2: HTTP error code.
-#: core/utils/import-export/wp-import.php:1084
+#: core/utils/import-export/wp-import.php:1085
 msgid "Remote server returned the following unexpected result: %1$s (%2$s)"
 msgstr "リモートサーバーから次のような予期しない結果が返ってきました: %1$s (%2$s)"
 
 #. translators: 1: WordPress error message, 2: WordPress error code.
-#: core/utils/import-export/wp-import.php:1075
+#: core/utils/import-export/wp-import.php:1076
 msgid "Request failed due to an error: %1$s (%2$s)"
 msgstr "次のエラーによりリクエストが失敗しました: %1$s (%2$s)"
 
-#: core/utils/import-export/wp-import.php:1059
+#: core/utils/import-export/wp-import.php:1060
 msgid "Could not create temporary file."
 msgstr "一時ファイルを作成できませんでした。"
 
-#: core/utils/import-export/wp-import.php:1015
+#: core/utils/import-export/wp-import.php:1016
 msgid "Invalid file type"
 msgstr "無効なファイル形式"
 
-#: core/utils/import-export/wp-import.php:998
+#: core/utils/import-export/wp-import.php:999
 msgid "Fetching attachments is not enabled"
 msgstr "添付ファイルの取り込みが有効化されていません"
 
 #. translators: %s: Menu slug.
-#: core/utils/import-export/wp-import.php:911
+#: core/utils/import-export/wp-import.php:912
 msgid "Menu item skipped due to invalid menu slug: %s"
 msgstr "不正なメニュースラッグのため、メニュー項目をスキップしました: %s"
 
-#: core/utils/import-export/wp-import.php:898
+#: core/utils/import-export/wp-import.php:899
 msgid "Menu item skipped due to missing menu slug"
 msgstr "メニュースラッグが存在しないため、メニュー項目をスキップしました"
 
 #. translators: 1: Term taxonomy, 2: Term name.
 #. translators: 1: Post type singular label, 2: Post title.
 #. translators: 1: Taxonomy name, 2: Term name.
-#: core/utils/import-export/wp-import.php:505
-#: core/utils/import-export/wp-import.php:696
-#: core/utils/import-export/wp-import.php:746
+#: core/utils/import-export/wp-import.php:506
+#: core/utils/import-export/wp-import.php:697
+#: core/utils/import-export/wp-import.php:747
 msgid "Failed to import %1$s %2$s"
 msgstr "%1$s %2$s のインポートに失敗しました"
 
@@ -5648,7 +5636,7 @@ msgstr "RTL"
 msgid "LTR"
 msgstr "LTR"
 
-#: core/utils/import-export/wp-import.php:257
+#: core/utils/import-export/wp-import.php:258
 msgid "The file does not exist, please try again."
 msgstr "ファイルが存在しません。もう一度お試しください。"
 
@@ -5660,12 +5648,12 @@ msgstr "WXR ファイルを読み込む際にエラーが発生しました。"
 #: core/utils/import-export/parsers/wxr-parser-regex.php:146
 #: core/utils/import-export/parsers/wxr-parser-simple-xml.php:70
 #: core/utils/import-export/parsers/wxr-parser-simple-xml.php:76
-#: core/utils/import-export/parsers/wxr-parser-xml.php:190
+#: core/utils/import-export/parsers/wxr-parser-xml.php:189
 msgid "This does not appear to be a WXR file, missing/invalid WXR version number"
 msgstr "これは WXR ファイルではないようです。WXR のバージョン番号がない、または無効です"
 
 #. translators: %s: Post author.
-#: core/utils/import-export/wp-import.php:340
+#: core/utils/import-export/wp-import.php:341
 msgid "Failed to import author %s. Their posts will be attributed to the current user."
 msgstr "投稿者「%s」をインポートできませんでした。現在のユーザーが投稿の執筆者となります。"
 
@@ -5703,7 +5691,7 @@ msgid "Spiral"
 msgstr "螺旋"
 
 #. translators: %s: Author display name.
-#: core/utils/import-export/wp-import.php:405
+#: core/utils/import-export/wp-import.php:406
 msgid "Failed to create new user for %s. Their posts will be attributed to the current user."
 msgstr "新規ユーザー「%s」を作成できませんでした。現在のユーザーが投稿者となります。"
 
@@ -5724,7 +5712,7 @@ msgstr "新規ユーザー「%s」を作成できませんでした。現在の�
 #: assets/js/editor-v4-opt-in-alphachip.strings.js:4
 #: assets/js/editor-v4-opt-in.js:3179 assets/js/editor-v4-opt-in.strings.js:24
 #: assets/js/editor.js:54860
-#: assets/js/packages/editor-audits/editor-audits.js:1747
+#: assets/js/packages/editor-audits/editor-audits.js:1624
 #: assets/js/packages/editor-audits/editor-audits.strings.js:16
 #: assets/js/packages/unlock-v4-promo/unlock-v4-promo.js:146
 #: assets/js/packages/unlock-v4-promo/unlock-v4-promo.strings.js:8
@@ -5733,7 +5721,7 @@ msgstr "新規ユーザー「%s」を作成できませんでした。現在の�
 msgid "Learn more"
 msgstr "さらに詳しく"
 
-#: core/utils/import-export/wp-import.php:1147
+#: core/utils/import-export/wp-import.php:1148
 msgid "Sorry, this file type is not permitted for security reasons."
 msgstr "このファイルタイプはセキュリティ上の理由から、許可されていません。"
 
@@ -5765,7 +5753,7 @@ msgid "Mobile and Tablet options cannot be deleted."
 msgstr "モバイルとタブレットのオプションは削除できません。"
 
 #. translators: 1: Post title, 2: Post type.
-#: core/utils/import-export/wp-import.php:604
+#: core/utils/import-export/wp-import.php:605
 msgid "Failed to import %1$s: Invalid post type %2$s"
 msgstr "%1$s のインポートに失敗しました: 無効な投稿タイプ %2$s"
 
@@ -5791,8 +5779,8 @@ msgstr "アルファ版"
 #: assets/js/ai-media-library.js:28122
 #: assets/js/ai-unify-product-images.js:3360
 #: assets/js/ai-unify-product-images.js:28125 assets/js/ai.js:3344
-#: assets/js/ai.js:28205 assets/js/packages/editor-audits/editor-audits.js:1642
-#: assets/js/packages/editor-audits/editor-audits.strings.js:206
+#: assets/js/ai.js:28205 assets/js/packages/editor-audits/editor-audits.js:1519
+#: assets/js/packages/editor-audits/editor-audits.strings.js:191
 msgid "Beta"
 msgstr "ベータ版"
 
@@ -5822,8 +5810,8 @@ msgstr "ステータス: %s"
 #: includes/settings/settings-page.php:382 assets/js/editor.js:27435
 #: assets/js/element-manager-admin.js:1999
 #: assets/js/element-manager-admin.strings.js:36
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1539
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:56
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1394
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:46
 msgid "Save Changes"
 msgstr "変更を保存"
 
@@ -6006,8 +5994,8 @@ msgstr "サイトロゴ"
 #: core/kits/manager.php:461 includes/editor-templates/hotkeys.php:123
 #: assets/js/app.js:5263 assets/js/app.js:10697 assets/js/editor.js:29510
 #: assets/js/editor.js:29514 assets/js/editor.js:29525
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1553
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:57
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1408
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:47
 msgid "Site Settings"
 msgstr "サイト設定"
 
@@ -6019,8 +6007,8 @@ msgstr "テーマ"
 
 #: core/settings/editor-preferences/model.php:38
 #: includes/editor-templates/hotkeys.php:157 assets/js/editor.js:25914
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1663
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:60
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1518
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:50
 msgid "User Preferences"
 msgstr "ユーザー設定"
 
@@ -6165,8 +6153,8 @@ msgstr "属性"
 #: assets/js/ai-gutenberg.js:4989 assets/js/ai-media-library.js:4932
 #: assets/js/ai-unify-product-images.js:4948 assets/js/ai.js:5043
 #: assets/js/app.js:14243 assets/js/app.js:20771 assets/js/editor.js:28939
-#: assets/js/packages/editor-audits/editor-audits.js:922
-#: assets/js/packages/editor-audits/editor-audits.strings.js:228
+#: assets/js/packages/editor-audits/editor-audits.js:799
+#: assets/js/packages/editor-audits/editor-audits.strings.js:213
 msgid "Back"
 msgstr "戻る"
 
@@ -6334,8 +6322,8 @@ msgstr "設定"
 #: includes/controls/groups/background.php:485
 #: includes/controls/groups/background.php:690
 #: includes/widgets/image-box.php:412 includes/widgets/image.php:389
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:923
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:978
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:926
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:981
 #: assets/js/packages/editor-controls/editor-controls.js:14517
 #: assets/js/packages/editor-controls/editor-controls.strings.js:87
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.js:4912
@@ -6402,8 +6390,8 @@ msgid "Duration"
 msgstr "期間"
 
 #: includes/widgets/divider.php:496
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1212
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:41
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1088
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:32
 msgid "Add Element"
 msgstr "要素を追加"
 
@@ -6684,7 +6672,7 @@ msgstr "サイトの .htaccess ファイルが見つからないようです。"
 msgid "As a beta tester, you’ll receive an update that includes a testing version of Elementor and its content directly to your Email"
 msgstr "ベータテスターになると、Elementor のテストバージョンとそのコンテンツを含む更新がメールに直接届きます"
 
-#: core/kits/views/panel.php:12 includes/editor-templates/panel.php:32
+#: core/kits/views/panel.php:17 includes/editor-templates/panel.php:32
 #: includes/editor-templates/panel.php:114
 msgid "Need Help"
 msgstr "お困りですか ?"
@@ -6720,7 +6708,7 @@ msgstr "登録"
 msgid "Play Once"
 msgstr "一回再生"
 
-#: core/files/file-types/svg.php:73 core/files/uploads-manager.php:662
+#: core/files/file-types/svg.php:73 core/files/uploads-manager.php:663
 msgid "This file is not allowed for security reasons."
 msgstr "このファイルはセキュリティ上の理由のため許可されていません。"
 
@@ -6739,8 +6727,8 @@ msgstr "特権管理者"
 #: includes/elements/container.php:1721 includes/widgets/common-base.php:613
 #: includes/widgets/common-base.php:651 includes/widgets/common-base.php:713
 #: includes/widgets/common-base.php:750
-#: modules/floating-buttons/base/widget-contact-button-base.php:2961
-#: modules/floating-buttons/base/widget-contact-button-base.php:3015
+#: modules/floating-buttons/base/widget-contact-button-base.php:2964
+#: modules/floating-buttons/base/widget-contact-button-base.php:3018
 msgid "Offset"
 msgstr "オフセット"
 
@@ -6846,7 +6834,7 @@ msgid "Read More"
 msgstr "続きを読む"
 
 #. translators: %s: Current post name.
-#: includes/frontend.php:1574
+#: includes/frontend.php:1575
 msgid "Continue reading %s"
 msgstr "続きを読む %s"
 
@@ -6882,8 +6870,8 @@ msgstr "ポップアップ"
 #: includes/template-library/sources/local.php:1878
 #: assets/js/app-packages.js:5091 assets/js/app.js:31273
 #: assets/js/editor.js:29534
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1629
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:59
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1484
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:49
 msgid "Theme Builder"
 msgstr "テーマビルダー"
 
@@ -7015,8 +7003,8 @@ msgid "Quit"
 msgstr "終了"
 
 #: includes/editor-templates/hotkeys.php:204 assets/js/editor.js:20396
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1409
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:50
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1264
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:40
 msgid "Keyboard Shortcuts"
 msgstr "キーボードショートカット"
 
@@ -7064,8 +7052,8 @@ msgid "Redo"
 msgstr "やり直す"
 
 #: includes/editor-templates/hotkeys.php:21
-#: assets/js/agents-dashboard-widget.strings.js:189
-#: assets/js/agents-ready.strings.js:189 assets/js/ai-admin.js:9109
+#: assets/js/agents-dashboard-widget.strings.js:190
+#: assets/js/agents-ready.strings.js:190 assets/js/ai-admin.js:9109
 #: assets/js/ai-admin.js:10451 assets/js/ai-gutenberg.js:9172
 #: assets/js/ai-gutenberg.js:10514 assets/js/ai-media-library.js:9115
 #: assets/js/ai-media-library.js:10457
@@ -7099,15 +7087,15 @@ msgstr "スター評価"
 msgid "Go To"
 msgstr "移動"
 
-#: core/base/document.php:2045
+#: core/base/document.php:2077
 msgid "Future"
 msgstr "将来"
 
 #: includes/editor-templates/hotkeys.php:107 assets/js/admin-top-bar.js:998
 #: assets/js/admin-top-bar.strings.js:3 assets/js/common.js:3571
 #: assets/js/editor.js:25924
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1293
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:45
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1148
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:35
 msgid "Finder"
 msgstr "ファインダー"
 
@@ -7158,8 +7146,8 @@ msgstr "入力して Elementor 内を全検索"
 
 #: core/common/modules/finder/categories/create.php:27
 #: assets/js/editor.js:29269 assets/js/editor.js:47828
-#: assets/js/packages/editor-audits/editor-audits.js:1746
-#: assets/js/packages/editor-audits/editor-audits.js:2823
+#: assets/js/packages/editor-audits/editor-audits.js:1623
+#: assets/js/packages/editor-audits/editor-audits.js:2700
 #: assets/js/packages/editor-audits/editor-audits.strings.js:15
 #: assets/js/packages/editor-audits/editor-audits.strings.js:153
 #: assets/js/packages/editor-variables/editor-variables.js:2253
@@ -7168,8 +7156,6 @@ msgid "Create"
 msgstr "生成"
 
 #: modules/pro-install/connect-page-renderer.php:64
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:697
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:10
 msgid "Connect to Elementor"
 msgstr "Elementor に接続"
 
@@ -7178,8 +7164,8 @@ msgid "Poster"
 msgstr "ポスター"
 
 #: includes/editor-templates/library-layout.php:13
-#: assets/js/agents-dashboard-widget.strings.js:200
-#: assets/js/agents-ready.strings.js:200 assets/js/app-packages.js:4739
+#: assets/js/agents-dashboard-widget.strings.js:201
+#: assets/js/agents-ready.strings.js:201 assets/js/app-packages.js:4739
 #: assets/js/app.js:9962 assets/js/app.js:32499 assets/js/app.js:32622
 #: assets/js/app.js:32730 assets/js/app.js:33068 assets/js/app.js:33291
 msgid "Skip"
@@ -7356,7 +7342,7 @@ msgstr "開始時間を秒数で指定します。"
 msgid "Start Time"
 msgstr "開始時間"
 
-#: core/admin/feedback.php:105
+#: core/admin/feedback.php:116
 msgid "I have Elementor Pro"
 msgstr "Elementor Pro を持っています"
 
@@ -7364,7 +7350,7 @@ msgstr "Elementor Pro を持っています"
 msgid "Button ID"
 msgstr "ボタン ID"
 
-#: core/admin/feedback.php:107
+#: core/admin/feedback.php:118
 msgid "Wait! Don't deactivate Elementor. You have to activate both Elementor and Elementor Pro in order for the plugin to work."
 msgstr "Elementer を停止しないてください ! プラグインを動作させるには Elementer と Elementer Pro 両方を有効化する必要があります。"
 
@@ -7411,7 +7397,7 @@ msgstr "Elementor %s"
 #. translators: %s: Singular label.
 #. translators: %s: Template label (singular).
 #. translators: %s: Template type label.
-#: core/base/document.php:278
+#: core/base/document.php:280
 #: core/common/modules/finder/categories/create.php:88
 #: core/document-types/page-base.php:189
 #: includes/template-library/sources/local.php:399
@@ -7427,7 +7413,7 @@ msgstr "新規%sを追加"
 #: includes/widgets/image-box.php:509 includes/widgets/image-box.php:544
 #: includes/widgets/image.php:446 includes/widgets/image.php:480
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1010
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1502
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1505
 #: assets/js/packages/editor-controls/editor-controls.js:16278
 #: assets/js/packages/editor-controls/editor-controls.strings.js:358
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.js:3403
@@ -7455,8 +7441,8 @@ msgstr "新規テンプレート"
 #: includes/widgets/image-carousel.php:647 includes/widgets/tabs.php:184
 #: includes/widgets/traits/button-trait.php:250
 #: modules/floating-buttons/base/widget-floating-bars-base.php:448
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:943
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:998
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:946
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1001
 #: modules/nested-accordion/widgets/nested-accordion.php:222
 #: modules/nested-tabs/widgets/nested-tabs.php:862
 #: assets/js/packages/editor-controls/editor-controls.js:9019
@@ -7515,9 +7501,9 @@ msgid "Action not found."
 msgstr "操作が見つかりません。"
 
 #: includes/template-library/sources/local.php:1341
-#: assets/js/agents-dashboard-widget.strings.js:203
-#: assets/js/agents-dashboard-widget.strings.js:206
-#: assets/js/agents-ready.strings.js:203 assets/js/agents-ready.strings.js:206
+#: assets/js/agents-dashboard-widget.strings.js:204
+#: assets/js/agents-dashboard-widget.strings.js:207
+#: assets/js/agents-ready.strings.js:204 assets/js/agents-ready.strings.js:207
 #: assets/js/app.js:15799 assets/js/element-manager-admin.js:2177
 #: assets/js/element-manager-admin.strings.js:23
 msgid "All"
@@ -7546,9 +7532,9 @@ msgstr "トークンの有効期限が切れました。"
 
 #. translators: %s: Document title.
 #. translators: %s: Post type label.
-#: core/base/document.php:1257 core/settings/page/model.php:127
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1176
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:39
+#: core/base/document.php:1289 core/settings/page/model.php:127
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1052
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:30
 msgid "%s Settings"
 msgstr "%s 設定"
 
@@ -7654,7 +7640,7 @@ msgstr "固定ページ"
 msgid "Play Video"
 msgstr "動画再生"
 
-#: core/base/document.php:268
+#: core/base/document.php:270
 msgid "Document"
 msgstr "文書"
 
@@ -7716,10 +7702,8 @@ msgid "Current Version"
 msgstr "現在のバージョン"
 
 #: modules/atomic-widgets/elements/atomic-form/atomic-form.php:396
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:689
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1024
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:9
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:33
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:900
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:24
 msgid "Submit"
 msgstr "送信"
 
@@ -7749,10 +7733,10 @@ msgstr "作成者"
 
 #: includes/editor-templates/templates.php:173
 #: assets/js/agents-dashboard-widget.strings.js:31
-#: assets/js/agents-dashboard-widget.strings.js:45
-#: assets/js/agents-dashboard-widget.strings.js:106
-#: assets/js/agents-ready.strings.js:31 assets/js/agents-ready.strings.js:45
-#: assets/js/agents-ready.strings.js:106
+#: assets/js/agents-dashboard-widget.strings.js:46
+#: assets/js/agents-dashboard-widget.strings.js:107
+#: assets/js/agents-ready.strings.js:31 assets/js/agents-ready.strings.js:46
+#: assets/js/agents-ready.strings.js:107
 #: assets/js/element-manager-admin.js:1910
 #: assets/js/element-manager-admin.strings.js:25
 #: assets/js/packages/editor-components/editor-components.js:411
@@ -7795,9 +7779,9 @@ msgstr "装飾"
 msgid "Create New Page"
 msgstr "新規ページを作成"
 
-#: core/base/document.php:175
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1024
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:32
+#: core/base/document.php:177
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:900
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:23
 msgid "Publish"
 msgstr "公開"
 
@@ -7844,7 +7828,7 @@ msgctxt "Typography Control"
 msgid "Line Through"
 msgstr "取消線"
 
-#: core/kits/views/panel.php:40 includes/controls/icons.php:83
+#: core/kits/views/panel.php:45 includes/controls/icons.php:83
 #: includes/controls/icons.php:85 includes/controls/media.php:234
 #: includes/controls/media.php:236 includes/controls/media.php:298
 #: includes/controls/media.php:300 includes/editor-templates/repeater.php:23
@@ -7892,12 +7876,12 @@ msgid "This is an Alert"
 msgstr "これはアラートです"
 
 #. translators: 1: Saving date, 2: Author display name.
-#: core/base/document.php:1574
+#: core/base/document.php:1606
 msgid "Draft saved on %1$s by %2$s"
 msgstr "%2$sによって%1$sに保存された下書き"
 
 #. translators: %s: Document title.
-#: core/base/document.php:202
+#: core/base/document.php:204
 msgid "Hurray! Your %s is live."
 msgstr "おめでとうございます。「%s」が公開されました。"
 
@@ -7940,11 +7924,11 @@ msgid "Add Your Heading Text Here"
 msgstr "ここに見出しテキストを追加"
 
 #. translators: 1: Editing date, 2: Author display name.
-#: core/base/document.php:1581
+#: core/base/document.php:1613
 msgid "Last edited on %1$s by %2$s"
 msgstr "%2$sさんが%1$sに最終編集"
 
-#: core/base/document.php:1568
+#: core/base/document.php:1600
 msgctxt "revision date format"
 msgid "M j, H:i"
 msgstr "M j, H:i"
@@ -8125,8 +8109,8 @@ msgstr "リビジョン"
 #: assets/js/ai-gutenberg.js:12001 assets/js/ai-media-library.js:11944
 #: assets/js/ai-unify-product-images.js:11966 assets/js/ai.js:12046
 #: assets/js/editor.js:20052
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1374
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:49
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1229
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:39
 msgid "History"
 msgstr "履歴"
 
@@ -8150,8 +8134,8 @@ msgstr "作業を開始後、エディターで行った動作の「繰り返し
 #: includes/editor-templates/hotkeys.php:16
 #: includes/editor-templates/templates.php:238
 #: modules/history/views/history-panel-template.php:9
-#: assets/js/agents-dashboard-widget.strings.js:202
-#: assets/js/agents-ready.strings.js:202 assets/js/app.js:24455
+#: assets/js/agents-dashboard-widget.strings.js:203
+#: assets/js/agents-ready.strings.js:203 assets/js/app.js:24455
 #: assets/js/editor.js:19227
 msgid "Actions"
 msgstr "操作"
@@ -8253,8 +8237,8 @@ msgstr "アウトライン"
 #: includes/widgets/image-box.php:690 includes/widgets/image.php:506
 #: includes/widgets/text-editor.php:394
 #: includes/widgets/traits/button-trait.php:447
-#: modules/floating-buttons/base/widget-contact-button-base.php:1494
-#: modules/floating-buttons/base/widget-contact-button-base.php:2233
+#: modules/floating-buttons/base/widget-contact-button-base.php:1497
+#: modules/floating-buttons/base/widget-contact-button-base.php:2236
 #: modules/nested-tabs/widgets/nested-tabs.php:614
 #: modules/shapes/widgets/text-path.php:460
 #: modules/shapes/widgets/text-path.php:638
@@ -8276,7 +8260,7 @@ msgstr "Elementor バージョン%sで問題が発生しましたか ? 問題が
 
 #: includes/elements/column.php:911 includes/elements/container.php:1854
 #: includes/elements/section.php:1352 includes/widgets/common-base.php:881
-#: modules/floating-buttons/base/widget-contact-button-base.php:1417
+#: modules/floating-buttons/base/widget-contact-button-base.php:1420
 #: modules/floating-buttons/base/widget-floating-bars-base.php:916
 msgid "Animation Delay"
 msgstr "アニメーション遅延"
@@ -8324,7 +8308,7 @@ msgstr "内部埋め込み"
 msgid "CSS Print Method"
 msgstr "CSS 印刷設定"
 
-#: core/base/document.php:2051 modules/ai/preferences.php:67
+#: core/base/document.php:2083 modules/ai/preferences.php:67
 #: modules/pro-install/connect-page-renderer.php:80
 #: assets/js/element-manager-admin.js:1955
 #: assets/js/element-manager-admin.js:2261
@@ -8357,14 +8341,14 @@ msgstr "無効化"
 #: includes/settings/tools.php:418 modules/generator-tag/module.php:92
 #: modules/nested-tabs/widgets/nested-tabs.php:387
 #: modules/safe-mode/module.php:48 assets/js/admin.js:1287
-#: assets/js/agents-dashboard-widget.strings.js:38
-#: assets/js/agents-ready.strings.js:38 assets/js/ai-admin.js:7058
+#: assets/js/agents-dashboard-widget.strings.js:39
+#: assets/js/agents-ready.strings.js:39 assets/js/ai-admin.js:7058
 #: assets/js/ai-gutenberg.js:7121 assets/js/ai-media-library.js:7064
 #: assets/js/ai-unify-product-images.js:7080 assets/js/ai.js:7160
 #: assets/js/app-packages.js:4735 assets/js/app.js:9958
 #: assets/js/common.js:4738 assets/js/editor.js:22904
 #: assets/js/editor.strings.js:12
-#: assets/js/packages/editor-audits/editor-audits.js:1963
+#: assets/js/packages/editor-audits/editor-audits.js:1840
 #: assets/js/packages/editor-audits/editor-audits.strings.js:67
 #: assets/js/packages/editor-controls/editor-controls.js:11890
 #: assets/js/packages/editor-controls/editor-controls.strings.js:18
@@ -8614,7 +8598,7 @@ msgstr "リスト"
 
 #: includes/elements/column.php:814 includes/elements/container.php:1770
 #: includes/elements/section.php:1275 includes/widgets/common-base.php:798
-#: modules/floating-buttons/base/widget-contact-button-base.php:3090
+#: modules/floating-buttons/base/widget-contact-button-base.php:3093
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1496
 #: modules/nested-accordion/widgets/nested-accordion.php:138
 #: modules/nested-tabs/widgets/nested-tabs.php:156
@@ -8624,7 +8608,7 @@ msgstr "CSS ID"
 #: includes/elements/column.php:823 includes/elements/container.php:1779
 #: includes/elements/section.php:1284 includes/widgets/common-base.php:807
 #: includes/widgets/traits/button-trait.php:212
-#: modules/floating-buttons/base/widget-contact-button-base.php:3099
+#: modules/floating-buttons/base/widget-contact-button-base.php:3102
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1505
 #: modules/nested-accordion/widgets/nested-accordion.php:147
 #: modules/nested-tabs/widgets/nested-tabs.php:165
@@ -8647,10 +8631,10 @@ msgstr "# なしでタグの ID を追加します。例:  my-id"
 #: includes/widgets/image-box.php:529 includes/widgets/image-box.php:667
 #: includes/widgets/image.php:473 includes/widgets/text-editor.php:376
 #: includes/widgets/traits/button-trait.php:389
-#: modules/floating-buttons/base/widget-contact-button-base.php:1253
-#: modules/floating-buttons/base/widget-contact-button-base.php:2012
-#: modules/floating-buttons/base/widget-contact-button-base.php:2494
-#: modules/floating-buttons/base/widget-contact-button-base.php:2674
+#: modules/floating-buttons/base/widget-contact-button-base.php:1256
+#: modules/floating-buttons/base/widget-contact-button-base.php:2015
+#: modules/floating-buttons/base/widget-contact-button-base.php:2497
+#: modules/floating-buttons/base/widget-contact-button-base.php:2677
 #: modules/floating-buttons/base/widget-floating-bars-base.php:690
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1394
 #: modules/nested-accordion/widgets/nested-accordion.php:672
@@ -8916,12 +8900,12 @@ msgstr "テンプレートライブラリー"
 msgid "Export"
 msgstr "エクスポート"
 
-#: core/base/document.php:174 includes/editor-templates/global.php:21
+#: core/base/document.php:176 includes/editor-templates/global.php:21
 #: includes/editor-templates/library-layout.php:11
 #: includes/editor-templates/responsive-bar.php:65 includes/frontend.php:1439
 #: assets/js/agents-dashboard-widget.strings.js:30
-#: assets/js/agents-dashboard-widget.strings.js:119
-#: assets/js/agents-ready.strings.js:30 assets/js/agents-ready.strings.js:119
+#: assets/js/agents-dashboard-widget.strings.js:120
+#: assets/js/agents-ready.strings.js:30 assets/js/agents-ready.strings.js:120
 #: assets/js/ai-admin.js:28335 assets/js/ai-gutenberg.js:28384
 #: assets/js/ai-layout.js:3971 assets/js/ai-media-library.js:28343
 #: assets/js/ai-unify-product-images.js:28346 assets/js/ai.js:28426
@@ -8976,8 +8960,8 @@ msgstr "タイプ"
 #: includes/template-library/sources/cloud.php:127
 #: includes/template-library/sources/cloud.php:402
 #: includes/template-library/sources/local.php:495
-#: assets/js/agents-dashboard-widget.strings.js:104
-#: assets/js/agents-ready.strings.js:104
+#: assets/js/agents-dashboard-widget.strings.js:105
+#: assets/js/agents-ready.strings.js:105
 msgid "(no title)"
 msgstr "(タイトルなし)"
 
@@ -9070,7 +9054,7 @@ msgstr "グローバルフォント"
 #: assets/js/element-manager-admin.js:2500
 #: assets/js/element-manager-admin.strings.js:2
 #: assets/js/packages/editor-app-bar/editor-app-bar.js:460
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:24
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:15
 #: assets/js/packages/editor-controls/editor-controls.js:10862
 #: assets/js/packages/editor-controls/editor-controls.strings.js:40
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.js:1931
@@ -9078,7 +9062,7 @@ msgstr "グローバルフォント"
 msgid "Learn More"
 msgstr "さらに詳しく"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:2216
+#: modules/floating-buttons/base/widget-contact-button-base.php:2219
 #: assets/js/ai-admin.js:4976 assets/js/ai-gutenberg.js:5039
 #: assets/js/ai-media-library.js:4982 assets/js/ai-unify-product-images.js:4998
 #: assets/js/ai.js:5093
@@ -9090,8 +9074,8 @@ msgstr "アニメーション"
 #: includes/widgets/image-box.php:583 includes/widgets/image.php:524
 #: includes/widgets/social-icons.php:574
 #: includes/widgets/traits/button-trait.php:462
-#: modules/floating-buttons/base/widget-contact-button-base.php:1476
-#: modules/floating-buttons/base/widget-contact-button-base.php:2512
+#: modules/floating-buttons/base/widget-contact-button-base.php:1479
+#: modules/floating-buttons/base/widget-contact-button-base.php:2515
 #: modules/floating-buttons/base/widget-floating-bars-base.php:748
 #: modules/nested-tabs/widgets/nested-tabs.php:606
 #: modules/shapes/widgets/text-path.php:452
@@ -9100,16 +9084,16 @@ msgstr "ホバー時のアニメーション"
 
 #: includes/elements/column.php:899 includes/elements/container.php:1842
 #: includes/elements/section.php:1340 includes/widgets/common-base.php:869
-#: modules/floating-buttons/base/widget-contact-button-base.php:1408
-#: modules/floating-buttons/base/widget-contact-button-base.php:2791
+#: modules/floating-buttons/base/widget-contact-button-base.php:1411
+#: modules/floating-buttons/base/widget-contact-button-base.php:2794
 #: modules/floating-buttons/base/widget-floating-bars-base.php:889
 msgid "Fast"
 msgstr "高速"
 
 #: includes/elements/column.php:897 includes/elements/container.php:1840
 #: includes/elements/section.php:1338 includes/widgets/common-base.php:867
-#: modules/floating-buttons/base/widget-contact-button-base.php:1406
-#: modules/floating-buttons/base/widget-contact-button-base.php:2789
+#: modules/floating-buttons/base/widget-contact-button-base.php:1409
+#: modules/floating-buttons/base/widget-contact-button-base.php:2792
 #: modules/floating-buttons/base/widget-floating-bars-base.php:887
 msgid "Slow"
 msgstr "ゆっくり"
@@ -9150,7 +9134,7 @@ msgstr "デフォルトカラーを無効化"
 #: includes/elements/column.php:884 includes/elements/container.php:1827
 #: includes/elements/section.php:1325 includes/widgets/common-base.php:854
 #: includes/widgets/video.php:929
-#: modules/floating-buttons/base/widget-contact-button-base.php:1392
+#: modules/floating-buttons/base/widget-contact-button-base.php:1395
 #: modules/floating-buttons/base/widget-floating-bars-base.php:873
 msgid "Entrance Animation"
 msgstr "開始アニメーション"
@@ -9191,9 +9175,9 @@ msgstr "カスタムカラー"
 
 #: includes/widgets/icon-box.php:152 includes/widgets/icon.php:150
 #: includes/widgets/social-icons.php:285
-#: modules/floating-buttons/base/widget-contact-button-base.php:2086
-#: modules/floating-buttons/base/widget-contact-button-base.php:2177
-#: modules/floating-buttons/base/widget-contact-button-base.php:2870
+#: modules/floating-buttons/base/widget-contact-button-base.php:2089
+#: modules/floating-buttons/base/widget-contact-button-base.php:2180
+#: modules/floating-buttons/base/widget-contact-button-base.php:2873
 #: modules/floating-buttons/base/widget-floating-bars-base.php:845
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:119
 msgid "Rounded"
@@ -9228,7 +9212,7 @@ msgstr "コメント"
 msgid "Username"
 msgstr "ユーザー名"
 
-#: core/admin/feedback.php:110
+#: core/admin/feedback.php:121
 msgid "Other"
 msgstr "その他"
 
@@ -9239,17 +9223,17 @@ msgstr "拡張"
 #: includes/elements/column.php:388 includes/elements/container.php:776
 #: includes/elements/section.php:644
 #: modules/floating-buttons/base/widget-floating-bars-base.php:981
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1483
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1486
 #: assets/js/packages/editor-controls/editor-controls.js:14711
 #: assets/js/packages/editor-controls/editor-controls.strings.js:96
 msgid "Background Overlay"
 msgstr "背景オーバーレイ"
 
-#: core/admin/feedback.php:111
+#: core/admin/feedback.php:122
 msgid "Please share the reason"
 msgstr "理由を教えてください"
 
-#: core/admin/feedback.php:119
+#: core/admin/feedback.php:142
 msgid "Quick Feedback"
 msgstr "クイックフィードバック"
 
@@ -9273,7 +9257,7 @@ msgstr "購入ボタン"
 msgid "Play Counts"
 msgstr "再生回数"
 
-#: core/admin/feedback.php:97
+#: core/admin/feedback.php:108
 msgid "I couldn't get the plugin to work"
 msgstr "プラグインを動作させられませんでした"
 
@@ -9288,23 +9272,23 @@ msgstr "Elementor バージョン %s の詳細を表示"
 msgid "There is a new version of Elementor Page Builder available. <a href=\"%1$s\" class=\"thickbox open-plugin-details-modal\" aria-label=\"%2$s\">View version %3$s details</a> or <a href=\"%4$s\" class=\"update-link\" aria-label=\"%5$s\">update now</a>."
 msgstr "Elementor Page Builder の新バージョンをご利用いただけるようになりました。<a href=\"%1$s\" class=\"thickbox open-plugin-details-modal\" aria-label=\"%2$s\">バージョン %3$s の詳細を表示</a>するか、<a href=\"%4$s\" class=\"update-link\" aria-label=\"%5$s\">今すぐ更新しましょう</a>。"
 
-#: core/admin/feedback.php:101
+#: core/admin/feedback.php:112
 msgid "It's a temporary deactivation"
 msgstr "これは一時的な無効化です"
 
-#: core/admin/feedback.php:127
+#: core/admin/feedback.php:150
 msgid "If you have a moment, please share why you are deactivating Elementor:"
 msgstr "もし少しお時間をいただけるなら、Elementor を無効化しようとしている理由を教えて下さい。"
 
-#: core/admin/feedback.php:94
+#: core/admin/feedback.php:105
 msgid "Please share which plugin"
 msgstr "どちらのプラグインか教えてください"
 
-#: core/admin/feedback.php:93
+#: core/admin/feedback.php:104
 msgid "I found a better plugin"
 msgstr "もっと良いプラグインを見つけた"
 
-#: core/admin/feedback.php:89
+#: core/admin/feedback.php:100
 msgid "I no longer need the plugin"
 msgstr "プラグインが必要がなくなった"
 
@@ -9317,9 +9301,9 @@ msgstr "カスタム URL"
 #: includes/elements/section.php:533 includes/widgets/accordion.php:326
 #: includes/widgets/accordion.php:496 includes/widgets/common-base.php:905
 #: includes/widgets/toggle.php:358 includes/widgets/toggle.php:520
-#: modules/floating-buttons/base/widget-contact-button-base.php:1678
+#: modules/floating-buttons/base/widget-contact-button-base.php:1681
 #: modules/floating-buttons/base/widget-floating-bars-base.php:952
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1464
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1467
 #: assets/js/ai-admin.js:5322 assets/js/ai-gutenberg.js:5385
 #: assets/js/ai-media-library.js:5328 assets/js/ai-unify-product-images.js:5344
 #: assets/js/ai.js:5439
@@ -9370,8 +9354,8 @@ msgstr "画像カルーセル"
 #: includes/elements/column.php:893 includes/elements/container.php:1836
 #: includes/elements/section.php:1334 includes/widgets/common-base.php:863
 #: includes/widgets/counter.php:185
-#: modules/floating-buttons/base/widget-contact-button-base.php:1402
-#: modules/floating-buttons/base/widget-contact-button-base.php:2785
+#: modules/floating-buttons/base/widget-contact-button-base.php:1405
+#: modules/floating-buttons/base/widget-contact-button-base.php:2788
 #: modules/floating-buttons/base/widget-floating-bars-base.php:883
 #: modules/nested-accordion/widgets/nested-accordion.php:376
 msgid "Animation Duration"
@@ -9534,7 +9518,7 @@ msgstr "タイトル HTML タグ"
 
 #: includes/elements/column.php:842 includes/elements/container.php:1798
 #: includes/elements/section.php:1303 includes/widgets/common-base.php:825
-#: modules/floating-buttons/base/widget-contact-button-base.php:3116
+#: modules/floating-buttons/base/widget-contact-button-base.php:3119
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1522
 msgid "Add your custom class WITHOUT the dot. e.g: my-class"
 msgstr "カスタムクラス名をピリオド記号なしで追加してください。例: my-class"
@@ -9551,8 +9535,8 @@ msgstr "フォーム"
 #: includes/editor-templates/panel-elements.php:16 assets/js/editor.js:14858
 #: assets/js/editor.js:34747 assets/js/editor.js:34964
 #: assets/js/editor.js:53311
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1235
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:42
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1111
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:33
 #: assets/js/packages/editor-canvas/editor-canvas.js:9814
 #: assets/js/packages/editor-canvas/editor-canvas.strings.js:17
 #: assets/js/packages/editor-interactions/editor-interactions.js:1172
@@ -9599,8 +9583,8 @@ msgstr "要素"
 #: modules/atomic-widgets/elements/flexbox/flexbox.php:99
 #: modules/atomic-widgets/elements/grid/grid.php:101
 #: modules/usage/settings-reporter.php:13
-#: assets/js/agents-dashboard-widget.strings.js:257
-#: assets/js/agents-ready.strings.js:257 assets/js/editor.js:25910
+#: assets/js/agents-dashboard-widget.strings.js:258
+#: assets/js/agents-ready.strings.js:258 assets/js/editor.js:25910
 #: assets/js/editor.js:28875 assets/js/editor.js:52166
 #: assets/js/packages/editor-interactions/editor-interactions.js:912
 #: assets/js/packages/editor-interactions/editor-interactions.strings.js:70
@@ -9716,15 +9700,15 @@ msgstr "Google"
 #: includes/widgets/text-editor.php:181 includes/widgets/text-editor.php:429
 #: includes/widgets/traits/button-trait.php:71
 #: modules/element-cache/module.php:105
-#: modules/floating-buttons/base/widget-contact-button-base.php:1213
-#: modules/floating-buttons/base/widget-contact-button-base.php:1265
-#: modules/floating-buttons/base/widget-contact-button-base.php:1352
-#: modules/floating-buttons/base/widget-contact-button-base.php:1561
-#: modules/floating-buttons/base/widget-contact-button-base.php:1727
-#: modules/floating-buttons/base/widget-contact-button-base.php:2291
-#: modules/floating-buttons/base/widget-contact-button-base.php:2617
-#: modules/floating-buttons/base/widget-contact-button-base.php:2686
-#: modules/floating-buttons/base/widget-contact-button-base.php:2817
+#: modules/floating-buttons/base/widget-contact-button-base.php:1216
+#: modules/floating-buttons/base/widget-contact-button-base.php:1268
+#: modules/floating-buttons/base/widget-contact-button-base.php:1355
+#: modules/floating-buttons/base/widget-contact-button-base.php:1564
+#: modules/floating-buttons/base/widget-contact-button-base.php:1730
+#: modules/floating-buttons/base/widget-contact-button-base.php:2294
+#: modules/floating-buttons/base/widget-contact-button-base.php:2620
+#: modules/floating-buttons/base/widget-contact-button-base.php:2689
+#: modules/floating-buttons/base/widget-contact-button-base.php:2820
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:179
 #: modules/page-templates/module.php:299
 #: modules/shapes/widgets/text-path.php:203 assets/js/editor.js:29130
@@ -9744,7 +9728,7 @@ msgstr "デフォルト"
 #: includes/widgets/icon-box.php:251 includes/widgets/icon-box.php:280
 #: includes/widgets/image-box.php:221 includes/widgets/image-box.php:244
 #: includes/widgets/testimonial.php:224 includes/widgets/video.php:979
-#: modules/floating-buttons/base/widget-contact-button-base.php:2994
+#: modules/floating-buttons/base/widget-contact-button-base.php:2997
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1437
 #: assets/js/packages/editor-controls/editor-controls.js:10635
 #: assets/js/packages/editor-controls/editor-controls.js:16159
@@ -9765,9 +9749,9 @@ msgstr "上"
 #: includes/widgets/image-carousel.php:550
 #: includes/widgets/social-icons.php:333
 #: includes/widgets/traits/button-trait.php:262
-#: modules/floating-buttons/base/widget-contact-button-base.php:1140
-#: modules/floating-buttons/base/widget-contact-button-base.php:2406
-#: modules/floating-buttons/base/widget-contact-button-base.php:2948
+#: modules/floating-buttons/base/widget-contact-button-base.php:1143
+#: modules/floating-buttons/base/widget-contact-button-base.php:2409
+#: modules/floating-buttons/base/widget-contact-button-base.php:2951
 #: modules/floating-buttons/base/widget-floating-bars-base.php:456
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1057
 #: modules/shapes/widgets/text-path.php:185
@@ -9815,7 +9799,7 @@ msgstr "ウィジェットの検索..."
 #: includes/widgets/common-base.php:699 includes/widgets/counter.php:353
 #: includes/widgets/icon-box.php:255 includes/widgets/icon-box.php:288
 #: includes/widgets/image-box.php:252
-#: modules/floating-buttons/base/widget-contact-button-base.php:3002
+#: modules/floating-buttons/base/widget-contact-button-base.php:3005
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1441
 #: assets/js/packages/editor-controls/editor-controls.js:10645
 #: assets/js/packages/editor-controls/editor-controls.js:16174
@@ -9836,9 +9820,9 @@ msgstr "下"
 #: includes/widgets/image-carousel.php:549
 #: includes/widgets/social-icons.php:325
 #: includes/widgets/traits/button-trait.php:254
-#: modules/floating-buttons/base/widget-contact-button-base.php:1136
-#: modules/floating-buttons/base/widget-contact-button-base.php:2402
-#: modules/floating-buttons/base/widget-contact-button-base.php:2940
+#: modules/floating-buttons/base/widget-contact-button-base.php:1139
+#: modules/floating-buttons/base/widget-contact-button-base.php:2405
+#: modules/floating-buttons/base/widget-contact-button-base.php:2943
 #: modules/floating-buttons/base/widget-floating-bars-base.php:452
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1053
 #: modules/shapes/widgets/text-path.php:177
@@ -9882,14 +9866,14 @@ msgstr "左"
 #: modules/atomic-widgets/elements/grid/grid.php:137
 #: modules/floating-buttons/base/widget-contact-button-base.php:418
 #: modules/floating-buttons/base/widget-contact-button-base.php:933
-#: modules/floating-buttons/base/widget-contact-button-base.php:1061
+#: modules/floating-buttons/base/widget-contact-button-base.php:1064
 #: modules/floating-buttons/base/widget-floating-bars-base.php:164
 #: modules/floating-buttons/base/widget-floating-bars-base.php:350
 #: modules/floating-buttons/base/widget-floating-bars-base.php:568
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:264
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:407
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:643
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1099
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1102
 #: modules/shapes/widgets/text-path.php:158
 #: assets/js/packages/editor-controls/editor-controls.js:11140
 #: assets/js/packages/editor-controls/editor-controls.js:37552
@@ -9950,15 +9934,15 @@ msgstr "矢印"
 #: includes/widgets/image-carousel.php:775
 #: includes/widgets/image-gallery.php:290 includes/widgets/social-icons.php:213
 #: includes/widgets/social-icons.php:363
-#: modules/floating-buttons/base/widget-contact-button-base.php:1214
-#: modules/floating-buttons/base/widget-contact-button-base.php:1266
-#: modules/floating-buttons/base/widget-contact-button-base.php:1353
-#: modules/floating-buttons/base/widget-contact-button-base.php:1562
-#: modules/floating-buttons/base/widget-contact-button-base.php:1728
-#: modules/floating-buttons/base/widget-contact-button-base.php:2292
-#: modules/floating-buttons/base/widget-contact-button-base.php:2618
-#: modules/floating-buttons/base/widget-contact-button-base.php:2687
-#: modules/floating-buttons/base/widget-contact-button-base.php:2818
+#: modules/floating-buttons/base/widget-contact-button-base.php:1217
+#: modules/floating-buttons/base/widget-contact-button-base.php:1269
+#: modules/floating-buttons/base/widget-contact-button-base.php:1356
+#: modules/floating-buttons/base/widget-contact-button-base.php:1565
+#: modules/floating-buttons/base/widget-contact-button-base.php:1731
+#: modules/floating-buttons/base/widget-contact-button-base.php:2295
+#: modules/floating-buttons/base/widget-contact-button-base.php:2621
+#: modules/floating-buttons/base/widget-contact-button-base.php:2690
+#: modules/floating-buttons/base/widget-contact-button-base.php:2821
 #: modules/shapes/module.php:52 assets/js/editor.js:29135
 #: assets/js/packages/editor-controls/editor-controls.js:11809
 #: assets/js/packages/editor-controls/editor-controls.js:14397
@@ -10019,9 +10003,9 @@ msgstr "ヘルプ"
 #: includes/editor-templates/templates.php:530
 #: includes/editor-templates/templates.php:605
 #: includes/editor-templates/templates.php:617
-#: assets/js/agents-dashboard-widget.strings.js:60
-#: assets/js/agents-dashboard-widget.strings.js:65
-#: assets/js/agents-ready.strings.js:60 assets/js/agents-ready.strings.js:65
+#: assets/js/agents-dashboard-widget.strings.js:61
+#: assets/js/agents-dashboard-widget.strings.js:66
+#: assets/js/agents-ready.strings.js:61 assets/js/agents-ready.strings.js:66
 #: assets/js/e-home-screen.js:2988 assets/js/e-home-screen.strings.js:6
 #: assets/js/editor.js:27442 assets/js/editor.js:47416
 #: assets/js/element-manager-admin.js:1826
@@ -10118,13 +10102,13 @@ msgstr "メニューアンカー"
 #: assets/js/admin.strings.js:11 assets/js/admin.strings.js:15
 #: assets/js/admin.strings.js:19 assets/js/admin.strings.js:27
 #: assets/js/agents-dashboard-widget.strings.js:22
-#: assets/js/agents-dashboard-widget.strings.js:61
 #: assets/js/agents-dashboard-widget.strings.js:62
-#: assets/js/agents-dashboard-widget.strings.js:64
-#: assets/js/agents-dashboard-widget.strings.js:221
-#: assets/js/agents-ready.strings.js:22 assets/js/agents-ready.strings.js:61
-#: assets/js/agents-ready.strings.js:62 assets/js/agents-ready.strings.js:64
-#: assets/js/agents-ready.strings.js:221 assets/js/ai-admin.js:11759
+#: assets/js/agents-dashboard-widget.strings.js:63
+#: assets/js/agents-dashboard-widget.strings.js:65
+#: assets/js/agents-dashboard-widget.strings.js:222
+#: assets/js/agents-ready.strings.js:22 assets/js/agents-ready.strings.js:62
+#: assets/js/agents-ready.strings.js:63 assets/js/agents-ready.strings.js:65
+#: assets/js/agents-ready.strings.js:222 assets/js/ai-admin.js:11759
 #: assets/js/ai-admin.js:28043 assets/js/ai-gutenberg.js:11822
 #: assets/js/ai-gutenberg.js:28092 assets/js/ai-layout.js:1839
 #: assets/js/ai-media-library.js:11765 assets/js/ai-media-library.js:28051
@@ -10148,8 +10132,6 @@ msgstr "メニューアンカー"
 #: assets/js/import-export-customization-admin.js:1220
 #: assets/js/kit-elements-defaults-editor.js:804
 #: assets/js/kit-elements-defaults-editor.strings.js:11
-#: assets/js/packages/editor-audits/editor-audits.js:787
-#: assets/js/packages/editor-audits/editor-audits.strings.js:203
 #: assets/js/packages/editor-controls/editor-controls.js:11884
 #: assets/js/packages/editor-controls/editor-controls.strings.js:17
 #: assets/js/packages/editor-design-system/editor-design-system.js:452
@@ -10194,7 +10176,7 @@ msgstr "パーセント表示"
 msgid "Secondary Color"
 msgstr "サブカラー"
 
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1651
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1654
 msgid "Image Size"
 msgstr "画像サイズ"
 
@@ -10228,7 +10210,7 @@ msgstr "追加"
 
 #: includes/elements/column.php:832 includes/elements/container.php:1788
 #: includes/elements/section.php:1293 includes/widgets/common-base.php:816
-#: modules/floating-buttons/base/widget-contact-button-base.php:3107
+#: modules/floating-buttons/base/widget-contact-button-base.php:3110
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1513
 msgid "CSS Classes"
 msgstr "CSS クラス"
@@ -10243,10 +10225,10 @@ msgstr "リストアイテム #3"
 
 #: modules/floating-buttons/base/widget-contact-button-base.php:205
 #: modules/floating-buttons/base/widget-contact-button-base.php:235
-#: modules/floating-buttons/base/widget-contact-button-base.php:1319
-#: modules/floating-buttons/base/widget-contact-button-base.php:2019
-#: modules/floating-buttons/base/widget-contact-button-base.php:2628
-#: modules/floating-buttons/base/widget-contact-button-base.php:2697
+#: modules/floating-buttons/base/widget-contact-button-base.php:1322
+#: modules/floating-buttons/base/widget-contact-button-base.php:2022
+#: modules/floating-buttons/base/widget-contact-button-base.php:2631
+#: modules/floating-buttons/base/widget-contact-button-base.php:2700
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1141
 msgid "Icon Color"
 msgstr "アイコン色"
@@ -10279,9 +10261,9 @@ msgstr "Google マップ"
 #: includes/widgets/heading.php:49 includes/widgets/heading.php:177
 #: includes/widgets/heading.php:258
 #: modules/atomic-widgets/elements/atomic-heading/atomic-heading.php:40
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:849
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:854
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1295
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:852
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:857
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1298
 msgid "Heading"
 msgstr "見出し"
 
@@ -10346,8 +10328,8 @@ msgstr "画像"
 #: includes/widgets/video.php:653
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:252
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:343
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:932
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:987
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:935
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:990
 msgid "Choose Image"
 msgstr "画像の選択"
 
@@ -10375,12 +10357,12 @@ msgstr "終了ナンバー"
 
 #: core/common/modules/finder/categories/edit.php:30
 #: includes/controls/popover-toggle.php:68
-#: assets/js/agents-dashboard-widget.strings.js:66
 #: assets/js/agents-dashboard-widget.strings.js:67
-#: assets/js/agents-dashboard-widget.strings.js:91
+#: assets/js/agents-dashboard-widget.strings.js:68
 #: assets/js/agents-dashboard-widget.strings.js:92
-#: assets/js/agents-ready.strings.js:66 assets/js/agents-ready.strings.js:67
-#: assets/js/agents-ready.strings.js:91 assets/js/agents-ready.strings.js:92
+#: assets/js/agents-dashboard-widget.strings.js:93
+#: assets/js/agents-ready.strings.js:67 assets/js/agents-ready.strings.js:68
+#: assets/js/agents-ready.strings.js:92 assets/js/agents-ready.strings.js:93
 #: assets/js/ai-admin.js:6272 assets/js/ai-admin.js:6278
 #: assets/js/ai-admin.js:12279 assets/js/ai-gutenberg.js:6335
 #: assets/js/ai-gutenberg.js:6341 assets/js/ai-gutenberg.js:12336
@@ -10401,41 +10383,41 @@ msgstr "編集"
 #: includes/widgets/button.php:126
 #: modules/atomic-widgets/elements/atomic-button/atomic-button.php:37
 #: modules/floating-buttons/base/widget-floating-bars-base.php:567
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1098
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1101
 msgid "Button"
 msgstr "ボタン"
 
 #: includes/widgets/heading.php:218 includes/widgets/traits/button-trait.php:35
-#: modules/floating-buttons/base/widget-contact-button-base.php:1120
-#: modules/floating-buttons/base/widget-contact-button-base.php:1545
-#: modules/floating-buttons/base/widget-contact-button-base.php:1927
-#: modules/floating-buttons/base/widget-contact-button-base.php:2277
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1407
+#: modules/floating-buttons/base/widget-contact-button-base.php:1123
+#: modules/floating-buttons/base/widget-contact-button-base.php:1548
+#: modules/floating-buttons/base/widget-contact-button-base.php:1930
+#: modules/floating-buttons/base/widget-contact-button-base.php:2280
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1410
 msgid "Small"
 msgstr "小"
 
 #: includes/widgets/heading.php:219 includes/widgets/traits/button-trait.php:36
-#: modules/floating-buttons/base/widget-contact-button-base.php:1121
-#: modules/floating-buttons/base/widget-contact-button-base.php:1546
-#: modules/floating-buttons/base/widget-contact-button-base.php:1928
-#: modules/floating-buttons/base/widget-contact-button-base.php:2278
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1408
+#: modules/floating-buttons/base/widget-contact-button-base.php:1124
+#: modules/floating-buttons/base/widget-contact-button-base.php:1549
+#: modules/floating-buttons/base/widget-contact-button-base.php:1931
+#: modules/floating-buttons/base/widget-contact-button-base.php:2281
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1411
 msgid "Medium"
 msgstr "中"
 
 #: includes/widgets/heading.php:220 includes/widgets/traits/button-trait.php:37
-#: modules/floating-buttons/base/widget-contact-button-base.php:1122
-#: modules/floating-buttons/base/widget-contact-button-base.php:1547
-#: modules/floating-buttons/base/widget-contact-button-base.php:1929
-#: modules/floating-buttons/base/widget-contact-button-base.php:2279
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1409
+#: modules/floating-buttons/base/widget-contact-button-base.php:1125
+#: modules/floating-buttons/base/widget-contact-button-base.php:1550
+#: modules/floating-buttons/base/widget-contact-button-base.php:1932
+#: modules/floating-buttons/base/widget-contact-button-base.php:2282
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1412
 msgid "Large"
 msgstr "大"
 
 #: includes/widgets/icon-box.php:237
 #: includes/widgets/traits/button-trait.php:139
-#: modules/floating-buttons/base/widget-contact-button-base.php:1132
-#: modules/floating-buttons/base/widget-contact-button-base.php:2398
+#: modules/floating-buttons/base/widget-contact-button-base.php:1135
+#: modules/floating-buttons/base/widget-contact-button-base.php:2401
 #: modules/floating-buttons/base/widget-floating-bars-base.php:576
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1286
 msgid "Icon Position"
@@ -10466,14 +10448,14 @@ msgstr "アコーディオンアイテム"
 #: includes/widgets/social-icons.php:400 includes/widgets/star-rating.php:335
 #: includes/widgets/text-editor.php:479
 #: includes/widgets/traits/button-trait.php:114 includes/widgets/video.php:837
-#: modules/floating-buttons/base/widget-contact-button-base.php:1116
-#: modules/floating-buttons/base/widget-contact-button-base.php:1541
-#: modules/floating-buttons/base/widget-contact-button-base.php:1923
-#: modules/floating-buttons/base/widget-contact-button-base.php:2273
+#: modules/floating-buttons/base/widget-contact-button-base.php:1119
+#: modules/floating-buttons/base/widget-contact-button-base.php:1544
+#: modules/floating-buttons/base/widget-contact-button-base.php:1926
+#: modules/floating-buttons/base/widget-contact-button-base.php:2276
 #: modules/floating-buttons/base/widget-floating-bars-base.php:490
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1088
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1313
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1403
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1406
 #: modules/nested-accordion/widgets/nested-accordion.php:612
 #: modules/nested-tabs/widgets/nested-tabs.php:900
 #: modules/shapes/widgets/text-path.php:251
@@ -10532,7 +10514,7 @@ msgstr "アイコン"
 #: modules/floating-buttons/base/widget-contact-button-base.php:518
 #: modules/floating-buttons/base/widget-contact-button-base.php:628
 #: modules/floating-buttons/base/widget-contact-button-base.php:693
-#: modules/floating-buttons/base/widget-contact-button-base.php:2527
+#: modules/floating-buttons/base/widget-contact-button-base.php:2530
 #: modules/floating-buttons/base/widget-floating-bars-base.php:230
 #: modules/floating-buttons/base/widget-floating-bars-base.php:297
 #: assets/js/element-manager-admin.js:1772
@@ -10591,7 +10573,7 @@ msgstr "アラート"
 #: includes/elements/section.php:231 includes/managers/controls.php:338
 #: includes/managers/elements.php:301 includes/widgets/common-base.php:306
 #: includes/widgets/icon-list.php:117
-#: modules/floating-buttons/base/widget-contact-button-base.php:2928
+#: modules/floating-buttons/base/widget-contact-button-base.php:2931
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1425
 #: modules/nested-accordion/widgets/nested-accordion.php:116
 #: assets/js/editor.js:53457
@@ -10600,7 +10582,7 @@ msgstr "アラート"
 msgid "Layout"
 msgstr "レイアウト"
 
-#: core/base/document.php:2029
+#: core/base/document.php:2061
 #: core/kits/documents/tabs/settings-lightbox.php:96
 #: core/kits/documents/tabs/settings-lightbox.php:100
 #: core/kits/documents/tabs/settings-lightbox.php:117
@@ -10623,8 +10605,8 @@ msgstr "レイアウト"
 #: modules/atomic-widgets/elements/atomic-heading/atomic-heading.php:85
 #: modules/floating-buttons/base/widget-contact-button-base.php:129
 #: modules/floating-buttons/base/widget-contact-button-base.php:210
-#: modules/floating-buttons/base/widget-contact-button-base.php:2314
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:869
+#: modules/floating-buttons/base/widget-contact-button-base.php:2317
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:872
 #: modules/nested-accordion/widgets/nested-accordion.php:124
 #: modules/nested-accordion/widgets/nested-accordion.php:572
 #: modules/nested-tabs/widgets/nested-tabs.php:118
@@ -10638,26 +10620,26 @@ msgstr "タイトル"
 #: includes/controls/groups/background.php:174 includes/widgets/alert.php:218
 #: includes/widgets/image.php:632 includes/widgets/progress.php:320
 #: includes/widgets/tabs.php:346 includes/widgets/video.php:894
-#: modules/floating-buttons/base/widget-contact-button-base.php:1237
-#: modules/floating-buttons/base/widget-contact-button-base.php:1289
-#: modules/floating-buttons/base/widget-contact-button-base.php:1330
-#: modules/floating-buttons/base/widget-contact-button-base.php:1376
-#: modules/floating-buttons/base/widget-contact-button-base.php:1692
-#: modules/floating-buttons/base/widget-contact-button-base.php:1962
-#: modules/floating-buttons/base/widget-contact-button-base.php:1998
-#: modules/floating-buttons/base/widget-contact-button-base.php:2031
-#: modules/floating-buttons/base/widget-contact-button-base.php:2135
-#: modules/floating-buttons/base/widget-contact-button-base.php:2161
-#: modules/floating-buttons/base/widget-contact-button-base.php:2370
-#: modules/floating-buttons/base/widget-contact-button-base.php:2657
-#: modules/floating-buttons/base/widget-contact-button-base.php:2726
-#: modules/floating-buttons/base/widget-contact-button-base.php:2813
-#: modules/floating-buttons/base/widget-contact-button-base.php:2827
+#: modules/floating-buttons/base/widget-contact-button-base.php:1240
+#: modules/floating-buttons/base/widget-contact-button-base.php:1292
+#: modules/floating-buttons/base/widget-contact-button-base.php:1333
+#: modules/floating-buttons/base/widget-contact-button-base.php:1379
+#: modules/floating-buttons/base/widget-contact-button-base.php:1695
+#: modules/floating-buttons/base/widget-contact-button-base.php:1965
+#: modules/floating-buttons/base/widget-contact-button-base.php:2001
+#: modules/floating-buttons/base/widget-contact-button-base.php:2034
+#: modules/floating-buttons/base/widget-contact-button-base.php:2138
+#: modules/floating-buttons/base/widget-contact-button-base.php:2164
+#: modules/floating-buttons/base/widget-contact-button-base.php:2373
+#: modules/floating-buttons/base/widget-contact-button-base.php:2660
+#: modules/floating-buttons/base/widget-contact-button-base.php:2729
+#: modules/floating-buttons/base/widget-contact-button-base.php:2816
+#: modules/floating-buttons/base/widget-contact-button-base.php:2830
 #: modules/floating-buttons/base/widget-floating-bars-base.php:674
 #: modules/floating-buttons/base/widget-floating-bars-base.php:708
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1110
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1155
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1128
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1131
 #: modules/nested-tabs/widgets/nested-tabs.php:511
 #: modules/nested-tabs/widgets/nested-tabs.php:569
 #: modules/nested-tabs/widgets/nested-tabs.php:653
@@ -10719,11 +10701,11 @@ msgstr "カラム位置"
 #: includes/elements/column.php:189 includes/elements/section.php:407
 #: includes/elements/section.php:426 includes/widgets/counter.php:349
 #: includes/widgets/icon-box.php:284 includes/widgets/image-box.php:248
-#: modules/floating-buttons/base/widget-contact-button-base.php:2998
+#: modules/floating-buttons/base/widget-contact-button-base.php:3001
 msgid "Middle"
 msgstr "中央"
 
-#: core/base/document.php:2021
+#: core/base/document.php:2053
 #: core/common/modules/finder/categories/settings.php:49
 msgid "General Settings"
 msgstr "一般設定"
@@ -10742,11 +10724,11 @@ msgstr "一般設定"
 #: includes/widgets/image-carousel.php:475
 #: includes/widgets/image-carousel.php:506
 #: includes/widgets/image-gallery.php:211 includes/widgets/image.php:236
-#: modules/floating-buttons/base/widget-contact-button-base.php:3047
+#: modules/floating-buttons/base/widget-contact-button-base.php:3050
 #: modules/floating-buttons/base/widget-floating-bars-base.php:763
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1455
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1556
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1614
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1559
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1617
 #: modules/nested-accordion/widgets/nested-accordion.php:318
 #: modules/styleguide/module.php:132 assets/js/app.js:11213
 #: assets/js/packages/editor-interactions/editor-interactions.js:1546
@@ -10768,11 +10750,11 @@ msgstr "はい"
 #: includes/widgets/image-carousel.php:476
 #: includes/widgets/image-carousel.php:507
 #: includes/widgets/image-gallery.php:212 includes/widgets/image.php:237
-#: modules/floating-buttons/base/widget-contact-button-base.php:3048
+#: modules/floating-buttons/base/widget-contact-button-base.php:3051
 #: modules/floating-buttons/base/widget-floating-bars-base.php:764
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1456
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1557
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1615
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1560
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1618
 #: modules/nested-accordion/widgets/nested-accordion.php:319
 #: modules/styleguide/module.php:131
 #: assets/js/packages/editor-interactions/editor-interactions.js:1545
@@ -10786,7 +10768,7 @@ msgstr "いいえ"
 #: includes/widgets/alert.php:118 includes/widgets/progress.php:168
 #: includes/widgets/traits/button-trait.php:67
 #: modules/floating-buttons/base/widget-floating-bars-base.php:563
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1094
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1097
 #: assets/js/editor.js:44343
 #: assets/js/packages/editor-controls/editor-controls.js:11472
 #: assets/js/packages/editor-controls/editor-controls.js:16462
@@ -10841,10 +10823,10 @@ msgstr "情報"
 #: includes/widgets/image-box.php:156 includes/widgets/image-box.php:709
 #: includes/widgets/image-carousel.php:417
 #: modules/atomic-widgets/elements/atomic-form/atomic-form.php:317
-#: modules/floating-buttons/base/widget-contact-button-base.php:2342
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:895
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:900
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1351
+#: modules/floating-buttons/base/widget-contact-button-base.php:2345
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:898
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:903
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1354
 msgid "Description"
 msgstr "説明"
 
@@ -10907,16 +10889,16 @@ msgstr "配置"
 #: includes/widgets/tabs.php:465 includes/widgets/toggle.php:370
 #: includes/widgets/toggle.php:463 includes/widgets/toggle.php:531
 #: includes/widgets/video.php:821
-#: modules/floating-buttons/base/widget-contact-button-base.php:1888
-#: modules/floating-buttons/base/widget-contact-button-base.php:2287
-#: modules/floating-buttons/base/widget-contact-button-base.php:2300
-#: modules/floating-buttons/base/widget-contact-button-base.php:2538
+#: modules/floating-buttons/base/widget-contact-button-base.php:1891
+#: modules/floating-buttons/base/widget-contact-button-base.php:2290
+#: modules/floating-buttons/base/widget-contact-button-base.php:2303
+#: modules/floating-buttons/base/widget-contact-button-base.php:2541
 #: modules/floating-buttons/base/widget-floating-bars-base.php:422
 #: modules/floating-buttons/base/widget-floating-bars-base.php:540
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1074
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1275
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1207
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1392
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1210
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1395
 #: modules/nested-accordion/widgets/nested-accordion.php:695
 #: modules/nested-accordion/widgets/nested-accordion.php:758
 #: modules/nested-tabs/widgets/nested-tabs.php:749
@@ -10986,7 +10968,7 @@ msgctxt "Background Control"
 msgid "Repeat"
 msgstr "繰り返し"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:1846
+#: modules/floating-buttons/base/widget-contact-button-base.php:1849
 msgid "Chat Background Color"
 msgstr "バーの背景色"
 
@@ -10996,7 +10978,7 @@ msgstr "ボックス"
 
 #: includes/widgets/common-base.php:136 includes/widgets/icon-box.php:153
 #: includes/widgets/icon.php:151 includes/widgets/social-icons.php:286
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1678
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1681
 #: modules/shapes/module.php:45
 msgid "Circle"
 msgstr "円"
@@ -11029,7 +11011,7 @@ msgstr "クールな番号"
 #: includes/widgets/text-editor.php:266
 #: includes/widgets/traits/button-trait.php:258
 #: includes/widgets/traits/button-trait.php:287 includes/widgets/video.php:978
-#: modules/floating-buttons/base/widget-contact-button-base.php:2944
+#: modules/floating-buttons/base/widget-contact-button-base.php:2947
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1193
 #: modules/nested-accordion/widgets/nested-accordion.php:186
 #: modules/nested-tabs/widgets/nested-tabs.php:243
@@ -11060,7 +11042,7 @@ msgstr "中央"
 msgid "Dashed"
 msgstr "破線"
 
-#: core/admin/admin.php:230 core/admin/admin.php:238 core/base/document.php:664
+#: core/admin/admin.php:230 core/admin/admin.php:238 core/base/document.php:666
 #: modules/admin-bar/module.php:124 modules/gutenberg/module.php:104
 #: modules/gutenberg/module.php:115 modules/gutenberg/module.php:137
 #: assets/js/e-wc-product-editor.js:147
@@ -11082,8 +11064,8 @@ msgstr "Elementor で編集"
 #: modules/history/views/history-panel-template.php:23
 #: modules/history/views/revisions-panel-template.php:38
 #: modules/mcp/module.php:210 assets/js/app-packages.js:3828
-#: assets/js/app.js:2779 assets/js/packages/editor-audits/editor-audits.js:843
-#: assets/js/packages/editor-audits/editor-audits.strings.js:216
+#: assets/js/app.js:2779 assets/js/packages/editor-audits/editor-audits.js:720
+#: assets/js/packages/editor-audits/editor-audits.strings.js:201
 msgid "Elementor"
 msgstr "Elementor"
 
@@ -11093,7 +11075,7 @@ msgstr "例: About"
 
 #: includes/elements/container.php:399 includes/elements/section.php:254
 #: includes/widgets/common-base.php:356 includes/widgets/icon-list.php:216
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1554
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1557
 msgid "Full Width"
 msgstr "全幅"
 
@@ -11277,14 +11259,14 @@ msgstr "項目を切り替え"
 #: includes/widgets/icon.php:348 includes/widgets/social-icons.php:419
 #: includes/widgets/toggle.php:418 includes/widgets/toggle.php:564
 #: includes/widgets/traits/button-trait.php:498
-#: modules/floating-buttons/base/widget-contact-button-base.php:1461
-#: modules/floating-buttons/base/widget-contact-button-base.php:2186
-#: modules/floating-buttons/base/widget-contact-button-base.php:2201
-#: modules/floating-buttons/base/widget-contact-button-base.php:2749
-#: modules/floating-buttons/base/widget-contact-button-base.php:2889
+#: modules/floating-buttons/base/widget-contact-button-base.php:1464
+#: modules/floating-buttons/base/widget-contact-button-base.php:2189
+#: modules/floating-buttons/base/widget-contact-button-base.php:2204
+#: modules/floating-buttons/base/widget-contact-button-base.php:2752
+#: modules/floating-buttons/base/widget-contact-button-base.php:2892
 #: modules/floating-buttons/base/widget-floating-bars-base.php:857
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1241
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1179
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1182
 #: modules/nested-accordion/widgets/nested-accordion.php:483
 #: modules/nested-accordion/widgets/nested-accordion.php:547
 #: modules/nested-tabs/widgets/nested-tabs.php:706
@@ -11303,7 +11285,7 @@ msgstr "パディング"
 #: includes/widgets/icon-list.php:630
 #: includes/widgets/traits/button-trait.php:58
 #: modules/floating-buttons/base/widget-contact-button-base.php:145
-#: modules/floating-buttons/base/widget-contact-button-base.php:1044
+#: modules/floating-buttons/base/widget-contact-button-base.php:1047
 #: modules/floating-buttons/base/widget-floating-bars-base.php:63
 #: modules/floating-buttons/base/widget-floating-bars-base.php:151
 #: modules/floating-buttons/base/widget-floating-bars-base.php:337
@@ -11360,7 +11342,7 @@ msgstr "この ID は1ページ内で使う CSS ID になります。# は含め
 #: includes/widgets/common-base.php:351 includes/widgets/divider.php:443
 #: includes/widgets/icon-list.php:348 includes/widgets/image-box.php:367
 #: includes/widgets/image.php:289
-#: modules/floating-buttons/base/widget-contact-button-base.php:2842
+#: modules/floating-buttons/base/widget-contact-button-base.php:2845
 #: modules/nested-tabs/widgets/nested-tabs.php:317
 #: modules/shapes/widgets/text-path.php:540
 #: modules/shapes/widgets/text-path.php:611
@@ -11387,7 +11369,7 @@ msgstr "スライド"
 #: modules/floating-buttons/base/widget-contact-button-base.php:121
 #: modules/floating-buttons/base/widget-contact-button-base.php:209
 #: modules/floating-buttons/base/widget-contact-button-base.php:653
-#: modules/floating-buttons/base/widget-contact-button-base.php:1737
+#: modules/floating-buttons/base/widget-contact-button-base.php:1740
 #: assets/js/app.js:13847 assets/js/editor.js:44342
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.js:6132
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:303
@@ -11476,7 +11458,7 @@ msgstr "権限グループの除外"
 #: modules/floating-buttons/base/widget-contact-button-base.php:519
 #: modules/floating-buttons/base/widget-contact-button-base.php:629
 #: modules/floating-buttons/base/widget-contact-button-base.php:694
-#: modules/floating-buttons/base/widget-contact-button-base.php:2528
+#: modules/floating-buttons/base/widget-contact-button-base.php:2531
 #: modules/floating-buttons/base/widget-floating-bars-base.php:231
 #: modules/floating-buttons/base/widget-floating-bars-base.php:298
 #: assets/js/packages/editor-controls/editor-controls.js:8839
@@ -11550,8 +11532,8 @@ msgstr "テーマ"
 #: core/admin/admin.php:249
 #: core/editor/loader/templates/editor-body-view.php:23
 #: includes/editor-templates/templates.php:66 modules/gutenberg/module.php:126
-#: assets/js/agents-dashboard-widget.strings.js:108
-#: assets/js/agents-ready.strings.js:108 assets/js/ai-admin.js:12895
+#: assets/js/agents-dashboard-widget.strings.js:109
+#: assets/js/agents-ready.strings.js:109 assets/js/ai-admin.js:12895
 #: assets/js/ai-gutenberg.js:12955 assets/js/ai-media-library.js:12895
 #: assets/js/ai-unify-product-images.js:12917 assets/js/ai.js:12997
 #: assets/js/app-packages.js:5008 assets/js/app.js:7806
@@ -11581,7 +11563,7 @@ msgstr "番号接頭辞"
 #: core/dynamic-tags/tag.php:88 includes/elements/column.php:768
 #: includes/elements/section.php:1224 includes/managers/controls.php:336
 #: includes/settings/settings.php:224 includes/settings/settings.php:227
-#: modules/floating-buttons/base/widget-contact-button-base.php:2921
+#: modules/floating-buttons/base/widget-contact-button-base.php:2924
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1419
 #: modules/floating-buttons/module.php:71
 #: modules/floating-buttons/module.php:76 assets/js/app.js:22206
@@ -11591,8 +11573,8 @@ msgid "Advanced"
 msgstr "高度な設定"
 
 #: includes/widgets/divider.php:605 includes/widgets/icon-list.php:323
-#: modules/floating-buttons/base/widget-contact-button-base.php:2552
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1218
+#: modules/floating-buttons/base/widget-contact-button-base.php:2555
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1221
 msgid "Weight"
 msgstr "太字"
 
@@ -11616,13 +11598,13 @@ msgstr "基本"
 msgid "Narrow"
 msgstr "幅狭"
 
-#: modules/floating-buttons/base/widget-contact-button-base.php:1209
-#: modules/floating-buttons/base/widget-contact-button-base.php:1261
-#: modules/floating-buttons/base/widget-contact-button-base.php:1348
-#: modules/floating-buttons/base/widget-contact-button-base.php:1557
-#: modules/floating-buttons/base/widget-contact-button-base.php:1723
-#: modules/floating-buttons/base/widget-contact-button-base.php:2613
-#: modules/floating-buttons/base/widget-contact-button-base.php:2682
+#: modules/floating-buttons/base/widget-contact-button-base.php:1212
+#: modules/floating-buttons/base/widget-contact-button-base.php:1264
+#: modules/floating-buttons/base/widget-contact-button-base.php:1351
+#: modules/floating-buttons/base/widget-contact-button-base.php:1560
+#: modules/floating-buttons/base/widget-contact-button-base.php:1726
+#: modules/floating-buttons/base/widget-contact-button-base.php:2616
+#: modules/floating-buttons/base/widget-contact-button-base.php:2685
 #: assets/js/styleguide-app-initiator.js:3611
 #: assets/js/styleguide-app-initiator.strings.js:8
 #: assets/js/styleguide.strings.js:8
@@ -11640,14 +11622,14 @@ msgstr "テキストの配置"
 #: includes/editor-templates/hotkeys.php:131
 #: includes/editor-templates/navigator.php:35 includes/elements/section.php:511
 #: includes/elements/section.php:519 assets/js/editor.js:8435
-#: assets/js/packages/editor-app-bar/editor-app-bar.js:1594
-#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:58
+#: assets/js/packages/editor-app-bar/editor-app-bar.js:1449
+#: assets/js/packages/editor-app-bar/editor-app-bar.strings.js:48
 msgid "Structure"
 msgstr "構造"
 
 #: includes/widgets/icon-box.php:151 includes/widgets/icon.php:149
 #: includes/widgets/social-icons.php:284
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1679
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1682
 #: assets/js/ai-admin.js:5375 assets/js/ai-gutenberg.js:5438
 #: assets/js/ai-media-library.js:5381 assets/js/ai-unify-product-images.js:5397
 #: assets/js/ai.js:5492
@@ -11763,24 +11745,24 @@ msgstr "タブタイトル"
 #: includes/widgets/testimonial.php:427 includes/widgets/text-editor.php:348
 #: includes/widgets/traits/button-trait.php:344
 #: includes/widgets/traits/button-trait.php:397
-#: modules/floating-buttons/base/widget-contact-button-base.php:1583
-#: modules/floating-buttons/base/widget-contact-button-base.php:1615
-#: modules/floating-buttons/base/widget-contact-button-base.php:1746
-#: modules/floating-buttons/base/widget-contact-button-base.php:1777
-#: modules/floating-buttons/base/widget-contact-button-base.php:1808
-#: modules/floating-buttons/base/widget-contact-button-base.php:2116
-#: modules/floating-buttons/base/widget-contact-button-base.php:2323
-#: modules/floating-buttons/base/widget-contact-button-base.php:2351
-#: modules/floating-buttons/base/widget-contact-button-base.php:2644
-#: modules/floating-buttons/base/widget-contact-button-base.php:2713
+#: modules/floating-buttons/base/widget-contact-button-base.php:1586
+#: modules/floating-buttons/base/widget-contact-button-base.php:1618
+#: modules/floating-buttons/base/widget-contact-button-base.php:1749
+#: modules/floating-buttons/base/widget-contact-button-base.php:1780
+#: modules/floating-buttons/base/widget-contact-button-base.php:1811
+#: modules/floating-buttons/base/widget-contact-button-base.php:2119
+#: modules/floating-buttons/base/widget-contact-button-base.php:2326
+#: modules/floating-buttons/base/widget-contact-button-base.php:2354
+#: modules/floating-buttons/base/widget-contact-button-base.php:2647
+#: modules/floating-buttons/base/widget-contact-button-base.php:2716
 #: modules/floating-buttons/base/widget-floating-bars-base.php:663
 #: modules/floating-buttons/base/widget-floating-bars-base.php:697
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1381
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1401
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1108
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1304
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1332
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1360
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1111
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1307
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1335
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1363
 msgid "Text Color"
 msgstr "文字色"
 
@@ -11832,14 +11814,14 @@ msgstr "XXL"
 
 #: core/experiments/manager.php:466 core/experiments/manager.php:759
 #: modules/element-cache/module.php:107
-#: modules/floating-buttons/base/widget-contact-button-base.php:1312
+#: modules/floating-buttons/base/widget-contact-button-base.php:1315
 #: modules/nested-accordion/widgets/nested-accordion.php:676
 #: modules/nested-accordion/widgets/nested-accordion.php:739
 #: modules/nested-tabs/widgets/nested-tabs.php:634
 #: modules/nested-tabs/widgets/nested-tabs.php:814
 #: modules/nested-tabs/widgets/nested-tabs.php:976
-#: assets/js/agents-dashboard-widget.strings.js:102
-#: assets/js/agents-ready.strings.js:102 assets/js/editor.js:54857
+#: assets/js/agents-dashboard-widget.strings.js:103
+#: assets/js/agents-ready.strings.js:103 assets/js/editor.js:54857
 #: assets/js/element-manager-admin.js:1956
 #: assets/js/element-manager-admin.strings.js:31
 msgid "Active"
@@ -11860,7 +11842,7 @@ msgstr "メインの色"
 #: core/kits/documents/tabs/settings-layout.php:55
 #: includes/elements/container.php:394 includes/elements/section.php:249
 #: includes/widgets/video.php:954
-#: modules/link-in-bio/base/widget-link-in-bio-base.php:1590
+#: modules/link-in-bio/base/widget-link-in-bio-base.php:1593
 msgid "Content Width"
 msgstr "コンテンツ幅"
 
@@ -11880,8 +11862,8 @@ msgstr "点線"
 
 #: includes/widgets/icon-box.php:346
 #: includes/widgets/traits/button-trait.php:173
-#: modules/floating-buttons/base/widget-contact-button-base.php:1162
-#: modules/floating-buttons/base/widget-contact-button-base.php:2418
+#: modules/floating-buttons/base/widget-contact-button-base.php:1165
+#: modules/floating-buttons/base/widget-contact-button-base.php:2421
 #: modules/floating-buttons/base/widget-floating-bars-base.php:606
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1331
 msgid "Icon Spacing"
@@ -11935,12 +11917,12 @@ msgstr "リスト項目2"
 #: includes/widgets/image.php:439 includes/widgets/text-editor.php:341
 #: includes/widgets/traits/button-trait.php:336
 #: modules/atomic-widgets/elements/atomic-form/atomic-form.php:205
-#: modules/floating-buttons/base/widget-contact-button-base.php:1201
-#: modules/floating-buttons/base/widget-contact-button-base.php:1407
-#: modules/floating-buttons/base/widget-contact-button-base.php:1979
-#: modules/floating-buttons/base/widget-contact-button-base.php:2474
-#: modules/floating-buttons/base/widget-contact-button-base.php:2605
-#: modules/floating-buttons/base/widget-contact-button-base.php:2790
+#: modules/floating-buttons/base/widget-contact-button-base.php:1204
+#: modules/floating-buttons/base/widget-contact-button-base.php:1410
+#: modules/floating-buttons/base/widget-contact-button-base.php:1982
+#: modules/floating-buttons/base/widget-contact-button-base.php:2477
+#: modules/floating-buttons/base/widget-contact-button-base.php:2608
+#: modules/floating-buttons/base/widget-contact-button-base.php:2793
 #: modules/floating-buttons/base/widget-floating-bars-base.php:656
 #: modules/floating-buttons/base/widget-floating-bars-base.php:888
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1374
@@ -11966,7 +11948,7 @@ msgstr "進行状況バー"
 #: includes/elements/column.php:929 includes/elements/container.php:1879
 #: includes/elements/section.php:1371 includes/managers/controls.php:337
 #: includes/widgets/common-base.php:1329
-#: modules/floating-buttons/base/widget-contact-button-base.php:3061
+#: modules/floating-buttons/base/widget-contact-button-base.php:3064
 #: modules/floating-buttons/base/widget-floating-bars-base.php:1467
 msgid "Responsive"
 msgstr "レスポンシブ"

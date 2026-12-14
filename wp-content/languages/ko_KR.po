@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-10 08:24:34+0000\n"
+"PO-Revision-Date: 2026-12-14 06:22:20+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -314,6 +314,456 @@ msgstr "밝음"
 msgctxt "Text shadow name"
 msgid "Strong"
 msgstr "강함"
+
+#: wp-includes/js/dist/editor.js:109706 wp-admin/includes/image-edit.php:178
+msgid "Restore original image"
+msgstr "원본 이미지 복원"
+
+#: wp-includes/js/dist/editor.js:55201
+#: wp-includes/js/dist/script-modules/core-fields/page.js:1136
+#: wp-admin/includes/file.php:40
+msgid "Privacy Policy Page"
+msgstr "개인정보처리방침 페이지"
+
+#. translators: %s: state name, e.g. "Hover" or "Tablet".
+#. translators: %s: Importer name.
+#. translators: %s: Plugin name and version.
+#. translators: %s: Plugin name.
+#: wp-includes/js/dist/block-editor.js:127720 wp-admin/import.php:209
+#: wp-admin/includes/class-wp-plugin-install-list-table.php:657
+#: wp-admin/includes/class-wp-plugin-install-list-table.php:909
+#: wp-admin/includes/class-wp-plugins-list-table.php:1292
+#: wp-admin/includes/class-wp-plugins-list-table.php:1784
+msgid "More information about %s"
+msgstr "%s에 대한 추가 정보"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:485
+msgid "Column styles keyed by field id, for the columns listed in the view fields. The primary column (title, media, and description fields) ignores these styles; in the table layout it takes the width left over by the other columns, or the last column does when there is no primary column."
+msgstr "보기 필드에 나열된 열에 대한, 필드 ID를 키로 하는 열 스타일입니다. 기본 열(제목, 미디어, 설명 필드)은 이 스타일을 무시하며, 테이블 레이아웃에서는 다른 열이 차지하고 남은 너비를 사용하고, 기본 열이 없으면 마지막 열이 사용합니다."
+
+#: wp-includes/user.php:4036 wp-admin/user-edit.php:612
+msgctxt "user email change"
+msgid "Cancel request"
+msgstr "사용자 이메일 변경 요청 취소"
+
+#: wp-includes/view-config.php:389 wp-includes/js/dist/block-editor.js:13489
+#: wp-includes/js/dist/edit-site.js:81306
+msgid "Site patterns"
+msgstr "사이트 패턴"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:95
+msgid "Sorry, you are not allowed to read the actions of this entity."
+msgstr "죄송합니다. 이 엔티티의 액션을 읽을 권한이 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:196
+msgid "The actions registered for the entity, in registration order."
+msgstr "등록 순서대로 정렬된, 이 엔티티에 등록된 액션입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:202
+msgid "The script modules providing the JavaScript parts of the actions, each with the ids of the actions it applies to."
+msgstr "액션의 JavaScript 부분을 제공하는 스크립트 모듈과, 각 모듈이 적용되는 액션의 ID입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:209
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:215
+msgid "The id of the script module."
+msgstr "스크립트 모듈의 ID입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:213
+msgid "The ids of the actions the script module applies to."
+msgstr "스크립트 모듈이 적용되는 액션의 ID입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:248
+msgid "The unique identifier of the action."
+msgstr "액션의 고유 식별자입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:252
+msgid "Who registered the action: `core`, or the slug of a plugin or theme."
+msgstr "액션을 등록한 주체: `core` 또는 플러그인이나 테마의 슬러그입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:256
+msgid "Who registered the action."
+msgstr "액션을 등록한 주체입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:262
+msgid "The label of the action."
+msgstr "액션의 레이블입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:266
+msgid "Whether the action is a primary action."
+msgstr "액션이 주요 액션인지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:270
+msgid "Whether the action can be performed on several items at once."
+msgstr "액션을 여러 항목에 한꺼번에 실행할 수 있는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:274
+msgid "Whether the action is disabled."
+msgstr "액션이 비활성화되어 있는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:278
+msgid "The context the action is limited to, such as `list` for the lists of items. Without it, the action shows everywhere."
+msgstr "액션이 제한되는 컨텍스트이며, 항목 목록의 `list` 등이 있습니다. 지정하지 않으면 액션이 모든 곳에 표시됩니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:283
+msgid "The header of the modal of the action."
+msgstr "액션 모달의 헤더입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:287
+msgid "Whether to hide the header of the modal of the action."
+msgstr "액션 모달의 헤더를 숨길지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:291
+msgid "The size of the modal of the action."
+msgstr "액션 모달의 크기입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:296
+msgid "Where the focus goes when the modal of the action opens."
+msgstr "액션 모달이 열릴 때 포커스가 이동하는 위치입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:95
+msgid "Sorry, you are not allowed to read the fields of this entity."
+msgstr "죄송합니다. 이 엔티티의 필드를 읽을 권한이 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:202
+msgid "The fields registered for the entity, in registration order."
+msgstr "등록 순서대로 정렬된, 이 엔티티에 등록된 필드입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:208
+msgid "The script modules providing the JavaScript parts of the fields, each with the ids of the fields it applies to."
+msgstr "필드의 JavaScript 부분을 제공하는 스크립트 모듈과, 각 모듈이 적용되는 필드의 ID입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:219
+msgid "The ids of the fields the script module applies to."
+msgstr "스크립트 모듈이 적용되는 필드의 ID입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:254
+msgid "The value of the option."
+msgstr "옵션의 값입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:258
+msgid "The label of the option."
+msgstr "옵션의 레이블입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:262
+msgid "The description of the option."
+msgstr "옵션의 설명입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:272
+msgid "The unique identifier of the field."
+msgstr "필드의 고유 식별자입니다."
+
+#. translators: %s: core
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:278
+msgid "Who registered and updated the field: %s, or the slug of a plugin or theme."
+msgstr "필드를 등록하고 업데이트한 주체: %s 또는 플러그인이나 테마의 슬러그입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:284
+msgid "Who registered the field."
+msgstr "필드를 등록한 주체입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:288
+msgid "Who updated the field, in update order."
+msgstr "업데이트한 순서대로 정렬된, 필드를 업데이트한 주체입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:297
+msgid "The type of the field, one of the types DataViews provides a control for."
+msgstr "필드의 유형이며, DataViews가 컨트롤을 제공하는 유형 중 하나입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:302
+msgid "The label of the field."
+msgstr "필드의 레이블입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:306
+msgid "The header of the field. Defaults to the label."
+msgstr "필드의 헤더입니다. 기본값은 레이블입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:310
+msgid "The description of the field."
+msgstr "필드의 설명입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:314
+msgid "The placeholder of the field."
+msgstr "필드의 플레이스홀더입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:318
+msgid "The control used to edit the field: the name of a control, or a control configuration."
+msgstr "필드를 편집하는 데 사용하는 컨트롤이며, 컨트롤 이름 또는 컨트롤 구성입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:322
+msgid "The validation rules of the field."
+msgstr "필드의 유효성 검사 규칙입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:326
+msgid "Whether the field is disabled."
+msgstr "필드가 비활성화되어 있는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:330
+msgid "Whether the field is sortable."
+msgstr "필드를 정렬할 수 있는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:334
+msgid "Whether the field is searchable."
+msgstr "필드를 검색할 수 있는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:338
+msgid "Whether the field can be hidden."
+msgstr "필드를 숨길 수 있는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:342
+msgid "The options to pick from when using the field as a filter."
+msgstr "필드를 필터로 사용할 때 선택할 수 있는 옵션입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:347
+msgid "The filter configuration of the field, or false when the field cannot be filtered."
+msgstr "필드의 필터 구성이며, 필드를 필터링할 수 없으면 false입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:385
+msgid "Whether the field is read only."
+msgstr "필드가 읽기 전용인지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:389
+msgid "The display format of the field."
+msgstr "필드의 표시 형식입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icons-controller.php:323
+msgid "Additional search terms for the icon."
+msgstr "아이콘의 추가 검색어입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:2947
+msgid "The current user can move this post to the trash."
+msgstr "현재 사용자가 이 글을 휴지통으로 이동할 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:2954
+msgid "The current user can set this page as the homepage."
+msgstr "현재 사용자가 이 페이지를 홈페이지로 설정할 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:2960
+msgid "The current user can set this page as the posts page."
+msgstr "현재 사용자가 이 페이지를 글 페이지로 설정할 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:453
+msgid "The width of the column."
+msgstr "열의 너비입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:457
+msgid "The maximum width of the column."
+msgstr "열의 최대 너비입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:461
+msgid "The minimum width of the column."
+msgstr "열의 최소 너비입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:465
+msgid "The horizontal alignment of the column content."
+msgstr "열 콘텐츠의 가로 정렬입니다."
+
+#. translators: Do not translate USERNAME, APPLICATION_PASSWORD_NAME,
+#. ADMIN_EMAIL, SITENAME, SITEURL, EMAIL: those are placeholders.
+#: wp-includes/functions.php:9648
+msgid ""
+"Hi ###USERNAME###,\n"
+"\n"
+"A new application password was added to your account on ###SITENAME###. This password allows access to your account via the REST API.\n"
+"\n"
+"If you did not expect this, please contact the Site Administrator at\n"
+"###ADMIN_EMAIL###\n"
+"\n"
+"Application password name: ###APPLICATION_PASSWORD_NAME###\n"
+"Site: ###SITEURL###\n"
+"\n"
+"You can manage your application passwords in your account settings.\n"
+"\n"
+"This email has been sent to ###EMAIL###\n"
+"\n"
+"Regards,\n"
+"All at ###SITENAME###\n"
+"###SITEURL###"
+msgstr ""
+"안녕하세요 ###USERNAME###님,\n"
+"\n"
+"###SITENAME### 사이트의 회원님 계정에 새 애플리케이션 비밀번호가 추가되었습니다. 이 비밀번호로 REST API를 통해 계정에 접근할 수 있습니다.\n"
+"\n"
+"예상하지 못한 일이라면 사이트 관리자(###ADMIN_EMAIL###)에게 문의하세요.\n"
+"\n"
+"애플리케이션 비밀번호 이름: ###APPLICATION_PASSWORD_NAME###\n"
+"사이트: ###SITEURL###\n"
+"\n"
+"계정 설정에서 애플리케이션 비밀번호를 관리할 수 있습니다.\n"
+"\n"
+"이 이메일은 ###EMAIL### 주소로 발송되었습니다.\n"
+"\n"
+"감사합니다.\n"
+"###SITENAME### 팀\n"
+"###SITEURL###"
+
+#. translators: Application password creation email subject. %s: Site title.
+#: wp-includes/functions.php:9671
+msgid "[%s] Application Password Created"
+msgstr "[%s] 애플리케이션 비밀번호 생성됨"
+
+#: wp-includes/icons.php:107
+msgid "WordPress Admin"
+msgstr "워드프레스 관리자"
+
+#: wp-includes/icons.php:108
+msgid "Icon collection used by the WordPress admin interface."
+msgstr "워드프레스 관리자 인터페이스에서 사용하는 아이콘 컬렉션입니다."
+
+#: wp-includes/icons.php:167
+msgid "Core icon collection manifest must provide a non-empty \"collections\" array for each icon."
+msgstr "코어 아이콘 컬렉션 매니페스트는 각 아이콘에 대해 비어 있지 않은 \"collections\" 배열을 제공해야 합니다."
+
+#. translators: %s: The directive combined with data-wp-html, such as
+#. data-wp-text.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1646
+msgid "The \"data-wp-html\" directive cannot be combined with the \"%s\" directive on the same element. The \"data-wp-html\" directive is ignored."
+msgstr "\"data-wp-html\" 디렉티브는 같은 요소의 \"%s\" 디렉티브와 함께 사용할 수 없습니다. \"data-wp-html\" 디렉티브는 무시됩니다."
+
+#. translators: %s: The HTML tag name of the element, in lowercase.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1668
+msgid "The \"data-wp-html\" directive is not supported on <%s> elements. The directive is ignored."
+msgstr "\"data-wp-html\" 디렉티브는 <%s> 요소에서 지원되지 않습니다. 이 디렉티브는 무시됩니다."
+
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1682
+msgid "The \"data-wp-html\" directive requires a reference that resolves to the value returned by wp_interactivity_as_dangerous_html(). Other values, such as strings of HTML, are not rendered and the content of the element is removed."
+msgstr "\"data-wp-html\" 디렉티브에는 wp_interactivity_as_dangerous_html()이 반환한 값으로 확인되는 참조가 필요합니다. HTML 문자열 같은 다른 값은 렌더링되지 않으며 요소의 콘텐츠가 제거됩니다."
+
+#: wp-includes/interactivity-api/class-wp-interactivity-dangerous-html.php:79
+msgid "A token that marks HTML as trusted should not be unserialized. The unserialized token holds no HTML and does not render."
+msgstr "HTML을 신뢰할 수 있는 것으로 표시하는 토큰은 역직렬화해서는 안 됩니다. 역직렬화된 토큰에는 HTML이 없으며 렌더링되지 않습니다."
+
+#: wp-includes/option.php:2961
+msgid "The ID of the page that should be displayed as the privacy policy page"
+msgstr "개인정보처리방침 페이지로 표시할 페이지의 ID입니다."
+
+#. translators: 1: $post, 2: WP_Post
+#: wp-includes/query.php:1890
+msgid "The %1$s argument must be a %2$s object."
+msgstr "%1$s 인수는 %2$s 객체여야 합니다."
+
+#. translators: 1: $post_before, 2: WP_Post
+#: wp-includes/query.php:1910
+msgid "The %1$s argument must be a %2$s object or null."
+msgstr "%1$s 인수는 %2$s 객체이거나 null이어야 합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:288
+msgid "Capabilities the current user must have to run the ability."
+msgstr "기능을 실행하기 위해 현재 사용자가 가져야 하는 권한입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:410
+msgid "Limit results to abilities whose required capabilities the current user has. Abilities without required capabilities are always included. Permission callbacks don't run, so an included ability can still deny execution."
+msgstr "현재 사용자가 필요한 권한을 가진 기능으로 결과를 제한합니다. 필요한 권한이 없는 기능은 항상 포함됩니다. 권한 콜백은 실행되지 않으므로 포함된 기능도 실행이 거부될 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:536
+msgid "The url parameter cannot be combined with an uploaded file."
+msgstr "url 매개변수는 업로드한 파일과 함께 사용할 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1850
+msgid "The ID of the attachment this attachment's chain of edits started from, or 0 if none is recorded."
+msgstr "이 첨부 파일의 편집 체인이 시작된 첨부 파일의 ID이며, 기록된 것이 없으면 0입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:610
+msgid "Sorry, you are not allowed to add a reaction on behalf of another user."
+msgstr "죄송합니다. 다른 사용자를 대신하여 반응을 추가할 권한이 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:754
+msgid "A reaction must have a parent note."
+msgstr "반응에는 상위 메모가 있어야 합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:764
+msgid "A reaction must be attached to a note."
+msgstr "반응은 메모에 연결되어야 합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:779
+msgid "A reaction must be attached to a note on the same post."
+msgstr "반응은 같은 글의 메모에 연결되어야 합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:788
+msgid "A reaction cannot be added to a trashed or spam note."
+msgstr "휴지통에 있거나 스팸 처리된 메모에는 반응을 추가할 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:801
+msgid "A reaction cannot be added to a resolved note."
+msgstr "해결된 메모에는 반응을 추가할 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:842
+msgid "A reaction cannot be created with that status."
+msgstr "해당 상태로는 반응을 만들 수 없습니다."
+
+#: wp-includes/class-wp-xmlrpc-server.php:3986
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1169
+#: wp-admin/includes/comment.php:85
+msgid "Reactions cannot be edited. Remove the reaction and add a new one instead."
+msgstr "반응은 편집할 수 없습니다. 반응을 제거한 후 새로 추가하세요."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1417
+msgid "Sorry, you can only remove your own reactions."
+msgstr "죄송합니다. 본인의 반응만 제거할 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:1427
+msgid "A reaction cannot be removed from a resolved note."
+msgstr "해결된 메모에서는 반응을 제거할 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2085
+msgid "Aggregated reaction counts for this note, keyed by emoji hex key."
+msgstr "이모지 16진수 키를 기준으로 집계한, 이 메모의 반응 수입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2093
+msgid "Total number of reactions with this emoji."
+msgstr "이 이모지로 남긴 반응의 총 개수입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:2098
+msgid "The current user's reaction comment ID for this emoji, or 0 if they have not reacted."
+msgstr "이 이모지에 대한 현재 사용자의 반응 댓글 ID이며, 반응하지 않았으면 0입니다."
+
+#. translators: Hidden accessibility text.
+#: wp-includes/media-template.php:366
+msgctxt "media item"
+msgid "Previous"
+msgstr "이전"
+
+#. translators: Hidden accessibility text.
+#: wp-includes/media-template.php:367
+msgctxt "media item"
+msgid "Next"
+msgstr "다음"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:828
+msgid "Invalid reaction emoji."
+msgstr "유효하지 않은 반응 이모티콘입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php:869
+msgid "You have already reacted with this emoji."
+msgstr "이미 이 이모티콘으로 반응했습니다."
+
+#. translators: 1: The name of a field collection. 2: Comma-separated list of
+#. folder names.
+#: wp-includes/class-wp-entity-fields-registry.php:1009
+msgid "A field can only be defined once in a field collection. These fields of the field collection \"%1$s\" are skipped because an earlier folder defines their id: %2$s."
+msgstr "필드는 필드 컬렉션에서 한 번만 정의할 수 있습니다. 필드 컬렉션 \"%1$s\"의 다음 필드는 앞선 폴더에서 같은 ID를 정의했으므로 건너뜁니다: %2$s."
+
+#: wp-includes/class-wp-icon-collections-registry.php:131
+msgid "Icon collection public property must be a boolean."
+msgstr "아이콘 컬렉션의 public 속성은 불리언이어야 합니다."
+
+#: wp-includes/class-wp-icons-registry.php:169
+#: wp-includes/class-wp-icons-registry.php:179
+msgid "Icon keywords must be an array of strings."
+msgstr "아이콘 키워드는 문자열 배열이어야 합니다."
+
+#: wp-includes/class-wp-navigation-fallback.php:278
+msgctxt "Title of a Navigation menu"
+msgid "Main"
+msgstr "메인 제목"
+
+#. translators: Default base for random content URLs, such as
+#. example.com/random/. This string is used in URLs, so it must be lowercase
+#. and contain only letters, numbers and hyphens. Transliterate it to Latin
+#. characters if needed.
+#: wp-includes/class-wp-rewrite.php:2237
+msgctxt "random content permalink base"
+msgid "random"
+msgstr "무작위 링크"
 
 #: wp-includes/class-wp-xmlrpc-server.php:1539
 msgid "Sorry, this post type is not supported over XML-RPC."
