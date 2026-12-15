@@ -4,7 +4,7 @@ Tags: blocks, gutenberg blocks, forms, popups, animations
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 4.2.8
+Stable tag: 4.2.9
 License: GPL-3.0+
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
@@ -337,6 +337,10 @@ Superb Addons is designed for anyone looking to supercharge their WordPress webs
 6. Power Up Gutenberg
 
 == Changelog ==
+= 4.2.9 =
+* Fixed a popup opening its editing view over the whole editor, with no way to close it, on pages that show a post through a Query Loop.
+* Fixed forms not showing in the editor inside a Query Loop.
+
 = 4.2.8 =
 * Security fix in the Add to Cart block's request handling.
 * The Add to Cart block now has rules for required product options and quantity limits.

@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-14 06:22:20+0000\n"
+"PO-Revision-Date: 2026-12-15 02:39:13+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -764,6 +764,509 @@ msgstr "메인 제목"
 msgctxt "random content permalink base"
 msgid "random"
 msgstr "무작위 링크"
+
+#: wp-includes/class-wp-xmlrpc-server.php:326
+msgid "The username and password arguments should be strings."
+msgstr "사용자 이름과 비밀번호 인수는 문자열이어야 합니다."
+
+#: wp-includes/class-wp-xmlrpc-server.php:851
+msgid "The fields argument must be an array."
+msgstr "fields 인수는 배열이어야 합니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of action ids, each with the error of a value.
+#: wp-includes/class-wp-entity-actions-registry.php:282
+msgid "These actions of %1$s \"%2$s\" have values DataViews does not support: %3$s"
+msgstr "%1$s \"%2$s\"의 다음 액션에는 DataViews에서 지원하지 않는 값이 있습니다: %3$s"
+
+#: wp-includes/class-wp-entity-actions-registry.php:484
+msgid "The registered actions cannot be read until the `init` action has completed: the post types and supports they derive from are registered on `init`. Read them once `init` has completed, or hook `wp_entity_actions_api_init`."
+msgstr "`init` 액션이 완료되기 전에는 등록된 액션을 읽을 수 없습니다. 액션이 기반으로 하는 글 유형과 지원 기능은 `init`에서 등록되기 때문입니다. `init`이 완료된 후에 읽거나 `wp_entity_actions_api_init`에 연결하세요."
+
+#: wp-includes/class-wp-entity-actions-registry.php:539
+msgid "Actions can only be registered and unregistered on the `wp_entity_actions_api_init` action."
+msgstr "액션은 `wp_entity_actions_api_init` 액션에서만 등록하거나 등록 해제할 수 있습니다."
+
+#: wp-includes/class-wp-entity-actions-registry.php:567
+#: wp-includes/class-wp-entity-fields-registry.php:716
+msgid "The origin must be a non-empty string."
+msgstr "출처는 비어 있지 않은 문자열이어야 합니다."
+
+#: wp-includes/class-wp-entity-actions-registry.php:580
+msgid "The actions must be a list of non-empty action definitions."
+msgstr "액션은 비어 있지 않은 액션 정의의 목록이어야 합니다."
+
+#: wp-includes/class-wp-entity-actions-registry.php:589
+#: wp-includes/class-wp-entity-fields-registry.php:738
+msgid "The script module must be the id of a script module."
+msgstr "스크립트 모듈은 스크립트 모듈의 ID여야 합니다."
+
+#: wp-includes/class-wp-entity-actions-registry.php:614
+#: wp-includes/class-wp-entity-fields-registry.php:763
+msgid "The entity kind and the entity name must be non-empty strings."
+msgstr "엔티티 종류와 엔티티 이름은 비어 있지 않은 문자열이어야 합니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4.
+#: wp-includes/class-wp-entity-actions-registry.php:651
+msgid "Every action definition must be an array with a non-empty string `id`. These definitions of %1$s \"%2$s\" are skipped: %3$s."
+msgstr "모든 액션 정의는 비어 있지 않은 문자열 `id`가 있는 배열이어야 합니다. %1$s \"%2$s\"의 다음 정의는 건너뜁니다: %3$s."
+
+#: wp-includes/class-wp-entity-actions-registry.php:657
+msgid "The rest of the actions of the call are stored."
+msgstr "호출의 나머지 액션은 저장됩니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4.
+#: wp-includes/class-wp-entity-actions-registry.php:692
+msgid "Every action id must be a non-empty string. These ids of %1$s \"%2$s\" are skipped: %3$s."
+msgstr "모든 액션 ID는 비어 있지 않은 문자열이어야 합니다. %1$s \"%2$s\"의 다음 ID는 건너뜁니다: %3$s."
+
+#: wp-includes/class-wp-entity-actions-registry.php:698
+msgid "The rest of the actions of the call are unregistered."
+msgstr "호출의 나머지 액션은 등록 해제됩니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids.
+#: wp-includes/class-wp-entity-fields-registry.php:166
+msgid "A field can only be registered once. These fields of %1$s \"%2$s\" appear more than once in the same call: %3$s. Only their first definition is registered."
+msgstr "필드는 한 번만 등록할 수 있습니다. %1$s \"%2$s\"의 다음 필드는 같은 호출에서 두 번 이상 나타납니다: %3$s. 첫 번째 정의만 등록됩니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids. 4: update()
+#: wp-includes/class-wp-entity-fields-registry.php:180
+msgid "A field can only be registered once. These fields of %1$s \"%2$s\" are skipped because they are already registered: %3$s. Use %4$s to change a registered field, or unregister it first to replace it."
+msgstr "필드는 한 번만 등록할 수 있습니다. %1$s \"%2$s\"의 다음 필드는 이미 등록되어 있으므로 건너뜁니다: %3$s. 등록된 필드를 변경하려면 %4$s을(를) 사용하거나, 먼저 등록을 해제한 후 교체하세요."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids. 4: register()
+#: wp-includes/class-wp-entity-fields-registry.php:281
+msgid "Only registered fields can be updated. These fields of %1$s \"%2$s\" are skipped because they are not registered: %3$s. Use %4$s to add a field."
+msgstr "등록된 필드만 업데이트할 수 있습니다. %1$s \"%2$s\"의 다음 필드는 등록되지 않았으므로 건너뜁니다: %3$s. 필드를 추가하려면 %4$s을(를) 사용하세요."
+
+#. translators: 1: init, 2: wp_entity_fields_api_init
+#: wp-includes/class-wp-entity-fields-registry.php:584
+msgid "The registered fields cannot be read until the %1$s action has completed: the post types and supports they derive from are registered on %1$s. Read them once %1$s has completed, or hook %2$s."
+msgstr "%1$s 액션이 완료되기 전에는 등록된 필드를 읽을 수 없습니다. 필드가 기반으로 하는 글 유형과 지원 기능은 %1$s에서 등록되기 때문입니다. %1$s이(가) 완료된 후에 읽거나 %2$s에 연결하세요."
+
+#. translators: %s: wp_entity_fields_api_init
+#: wp-includes/class-wp-entity-fields-registry.php:645
+msgid "Fields can only be registered, updated, and unregistered on the %s action."
+msgstr "필드는 %s 액션에서만 등록, 업데이트, 등록 해제할 수 있습니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of field ids, each with the error of its type.
+#: wp-includes/class-wp-entity-fields-registry.php:685
+msgid "These fields of %1$s \"%2$s\" have a type DataViews does not provide, so they render without a control: %3$s"
+msgstr "%1$s \"%2$s\"의 다음 필드는 DataViews에서 제공하지 않는 유형이므로 컨트롤 없이 렌더링됩니다: %3$s"
+
+#: wp-includes/class-wp-entity-fields-registry.php:729
+msgid "The fields must be a list of non-empty field definitions."
+msgstr "필드는 비어 있지 않은 필드 정의의 목록이어야 합니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4. 4: id
+#: wp-includes/class-wp-entity-fields-registry.php:802
+msgid "Every field definition must be an array with a non-empty string %4$s. These definitions of %1$s \"%2$s\" are skipped: %3$s. The rest of the fields of the call are stored."
+msgstr "모든 필드 정의는 비어 있지 않은 문자열 %4$s이(가) 있는 배열이어야 합니다. %1$s \"%2$s\"의 다음 정의는 건너뜁니다: %3$s. 호출의 나머지 필드는 저장됩니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of positions, e.g. #2, #4.
+#: wp-includes/class-wp-entity-fields-registry.php:844
+msgid "Every field id must be a non-empty string. These ids of %1$s \"%2$s\" are skipped: %3$s. The rest of the fields of the call are unregistered."
+msgstr "모든 필드 ID는 비어 있지 않은 문자열이어야 합니다. %1$s \"%2$s\"의 다음 ID는 건너뜁니다: %3$s. 호출의 나머지 필드는 등록 해제됩니다."
+
+#. translators: %s: index.php
+#: wp-includes/class-wp-entity-fields-registry.php:882
+msgid "The %s of a field collection must return an array."
+msgstr "필드 컬렉션의 %s은(는) 배열을 반환해야 합니다."
+
+#. translators: %s: origin
+#. translators: %s: kind
+#. translators: %s: name
+#: wp-includes/class-wp-entity-fields-registry.php:888
+#: wp-includes/class-wp-entity-fields-registry.php:894
+#: wp-includes/class-wp-entity-fields-registry.php:900
+msgid "The %s of a field collection must be a non-empty string."
+msgstr "필드 컬렉션의 %s은(는) 비어 있지 않은 문자열이어야 합니다."
+
+#. translators: %s: module
+#: wp-includes/class-wp-entity-fields-registry.php:906
+msgid "The %s of a field collection must be the id of a script module."
+msgstr "필드 컬렉션의 %s은(는) 스크립트 모듈의 ID여야 합니다."
+
+#. translators: 1: The name of a field collection. 2: The error.
+#: wp-includes/class-wp-entity-fields-registry.php:915
+msgid "The field collection \"%1$s\" is skipped. %2$s"
+msgstr "필드 컬렉션 \"%1$s\"은(는) 건너뜁니다. %2$s"
+
+#. translators: 1: The name of a field collection. 2: Comma-separated list of
+#. folder names. 3: field.php 4: id
+#: wp-includes/class-wp-entity-fields-registry.php:994
+msgid "The %3$s of a field must return an array, with a non-empty string %4$s if it sets one. These fields of the field collection \"%1$s\" are skipped: %2$s."
+msgstr "필드의 %3$s은(는) 배열을 반환해야 하며, 설정하는 경우 비어 있지 않은 문자열 %4$s이(가) 있어야 합니다. 필드 컬렉션 \"%1$s\"의 다음 필드는 건너뜁니다: %2$s."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:778
+msgid "Page of results to return. Requesting a page beyond the last one is an error. Check `pagination.total_pages` in the result before requesting later pages."
+msgstr "반환할 결과 페이지입니다. 마지막 페이지를 넘어서는 페이지를 요청하면 오류가 발생합니다. 이후 페이지를 요청하기 전에 결과의 `pagination.total_pages`를 확인하세요."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:784
+msgid "Maximum number of users to return per page."
+msgstr "페이지당 반환할 최대 사용자 수입니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:769
+msgid "Limit each returned user to these fields. A field such as `registered` returns all of its sub-fields, while a path such as `registered.gmt` returns only that sub-field. If omitted or empty, a lean set of common read fields is returned. The `id` field is always included, and fields the current user cannot view are omitted rather than causing an error."
+msgstr "반환되는 각 사용자를 이 필드로 제한합니다. `registered` 같은 필드는 모든 하위 필드를 반환하고, `registered.gmt` 같은 경로는 해당 하위 필드만 반환합니다. 생략하거나 비워 두면 일반적인 읽기 필드의 간략한 집합이 반환됩니다. `id` 필드는 항상 포함되며, 현재 사용자가 볼 수 없는 필드는 오류 없이 생략됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:815
+msgid "The readable users on the requested page."
+msgstr "요청한 페이지에서 읽을 수 있는 사용자입니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:830
+msgid "Total number of users matching the request, across all pages."
+msgstr "모든 페이지를 통틀어 요청과 일치하는 전체 사용자 수입니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:834
+msgid "Total number of result pages available for the request."
+msgstr "요청에 대해 사용 가능한 전체 결과 페이지 수입니다."
+
+#: wp-includes/ai-client/class-wp-ai-client-embedding-builder.php:122
+msgid "Embedding generation was prevented by a filter."
+msgstr "필터로 인해 임베딩 생성이 차단되었습니다."
+
+#: wp-includes/assets/icon-library-manifest.php:53
+msgctxt "icon label"
+msgid "Asterisk"
+msgstr "별표 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:56
+msgctxt "icon keyword"
+msgid "generic"
+msgstr "일반"
+
+#: wp-includes/assets/icon-library-manifest.php:56
+msgctxt "icon keyword"
+msgid "wildcard"
+msgstr "와일드카드"
+
+#: wp-includes/assets/icon-library-manifest.php:56
+msgctxt "icon keyword"
+msgid "placeholder"
+msgstr "자리표시자"
+
+#: wp-includes/assets/icon-library-manifest.php:63
+#: wp-includes/assets/icon-library-manifest.php:319
+msgctxt "icon keyword"
+msgid "email"
+msgstr "이메일"
+
+#: wp-includes/assets/icon-library-manifest.php:69
+msgctxt "icon keyword"
+msgid "music"
+msgstr "음악"
+
+#: wp-includes/assets/icon-library-manifest.php:69
+msgctxt "icon keyword"
+msgid "note"
+msgstr "메모"
+
+#: wp-includes/assets/icon-library-manifest.php:73
+msgctxt "icon label"
+msgid "Backup"
+msgstr "백업 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:101
+msgctxt "icon label"
+msgid "Brush"
+msgstr "브러시 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:107
+msgctxt "icon label"
+msgid "Button"
+msgstr "버튼 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:146
+#: wp-includes/assets/icon-library-manifest.php:326
+msgctxt "icon keyword"
+msgid "alert"
+msgstr "알림"
+
+#: wp-includes/assets/icon-library-manifest.php:146
+#: wp-includes/assets/icon-library-manifest.php:326
+msgctxt "icon keyword"
+msgid "exclamation"
+msgstr "느낌표"
+
+#: wp-includes/assets/icon-library-manifest.php:146
+#: wp-includes/assets/icon-library-manifest.php:326
+msgctxt "icon keyword"
+msgid "warning"
+msgstr "경고"
+
+#: wp-includes/assets/icon-library-manifest.php:216
+msgctxt "icon label"
+msgid "Close"
+msgstr "닫기 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:222
+msgctxt "icon label"
+msgid "Cloud"
+msgstr "구름 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:228
+msgctxt "icon label"
+msgid "Cloud Upload"
+msgstr "구름 업로드 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:234
+msgctxt "icon label"
+msgid "Code"
+msgstr "코드 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:240
+msgctxt "icon label"
+msgid "Cog"
+msgstr "톱니바퀴 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:246
+msgctxt "icon label"
+msgid "Columns"
+msgstr "열 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:267
+msgctxt "icon keyword"
+msgid "add"
+msgstr "추가"
+
+#: wp-includes/assets/icon-library-manifest.php:267
+msgctxt "icon keyword"
+msgid "new"
+msgstr "새로 만들기"
+
+#: wp-includes/assets/icon-library-manifest.php:267
+msgctxt "icon keyword"
+msgid "plus"
+msgstr "더하기"
+
+#: wp-includes/assets/icon-library-manifest.php:270
+msgctxt "icon label"
+msgid "Crop"
+msgstr "자르기 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:276
+msgctxt "icon label"
+msgid "Currency Dollar"
+msgstr "달러 통화 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:282
+msgctxt "icon label"
+msgid "Dashboard"
+msgstr "대시보드 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:288
+msgctxt "icon label"
+msgid "Database"
+msgstr "데이터베이스 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:319
+msgctxt "icon keyword"
+msgid "letter"
+msgstr "편지"
+
+#: wp-includes/assets/icon-library-manifest.php:319
+msgctxt "icon keyword"
+msgid "post"
+msgstr "글"
+
+#: wp-includes/assets/icon-library-manifest.php:326
+msgctxt "icon keyword"
+msgid "caution"
+msgstr "주의"
+
+#: wp-includes/assets/icon-library-manifest.php:339
+msgctxt "icon keyword"
+msgid "document"
+msgstr "문서"
+
+#: wp-includes/assets/icon-library-manifest.php:339
+msgctxt "icon keyword"
+msgid "attachment"
+msgstr "첨부 파일"
+
+#: wp-includes/assets/icon-library-manifest.php:343
+msgctxt "icon label"
+msgid "Flip Horizontal"
+msgstr "좌우 뒤집기 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:349
+msgctxt "icon label"
+msgid "Flip Vertical"
+msgstr "상하 뒤집기 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:355
+msgctxt "icon label"
+msgid "Folder"
+msgstr "폴더 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:358
+msgctxt "icon keyword"
+msgid "archive"
+msgstr "보관"
+
+#: wp-includes/assets/icon-library-manifest.php:358
+msgctxt "icon keyword"
+msgid "directory"
+msgstr "디렉터리"
+
+#: wp-includes/assets/icon-library-manifest.php:362
+msgctxt "icon label"
+msgid "Funnel"
+msgstr "깔때기 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:374
+msgctxt "icon label"
+msgid "Globe"
+msgstr "지구본 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:380
+msgctxt "icon label"
+msgid "Grid"
+msgstr "그리드 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:421
+msgctxt "icon label"
+msgid "Institution"
+msgstr "기관 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:439
+msgctxt "icon label"
+msgid "Layout"
+msgstr "레이아웃 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:445
+msgctxt "icon label"
+msgid "Link"
+msgstr "링크 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:451
+msgctxt "icon label"
+msgid "Lock"
+msgstr "자물쇠 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:463
+msgctxt "icon label"
+msgid "Media"
+msgstr "미디어 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:469
+msgctxt "icon label"
+msgid "Megaphone"
+msgstr "확성기 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:504
+msgctxt "icon label"
+msgid "Page"
+msgstr "페이지 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:516
+msgctxt "icon label"
+msgid "Pause"
+msgstr "일시정지 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:530
+msgctxt "icon keyword"
+msgid "edit"
+msgstr "편집"
+
+#: wp-includes/assets/icon-library-manifest.php:540
+msgctxt "icon label"
+msgid "Pin"
+msgstr "핀 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:546
+msgctxt "icon label"
+msgid "Play"
+msgstr "재생 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:552
+msgctxt "icon label"
+msgid "Plugins"
+msgstr "플러그인 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:570
+msgctxt "icon label"
+msgid "Post Comments"
+msgstr "글 댓글 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:594
+msgctxt "icon label"
+msgid "Reaction"
+msgstr "반응 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:605
+msgctxt "icon label"
+msgid "Repeat"
+msgstr "반복 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:611
+msgctxt "icon label"
+msgid "Rotate Left"
+msgstr "왼쪽으로 회전 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:617
+msgctxt "icon label"
+msgid "Rotate Right"
+msgstr "오른쪽으로 회전 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:669
+msgctxt "icon label"
+msgid "Sites"
+msgstr "사이트 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:675
+msgctxt "icon label"
+msgid "Skip Back"
+msgstr "뒤로 건너뛰기 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:681
+msgctxt "icon label"
+msgid "Skip Forward"
+msgstr "앞으로 건너뛰기 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:696
+msgctxt "icon keyword"
+msgid "favorite"
+msgstr "즐겨찾기"
+
+#: wp-includes/assets/icon-library-manifest.php:745
+msgctxt "icon label"
+msgid "Thumbs Down"
+msgstr "좋아요 취소 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:748
+msgctxt "icon keyword"
+msgid "dislike"
+msgstr "싫어요"
+
+#: wp-includes/assets/icon-library-manifest.php:752
+msgctxt "icon label"
+msgid "Thumbs Up"
+msgstr "좋아요 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:755
+msgctxt "icon keyword"
+msgid "like"
+msgstr "좋아요"
+
+#: wp-includes/assets/icon-library-manifest.php:765
+msgctxt "icon label"
+msgid "Tool"
+msgstr "도구 아이콘 레이블"
+
+#: wp-includes/assets/icon-library-manifest.php:771
+msgctxt "icon label"
+msgid "Trash"
+msgstr "휴지통 아이콘 레이블"
 
 #: wp-includes/class-wp-xmlrpc-server.php:1539
 msgid "Sorry, this post type is not supported over XML-RPC."
