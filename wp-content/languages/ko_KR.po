@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the WordPress - 7.2.x - Development package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-15 02:39:13+0000\n"
+"PO-Revision-Date: 2026-12-17 09:22:16+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -557,6 +557,34 @@ msgstr "열의 최소 너비입니다."
 msgid "The horizontal alignment of the column content."
 msgstr "열 콘텐츠의 가로 정렬입니다."
 
+#. translators: Application password creation email subject. %s: Site title.
+#: wp-includes/functions.php:9671
+msgid "[%s] Application Password Created"
+msgstr "[%s] 애플리케이션 비밀번호 생성됨"
+
+#: wp-includes/icons.php:107
+msgid "WordPress Admin"
+msgstr "워드프레스 관리자"
+
+#: wp-includes/icons.php:108
+msgid "Icon collection used by the WordPress admin interface."
+msgstr "워드프레스 관리자 인터페이스에서 사용하는 아이콘 컬렉션입니다."
+
+#: wp-includes/icons.php:167
+msgid "Core icon collection manifest must provide a non-empty \"collections\" array for each icon."
+msgstr "코어 아이콘 컬렉션 매니페스트는 각 아이콘에 대해 비어 있지 않은 \"collections\" 배열을 제공해야 합니다."
+
+#. translators: %s: The directive combined with data-wp-html, such as
+#. data-wp-text.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1646
+msgid "The \"data-wp-html\" directive cannot be combined with the \"%s\" directive on the same element. The \"data-wp-html\" directive is ignored."
+msgstr "\"data-wp-html\" 디렉티브는 같은 요소의 \"%s\" 디렉티브와 함께 사용할 수 없습니다. \"data-wp-html\" 디렉티브는 무시됩니다."
+
+#. translators: %s: The HTML tag name of the element, in lowercase.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1668
+msgid "The \"data-wp-html\" directive is not supported on <%s> elements. The directive is ignored."
+msgstr "\"data-wp-html\" 디렉티브는 <%s> 요소에서 지원되지 않습니다. 이 디렉티브는 무시됩니다."
+
 #. translators: Do not translate USERNAME, APPLICATION_PASSWORD_NAME,
 #. ADMIN_EMAIL, SITENAME, SITEURL, EMAIL: those are placeholders.
 #: wp-includes/functions.php:9648
@@ -596,34 +624,6 @@ msgstr ""
 "###SITENAME### 팀\n"
 "###SITEURL###"
 
-#. translators: Application password creation email subject. %s: Site title.
-#: wp-includes/functions.php:9671
-msgid "[%s] Application Password Created"
-msgstr "[%s] 애플리케이션 비밀번호 생성됨"
-
-#: wp-includes/icons.php:107
-msgid "WordPress Admin"
-msgstr "워드프레스 관리자"
-
-#: wp-includes/icons.php:108
-msgid "Icon collection used by the WordPress admin interface."
-msgstr "워드프레스 관리자 인터페이스에서 사용하는 아이콘 컬렉션입니다."
-
-#: wp-includes/icons.php:167
-msgid "Core icon collection manifest must provide a non-empty \"collections\" array for each icon."
-msgstr "코어 아이콘 컬렉션 매니페스트는 각 아이콘에 대해 비어 있지 않은 \"collections\" 배열을 제공해야 합니다."
-
-#. translators: %s: The directive combined with data-wp-html, such as
-#. data-wp-text.
-#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1646
-msgid "The \"data-wp-html\" directive cannot be combined with the \"%s\" directive on the same element. The \"data-wp-html\" directive is ignored."
-msgstr "\"data-wp-html\" 디렉티브는 같은 요소의 \"%s\" 디렉티브와 함께 사용할 수 없습니다. \"data-wp-html\" 디렉티브는 무시됩니다."
-
-#. translators: %s: The HTML tag name of the element, in lowercase.
-#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1668
-msgid "The \"data-wp-html\" directive is not supported on <%s> elements. The directive is ignored."
-msgstr "\"data-wp-html\" 디렉티브는 <%s> 요소에서 지원되지 않습니다. 이 디렉티브는 무시됩니다."
-
 #: wp-includes/interactivity-api/class-wp-interactivity-api.php:1682
 msgid "The \"data-wp-html\" directive requires a reference that resolves to the value returned by wp_interactivity_as_dangerous_html(). Other values, such as strings of HTML, are not rendered and the content of the element is removed."
 msgstr "\"data-wp-html\" 디렉티브에는 wp_interactivity_as_dangerous_html()이 반환한 값으로 확인되는 참조가 필요합니다. HTML 문자열 같은 다른 값은 렌더링되지 않으며 요소의 콘텐츠가 제거됩니다."
@@ -653,10 +653,6 @@ msgstr "기능을 실행하기 위해 현재 사용자가 가져야 하는 권�
 #: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:410
 msgid "Limit results to abilities whose required capabilities the current user has. Abilities without required capabilities are always included. Permission callbacks don't run, so an included ability can still deny execution."
 msgstr "현재 사용자가 필요한 권한을 가진 기능으로 결과를 제한합니다. 필요한 권한이 없는 기능은 항상 포함됩니다. 권한 콜백은 실행되지 않으므로 포함된 기능도 실행이 거부될 수 있습니다."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:536
-msgid "The url parameter cannot be combined with an uploaded file."
-msgstr "url 매개변수는 업로드한 파일과 함께 사용할 수 없습니다."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1850
 msgid "The ID of the attachment this attachment's chain of edits started from, or 0 if none is recorded."
@@ -736,6 +732,10 @@ msgstr "유효하지 않은 반응 이모티콘입니다."
 msgid "You have already reacted with this emoji."
 msgstr "이미 이 이모티콘으로 반응했습니다."
 
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:536
+msgid "The url parameter cannot be combined with an uploaded file."
+msgstr "URL 파라미터는 업로드한 파일과 함께 사용할 수 없습니다."
+
 #. translators: 1: The name of a field collection. 2: Comma-separated list of
 #. folder names.
 #: wp-includes/class-wp-entity-fields-registry.php:1009
@@ -765,13 +765,13 @@ msgctxt "random content permalink base"
 msgid "random"
 msgstr "무작위 링크"
 
-#: wp-includes/class-wp-xmlrpc-server.php:326
-msgid "The username and password arguments should be strings."
-msgstr "사용자 이름과 비밀번호 인수는 문자열이어야 합니다."
-
 #: wp-includes/class-wp-xmlrpc-server.php:851
 msgid "The fields argument must be an array."
-msgstr "fields 인수는 배열이어야 합니다."
+msgstr "필드 인수는 배열이어야 합니다."
+
+#: wp-includes/class-wp-xmlrpc-server.php:326
+msgid "The username and password arguments should be strings."
+msgstr "사용자명과 비밀번호 인수는 문자열이어야 합니다."
 
 #. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
 #. Comma-separated list of action ids, each with the error of a value.
@@ -906,6 +906,10 @@ msgstr "필드 컬렉션 \"%1$s\"은(는) 건너뜁니다. %2$s"
 msgid "The %3$s of a field must return an array, with a non-empty string %4$s if it sets one. These fields of the field collection \"%1$s\" are skipped: %2$s."
 msgstr "필드의 %3$s은(는) 배열을 반환해야 하며, 설정하는 경우 비어 있지 않은 문자열 %4$s이(가) 있어야 합니다. 필드 컬렉션 \"%1$s\"의 다음 필드는 건너뜁니다: %2$s."
 
+#: wp-includes/abilities/class-wp-abilities-users.php:769
+msgid "Limit each returned user to these fields. A field such as `registered` returns all of its sub-fields, while a path such as `registered.gmt` returns only that sub-field. If omitted or empty, a lean set of common read fields is returned. The `id` field is always included, and fields the current user cannot view are omitted rather than causing an error."
+msgstr "반환되는 각 사용자를 이 필드로 제한합니다. `registered` 같은 필드는 모든 하위 필드를 반환하고, `registered.gmt` 같은 경로는 해당 하위 필드만 반환합니다. 생략하거나 비워 두면 일반적인 읽기 필드의 간략한 집합이 반환됩니다. `id` 필드는 항상 포함되며, 현재 사용자가 볼 수 없는 필드는 오류 없이 생략됩니다."
+
 #: wp-includes/abilities/class-wp-abilities-users.php:778
 msgid "Page of results to return. Requesting a page beyond the last one is an error. Check `pagination.total_pages` in the result before requesting later pages."
 msgstr "반환할 결과 페이지입니다. 마지막 페이지를 넘어서는 페이지를 요청하면 오류가 발생합니다. 이후 페이지를 요청하기 전에 결과의 `pagination.total_pages`를 확인하세요."
@@ -913,10 +917,6 @@ msgstr "반환할 결과 페이지입니다. 마지막 페이지를 넘어서는
 #: wp-includes/abilities/class-wp-abilities-users.php:784
 msgid "Maximum number of users to return per page."
 msgstr "페이지당 반환할 최대 사용자 수입니다."
-
-#: wp-includes/abilities/class-wp-abilities-users.php:769
-msgid "Limit each returned user to these fields. A field such as `registered` returns all of its sub-fields, while a path such as `registered.gmt` returns only that sub-field. If omitted or empty, a lean set of common read fields is returned. The `id` field is always included, and fields the current user cannot view are omitted rather than causing an error."
-msgstr "반환되는 각 사용자를 이 필드로 제한합니다. `registered` 같은 필드는 모든 하위 필드를 반환하고, `registered.gmt` 같은 경로는 해당 하위 필드만 반환합니다. 생략하거나 비워 두면 일반적인 읽기 필드의 간략한 집합이 반환됩니다. `id` 필드는 항상 포함되며, 현재 사용자가 볼 수 없는 필드는 오류 없이 생략됩니다."
 
 #: wp-includes/abilities/class-wp-abilities-users.php:815
 msgid "The readable users on the requested page."
@@ -970,21 +970,6 @@ msgctxt "icon keyword"
 msgid "note"
 msgstr "메모"
 
-#: wp-includes/assets/icon-library-manifest.php:73
-msgctxt "icon label"
-msgid "Backup"
-msgstr "백업 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:101
-msgctxt "icon label"
-msgid "Brush"
-msgstr "브러시 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:107
-msgctxt "icon label"
-msgid "Button"
-msgstr "버튼 아이콘 레이블"
-
 #: wp-includes/assets/icon-library-manifest.php:146
 #: wp-includes/assets/icon-library-manifest.php:326
 msgctxt "icon keyword"
@@ -1003,36 +988,6 @@ msgctxt "icon keyword"
 msgid "warning"
 msgstr "경고"
 
-#: wp-includes/assets/icon-library-manifest.php:216
-msgctxt "icon label"
-msgid "Close"
-msgstr "닫기 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:222
-msgctxt "icon label"
-msgid "Cloud"
-msgstr "구름 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:228
-msgctxt "icon label"
-msgid "Cloud Upload"
-msgstr "구름 업로드 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:234
-msgctxt "icon label"
-msgid "Code"
-msgstr "코드 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:240
-msgctxt "icon label"
-msgid "Cog"
-msgstr "톱니바퀴 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:246
-msgctxt "icon label"
-msgid "Columns"
-msgstr "열 아이콘 레이블"
-
 #: wp-includes/assets/icon-library-manifest.php:267
 msgctxt "icon keyword"
 msgid "add"
@@ -1047,26 +1002,6 @@ msgstr "새로 만들기"
 msgctxt "icon keyword"
 msgid "plus"
 msgstr "더하기"
-
-#: wp-includes/assets/icon-library-manifest.php:270
-msgctxt "icon label"
-msgid "Crop"
-msgstr "자르기 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:276
-msgctxt "icon label"
-msgid "Currency Dollar"
-msgstr "달러 통화 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:282
-msgctxt "icon label"
-msgid "Dashboard"
-msgstr "대시보드 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:288
-msgctxt "icon label"
-msgid "Database"
-msgstr "데이터베이스 아이콘 레이블"
 
 #: wp-includes/assets/icon-library-manifest.php:319
 msgctxt "icon keyword"
@@ -1093,180 +1028,724 @@ msgctxt "icon keyword"
 msgid "attachment"
 msgstr "첨부 파일"
 
-#: wp-includes/assets/icon-library-manifest.php:343
-msgctxt "icon label"
-msgid "Flip Horizontal"
-msgstr "좌우 뒤집기 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:349
-msgctxt "icon label"
-msgid "Flip Vertical"
-msgstr "상하 뒤집기 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:355
-msgctxt "icon label"
-msgid "Folder"
-msgstr "폴더 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:358
-msgctxt "icon keyword"
-msgid "archive"
-msgstr "보관"
-
-#: wp-includes/assets/icon-library-manifest.php:358
-msgctxt "icon keyword"
-msgid "directory"
-msgstr "디렉터리"
-
-#: wp-includes/assets/icon-library-manifest.php:362
-msgctxt "icon label"
-msgid "Funnel"
-msgstr "깔때기 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:374
-msgctxt "icon label"
-msgid "Globe"
-msgstr "지구본 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:380
-msgctxt "icon label"
-msgid "Grid"
-msgstr "그리드 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:421
-msgctxt "icon label"
-msgid "Institution"
-msgstr "기관 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:439
-msgctxt "icon label"
-msgid "Layout"
-msgstr "레이아웃 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:445
-msgctxt "icon label"
-msgid "Link"
-msgstr "링크 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:451
-msgctxt "icon label"
-msgid "Lock"
-msgstr "자물쇠 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:463
-msgctxt "icon label"
-msgid "Media"
-msgstr "미디어 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:469
-msgctxt "icon label"
-msgid "Megaphone"
-msgstr "확성기 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:504
-msgctxt "icon label"
-msgid "Page"
-msgstr "페이지 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:516
-msgctxt "icon label"
-msgid "Pause"
-msgstr "일시정지 아이콘 레이블"
-
 #: wp-includes/assets/icon-library-manifest.php:530
 msgctxt "icon keyword"
 msgid "edit"
 msgstr "편집"
-
-#: wp-includes/assets/icon-library-manifest.php:540
-msgctxt "icon label"
-msgid "Pin"
-msgstr "핀 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:546
-msgctxt "icon label"
-msgid "Play"
-msgstr "재생 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:552
-msgctxt "icon label"
-msgid "Plugins"
-msgstr "플러그인 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:570
-msgctxt "icon label"
-msgid "Post Comments"
-msgstr "글 댓글 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:594
-msgctxt "icon label"
-msgid "Reaction"
-msgstr "반응 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:605
-msgctxt "icon label"
-msgid "Repeat"
-msgstr "반복 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:611
-msgctxt "icon label"
-msgid "Rotate Left"
-msgstr "왼쪽으로 회전 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:617
-msgctxt "icon label"
-msgid "Rotate Right"
-msgstr "오른쪽으로 회전 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:669
-msgctxt "icon label"
-msgid "Sites"
-msgstr "사이트 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:675
-msgctxt "icon label"
-msgid "Skip Back"
-msgstr "뒤로 건너뛰기 아이콘 레이블"
-
-#: wp-includes/assets/icon-library-manifest.php:681
-msgctxt "icon label"
-msgid "Skip Forward"
-msgstr "앞으로 건너뛰기 아이콘 레이블"
 
 #: wp-includes/assets/icon-library-manifest.php:696
 msgctxt "icon keyword"
 msgid "favorite"
 msgstr "즐겨찾기"
 
-#: wp-includes/assets/icon-library-manifest.php:745
-msgctxt "icon label"
-msgid "Thumbs Down"
-msgstr "좋아요 취소 아이콘 레이블"
-
 #: wp-includes/assets/icon-library-manifest.php:748
 msgctxt "icon keyword"
 msgid "dislike"
 msgstr "싫어요"
-
-#: wp-includes/assets/icon-library-manifest.php:752
-msgctxt "icon label"
-msgid "Thumbs Up"
-msgstr "좋아요 아이콘 레이블"
 
 #: wp-includes/assets/icon-library-manifest.php:755
 msgctxt "icon keyword"
 msgid "like"
 msgstr "좋아요"
 
-#: wp-includes/assets/icon-library-manifest.php:765
+#: wp-includes/class-wp-admin-bar.php:489
+msgid "Skip toolbar"
+msgstr "툴바 건너뛰기"
+
+#: wp-includes/class-wp-block-parser.php:105
+msgid "The document must be a string."
+msgstr "문서는 문자열이어야 합니다."
+
+#: wp-includes/assets/icon-library-manifest.php:784
 msgctxt "icon label"
-msgid "Tool"
-msgstr "도구 아이콘 레이블"
+msgid "Unlock"
+msgstr "잠금 해제"
+
+#: wp-includes/assets/icon-library-manifest.php:774
+msgctxt "icon keyword"
+msgid "delete"
+msgstr "삭제"
+
+#: wp-includes/assets/icon-library-manifest.php:790
+msgctxt "icon label"
+msgid "Update"
+msgstr "업데이트"
+
+#: wp-includes/assets/icon-library-manifest.php:807
+msgctxt "icon label"
+msgid "WordPress"
+msgstr "워드프레스"
+
+#. translators: 1: Template part ID, 2: Error message.
+#: wp-includes/blocks/template-part.php:55
+msgid "Error loading the template part %1$s from the database: %2$s"
+msgstr "데이터베이스에서 템플릿 파트 %1$s을(를) 불러오는 중 오류가 발생했습니다: %2$s"
+
+#: wp-includes/build/pages/font-library/page-wp-admin.php:338
+#: wp-includes/build/pages/font-library/page.php:299
+#: wp-includes/build/pages/options-connectors/page-wp-admin.php:338
+#: wp-includes/build/pages/options-connectors/page.php:299
+msgid "This screen requires JavaScript. Enable JavaScript in your browser settings and reload the page."
+msgstr "이 화면에는 JavaScript가 필요합니다. 브라우저 설정에서 JavaScript를 활성화한 후 페이지를 새로고침하세요."
+
+#: wp-includes/build/scripts/core-fields/post_type_supports/excerpt/field.php:12
+msgid "(no excerpt)"
+msgstr "(요약 없음)"
+
+#: wp-includes/build/scripts/core-fields/post_type_supports/publish_date/field.php:16
+msgid "Publish date"
+msgstr "발행 날짜"
+
+#. translators: 1: Icon name, 2: Admin bar node ID.
+#: wp-includes/class-wp-admin-bar.php:608
+msgid "The icon \"%1$s\" of the admin bar node \"%2$s\" is not registered."
+msgstr "관리자 바 노드 \"%2$s\"의 아이콘 \"%1$s\"이(가) 등록되지 않았습니다."
+
+#: wp-includes/class-wp-block-parser.php:96
+msgid "Convert the document to a string before calling parse()."
+msgstr "parse()를 호출하기 전에 문서를 문자열로 변환하세요."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of action ids.
+#: wp-includes/class-wp-entity-actions-registry.php:183
+msgid "An action can only be registered once. These actions of %1$s \"%2$s\" appear more than once in the same call: %3$s. Only their first definition is registered."
+msgstr "액션은 한 번만 등록할 수 있습니다. %1$s \"%2$s\"의 다음 액션은 같은 호출에서 두 번 이상 나타납니다: %3$s. 첫 번째 정의만 등록됩니다."
+
+#. translators: 1: Entity kind, e.g. postType. 2: Entity name, e.g. page. 3:
+#. Comma-separated list of action ids.
+#: wp-includes/class-wp-entity-actions-registry.php:197
+msgid "An action can only be registered once. These actions of %1$s \"%2$s\" are skipped because they are already registered: %3$s. Unregister an action first to replace it."
+msgstr "액션은 한 번만 등록할 수 있습니다. %1$s \"%2$s\"의 다음 액션은 이미 등록되어 있으므로 건너뜁니다: %3$s. 교체하려면 먼저 액션의 등록을 해제하세요."
+
+#. translators: 1: Action id. 2: Property name, e.g. callback.
+#: wp-includes/class-wp-entity-actions-registry.php:270
+msgid "%1$s (%2$s can only come from a script module, so it is removed.)"
+msgstr "%1$s (%2$s은(는) 스크립트 모듈에서만 가져올 수 있으므로 제거되었습니다.)"
+
+#: wp-includes/blocks/breadcrumbs.php:191
+msgctxt "aria label"
+msgid "Breadcrumbs"
+msgstr "이동 경로"
+
+#: wp-includes/assets/icon-library-manifest.php:778
+msgctxt "icon label"
+msgid "Trending Up"
+msgstr "상승 추세"
 
 #: wp-includes/assets/icon-library-manifest.php:771
 msgctxt "icon label"
 msgid "Trash"
-msgstr "휴지통 아이콘 레이블"
+msgstr "휴지통"
+
+#: wp-includes/assets/icon-library-manifest.php:765
+msgctxt "icon label"
+msgid "Tool"
+msgstr "도구"
+
+#: wp-includes/assets/icon-library-manifest.php:752
+msgctxt "icon label"
+msgid "Thumbs Up"
+msgstr "좋아요"
+
+#: wp-includes/assets/icon-library-manifest.php:745
+msgctxt "icon label"
+msgid "Thumbs Down"
+msgstr "싫어요"
+
+#: wp-includes/assets/icon-library-manifest.php:681
+msgctxt "icon label"
+msgid "Skip Forward"
+msgstr "앞으로 건너뛰기"
+
+#: wp-includes/assets/icon-library-manifest.php:675
+msgctxt "icon label"
+msgid "Skip Back"
+msgstr "뒤로 건너뛰기"
+
+#: wp-includes/assets/icon-library-manifest.php:669
+msgctxt "icon label"
+msgid "Sites"
+msgstr "사이트"
+
+#: wp-includes/assets/icon-library-manifest.php:617
+msgctxt "icon label"
+msgid "Rotate Right"
+msgstr "오른쪽으로 회전"
+
+#: wp-includes/assets/icon-library-manifest.php:611
+msgctxt "icon label"
+msgid "Rotate Left"
+msgstr "왼쪽으로 회전"
+
+#: wp-includes/assets/icon-library-manifest.php:605
+msgctxt "icon label"
+msgid "Repeat"
+msgstr "반복"
+
+#: wp-includes/assets/icon-library-manifest.php:594
+msgctxt "icon label"
+msgid "Reaction"
+msgstr "반응"
+
+#: wp-includes/assets/icon-library-manifest.php:570
+msgctxt "icon label"
+msgid "Post Comments"
+msgstr "글 댓글"
+
+#: wp-includes/assets/icon-library-manifest.php:552
+msgctxt "icon label"
+msgid "Plugins"
+msgstr "플러그인"
+
+#: wp-includes/assets/icon-library-manifest.php:546
+msgctxt "icon label"
+msgid "Play"
+msgstr "재생하기"
+
+#: wp-includes/assets/icon-library-manifest.php:540
+msgctxt "icon label"
+msgid "Pin"
+msgstr "핀"
+
+#: wp-includes/assets/icon-library-manifest.php:516
+msgctxt "icon label"
+msgid "Pause"
+msgstr "일시정지"
+
+#: wp-includes/assets/icon-library-manifest.php:504
+msgctxt "icon label"
+msgid "Page"
+msgstr "페이지"
+
+#: wp-includes/assets/icon-library-manifest.php:469
+msgctxt "icon label"
+msgid "Megaphone"
+msgstr "확성기"
+
+#: wp-includes/assets/icon-library-manifest.php:463
+msgctxt "icon label"
+msgid "Media"
+msgstr "미디어"
+
+#: wp-includes/assets/icon-library-manifest.php:451
+msgctxt "icon label"
+msgid "Lock"
+msgstr "자물쇠"
+
+#: wp-includes/assets/icon-library-manifest.php:445
+msgctxt "icon label"
+msgid "Link"
+msgstr "링크"
+
+#: wp-includes/assets/icon-library-manifest.php:439
+msgctxt "icon label"
+msgid "Layout"
+msgstr "레이아웃"
+
+#: wp-includes/assets/icon-library-manifest.php:421
+msgctxt "icon label"
+msgid "Institution"
+msgstr "기관"
+
+#: wp-includes/assets/icon-library-manifest.php:380
+msgctxt "icon label"
+msgid "Grid"
+msgstr "그리드"
+
+#: wp-includes/assets/icon-library-manifest.php:374
+msgctxt "icon label"
+msgid "Globe"
+msgstr "지구본"
+
+#: wp-includes/assets/icon-library-manifest.php:362
+msgctxt "icon label"
+msgid "Funnel"
+msgstr "깔때기"
+
+#: wp-includes/assets/icon-library-manifest.php:358
+msgctxt "icon keyword"
+msgid "directory"
+msgstr "디렉토리"
+
+#: wp-includes/assets/icon-library-manifest.php:358
+msgctxt "icon keyword"
+msgid "archive"
+msgstr "아카이브"
+
+#: wp-includes/assets/icon-library-manifest.php:355
+msgctxt "icon label"
+msgid "Folder"
+msgstr "폴더"
+
+#: wp-includes/assets/icon-library-manifest.php:349
+msgctxt "icon label"
+msgid "Flip Vertical"
+msgstr "상하 뒤집기"
+
+#: wp-includes/assets/icon-library-manifest.php:343
+msgctxt "icon label"
+msgid "Flip Horizontal"
+msgstr "수평 뒤집기"
+
+#: wp-includes/assets/icon-library-manifest.php:288
+msgctxt "icon label"
+msgid "Database"
+msgstr "데이터베이스"
+
+#: wp-includes/assets/icon-library-manifest.php:282
+msgctxt "icon label"
+msgid "Dashboard"
+msgstr "대시보드"
+
+#: wp-includes/assets/icon-library-manifest.php:270
+msgctxt "icon label"
+msgid "Crop"
+msgstr "자르기"
+
+#: wp-includes/assets/icon-library-manifest.php:276
+msgctxt "icon label"
+msgid "Currency Dollar"
+msgstr "달러"
+
+#: wp-includes/assets/icon-library-manifest.php:246
+msgctxt "icon label"
+msgid "Columns"
+msgstr "열"
+
+#: wp-includes/assets/icon-library-manifest.php:240
+msgctxt "icon label"
+msgid "Cog"
+msgstr "톱니바퀴"
+
+#: wp-includes/assets/icon-library-manifest.php:234
+msgctxt "icon label"
+msgid "Code"
+msgstr "코드"
+
+#: wp-includes/assets/icon-library-manifest.php:228
+msgctxt "icon label"
+msgid "Cloud Upload"
+msgstr "클라우드 업로드"
+
+#: wp-includes/assets/icon-library-manifest.php:222
+msgctxt "icon label"
+msgid "Cloud"
+msgstr "클라우드"
+
+#: wp-includes/assets/icon-library-manifest.php:216
+msgctxt "icon label"
+msgid "Close"
+msgstr "닫기"
+
+#: wp-includes/assets/icon-library-manifest.php:107
+msgctxt "icon label"
+msgid "Button"
+msgstr "버튼"
+
+#: wp-includes/assets/icon-library-manifest.php:101
+msgctxt "icon label"
+msgid "Brush"
+msgstr "브러시"
+
+#: wp-includes/assets/icon-library-manifest.php:73
+msgctxt "icon label"
+msgid "Backup"
+msgstr "백업"
+
+#: wp-includes/abilities/class-wp-abilities-users.php:760
+msgid "Selects the users to return. Every given filter must match, and a list matches users with any of its values. Results are ordered by username, and values that match no readable user are left out rather than causing an error. If omitted, every readable user is returned. Callers without permission to list users only see public authors, who have published posts in a publicly viewable post type. To read your own profile, use the `core/get-user-info` ability."
+msgstr "반환할 사용자를 선택합니다. 지정한 모든 필터가 일치해야 하며, 목록은 값 중 하나라도 일치하는 사용자와 일치합니다. 결과는 사용자명순으로 정렬되며, 읽을 수 있는 사용자와 일치하지 않는 값은 오류 없이 제외됩니다. 생략하면 읽을 수 있는 모든 사용자가 반환됩니다. 사용자 목록 조회 권한이 없는 호출자는 공개적으로 볼 수 있는 글 유형에 발행된 글이 있는 공개 작성자만 볼 수 있습니다. 본인 프로필을 읽으려면 `core/get-user-info` 기능을 사용하세요."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:455
+msgid "Description of the user. Present when the current user can view it."
+msgstr "사용자 설명입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:465
+msgid "URL of the user. Present when the current user can view it."
+msgstr "사용자의 URL입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:470
+msgid "Author archive URL for the user."
+msgstr "사용자의 작성자 아카이브 URL입니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:478
+msgid "Avatar URLs for the user, keyed by image size in pixels. A size is null when no avatar URL can be resolved for it. Present when the show_avatars option is enabled."
+msgstr "이미지 크기(픽셀)를 키로 하는 사용자의 아바타 URL입니다. 해당 크기의 아바타 URL을 확인할 수 없으면 null입니다. show_avatars 옵션이 활성화되어 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:486
+msgid "Login name for the user. Present when the current user can view it."
+msgstr "사용자의 로그인 이름입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:491
+msgid "The email address for the user. Null when the user has no stored address, or when the stored address is not a valid email. Present when the current user can view it."
+msgstr "사용자의 이메일 주소입니다. 저장된 주소가 없거나 저장된 주소가 올바른 이메일이 아니면 null입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:495
+msgid "First name for the user. Present when the current user can view it."
+msgstr "사용자의 이름입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:499
+msgid "Last name for the user. Present when the current user can view it."
+msgstr "사용자의 성입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:503
+msgid "The nickname for the user. Present when the current user can view it."
+msgstr "사용자의 별명입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:507
+msgid "Locale for the user. Present when the current user can view it."
+msgstr "사용자의 로케일입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:516
+msgid "The registration date, in ISO 8601 format using the site's timezone. Null when the stored date is not a valid date."
+msgstr "사이트 시간대를 사용한 ISO 8601 형식의 가입일입니다. 저장된 날짜가 올바르지 않으면 null입니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:521
+msgid "The registration date, in ISO 8601 format as GMT. Null when the stored date is not a valid date."
+msgstr "GMT 기준 ISO 8601 형식의 가입일입니다. 저장된 날짜가 올바르지 않으면 null입니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:524
+msgid "The registration date for the user. Present when the current user can view it."
+msgstr "사용자의 가입일입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:528
+msgid "Roles assigned to the user. Present when the current user can view them."
+msgstr "사용자에게 할당된 역할입니다. 현재 사용자가 볼 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:705
+msgid "Limit results to users with these IDs. If `pagination.per_page` is omitted, every matching user is returned on the first page."
+msgstr "결과를 해당 ID의 사용자로 제한합니다. `pagination.per_page`를 생략하면 일치하는 모든 사용자가 첫 페이지에 반환됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:716
+msgid "Limit results to users with these slugs. If `pagination.per_page` is omitted, every matching user is returned on the first page."
+msgstr "결과를 해당 슬러그의 사용자로 제한합니다. `pagination.per_page`를 생략하면 일치하는 모든 사용자가 첫 페이지에 반환됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:737
+msgid "Filter users by one or more roles. Requires permission to list users."
+msgstr "하나 이상의 역할로 사용자를 필터링합니다. 사용자 목록 조회 권한이 필요합니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:757
+msgid "Limit results to users with published posts. Use true for all publicly viewable post types, or provide post type names."
+msgstr "결과를 발행된 글이 있는 사용자로 제한합니다. 공개적으로 볼 수 있는 모든 글 유형에는 true를 사용하고, 특정 글 유형은 글 유형 이름을 지정하세요."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:727
+msgid "Limit results to users with these usernames. Requires permission to list users. If `pagination.per_page` is omitted, every matching user is returned on the first page."
+msgstr "결과를 해당 사용자명의 사용자로 제한합니다. 사용자 목록 조회 권한이 필요합니다. `pagination.per_page`를 생략하면 일치하는 모든 사용자가 첫 페이지에 반환됩니다."
+
+#. translators: 1: Option name, 2: Setting name exposed to abilities, 3: Option
+#. name.
+#: wp-includes/abilities/class-wp-abilities-settings.php:255
+msgid "The \"%1$s\" setting is exposed to abilities as \"%2$s\", a name already used by the \"%3$s\" setting, which is no longer exposed."
+msgstr "\"%1$s\" 설정이 기능에 \"%2$s\"(으)로 노출되는데, 이 이름은 더 이상 노출되지 않는 \"%3$s\" 설정에서 이미 사용 중입니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:117
+msgid "Query Users"
+msgstr "사용자 쿼리"
+
+#. translators: %s: The name of the filter, such as ids.
+#: wp-includes/abilities/class-wp-abilities-users.php:210
+msgid "The %s filter must list one or more valid values."
+msgstr "%s 필터에는 올바른 값이 하나 이상 있어야 합니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:256
+msgid "The has_published_posts filter must be true or list one or more post type names."
+msgstr "has_published_posts 필터는 true이거나 글 유형 이름이 하나 이상 있는 목록이어야 합니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:228
+msgid "The roles filter must list one or more role names."
+msgstr "역할 필터에는 역할 이름이 하나 이상 있어야 합니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:249
+msgid "Sorry, you are not allowed to filter users by username."
+msgstr "죄송합니다. 사용자명으로 사용자를 필터링할 권한이 없습니다."
+
+#: wp-includes/abilities/class-wp-abilities-users.php:118
+msgid "Retrieves a paginated list of readable WordPress users, optionally filtered by IDs, slugs, usernames, roles, or published-post authorship. Callers without permission to list users only see public authors. To read your own profile, use `core/get-user-info`. Requires an authenticated user."
+msgstr "ID, 슬러그, 사용자명, 역할 또는 발행 글 작성 여부로 필터링할 수 있는, 읽을 수 있는 워드프레스 사용자의 페이지 단위 목록을 가져옵니다. 사용자 목록 조회 권한이 없는 호출자는 공개 작성자만 볼 수 있습니다. 본인 프로필을 읽으려면 `core/get-user-info`를 사용하세요. 인증된 사용자가 필요합니다."
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:84
+msgid "Get Settings"
+msgstr "설정 가져오기"
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1323
+msgid "Total number of posts matching the underlying query, across all pages. May exceed the number of returned posts when row-level permission checks withhold some of them."
+msgstr "모든 페이지를 통틀어 기본 쿼리와 일치하는 글의 전체 개수입니다. 행 단위 권한 검사로 일부 글이 제외되면 반환된 글 수보다 클 수 있습니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1327
+msgid "Total number of query result pages available for the underlying query. May include pages whose rows are withheld by row-level permission checks."
+msgstr "기본 쿼리에 사용 가능한 쿼리 결과 페이지의 전체 수입니다. 행 단위 권한 검사로 행이 제외된 페이지도 포함될 수 있습니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1330
+#: wp-includes/abilities/class-wp-abilities-users.php:837
+msgid "The totals of the request, across all pages."
+msgstr "모든 페이지를 통틀어 집계한 요청의 합계입니다."
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:85
+msgid "Returns WordPress settings as a flat map of setting name to value. By default returns all settings exposed to abilities, or optionally a subset filtered by settings group, by setting name, or both. A setting whose value does not match its schema is left out. Requires an authenticated user who can manage options."
+msgstr "설정 이름을 설정 값에 대응시킨 단순 맵으로 워드프레스 설정을 반환합니다. 기본적으로 기능에 노출된 모든 설정을 반환하며, 설정 그룹, 설정 이름 또는 둘 다로 필터링한 일부만 반환할 수도 있습니다. 값이 스키마와 일치하지 않는 설정은 제외됩니다. 옵션을 관리할 수 있는 인증된 사용자가 필요합니다."
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:182
+msgid "Return only settings that belong to this settings group. If omitted, settings of every group are returned."
+msgstr "이 설정 그룹에 속한 설정만 반환합니다. 생략하면 모든 그룹의 설정이 반환됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:191
+msgid "Return only the settings with these names. If omitted or empty, all settings allowed by the group filter are returned. When both filters are given, only settings matching both are returned."
+msgstr "해당 이름의 설정만 반환합니다. 생략하거나 비워 두면 그룹 필터가 허용하는 모든 설정이 반환됩니다. 두 필터를 모두 지정하면 둘 다 일치하는 설정만 반환됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-settings.php:211
+msgid "A map of setting name to its current value."
+msgstr "설정 이름을 현재 값에 대응시킨 맵입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1242
+msgid "Filter by parent post ID. Only supported for hierarchical post types. Use 0 for top-level posts."
+msgstr "상위 글 ID로 필터링합니다. 계층형 글 유형에서만 지원됩니다. 최상위 글에는 0을 사용하세요."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1245
+msgid "Selects the posts to return: the readable posts of a `type`, filtered by any of `ids`, `slugs`, `status`, `author`, and `parent`. A post must match every given filter."
+msgstr "반환할 글을 선택합니다. `type`의 읽을 수 있는 글을 `ids`, `slugs`, `status`, `author`, `parent` 중 일부로 필터링합니다. 글은 지정한 모든 필터와 일치해야 합니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1255
+msgid "Page of results to return. Defaults to 1. Requesting a page beyond the last one is an error, unless no post matches the query: then any page returns empty `items` and zero totals. Check `pagination.total_pages` in the result before requesting later pages."
+msgstr "반환할 결과 페이지입니다. 기본값은 1입니다. 마지막 페이지를 넘어서는 페이지를 요청하면 오류가 발생하지만, 쿼리와 일치하는 글이 없으면 어느 페이지든 빈 `items`와 합계 0을 반환합니다. 이후 페이지를 요청하기 전에 결과의 `pagination.total_pages`를 확인하세요."
+
+#. translators: 1: Default number of posts per page, 2: Maximum number of posts
+#. per page.
+#: wp-includes/abilities/class-wp-abilities-content.php:1263
+msgid "Maximum number of posts to return per page. Defaults to %1$d, or to %2$d when `where.ids` or `where.slugs` is given."
+msgstr "페이지당 반환할 최대 글 수입니다. 기본값은 %1$d이며, `where.ids` 또는 `where.slugs`를 지정하면 %2$d입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1269
+#: wp-includes/abilities/class-wp-abilities-users.php:787
+msgid "Selects the page of results to return."
+msgstr "반환할 결과 페이지를 선택합니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1313
+msgid "The readable posts on the requested page, ordered by post date, newest first. Can be empty even when `pagination.total` is not zero, because the totals can count matching posts the current user cannot read."
+msgstr "요청한 페이지에서 읽을 수 있는 글이며, 글 날짜 기준 최신순으로 정렬됩니다. 합계에는 현재 사용자가 읽을 수 없는 일치하는 글도 포함될 수 있으므로, `pagination.total`이 0이 아니어도 비어 있을 수 있습니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1237
+msgid "Filter by the post author, given as the `id` or the `slug` the `author` field of a post returns. An `id` matches the author ID stored on the post, even when that user no longer exists. A `slug` that names no user or a user the current user may not see, as the `author` field reports them, or an `id` and a `slug` that name different users, match no post. Only supported for post types that support authors."
+msgstr "글 작성자로 필터링합니다. 글의 `author` 필드가 반환하는 `id` 또는 `slug`로 지정합니다. `id`는 해당 사용자가 더 이상 존재하지 않더라도 글에 저장된 작성자 ID와 일치합니다. `author` 필드가 보고하는 대로, 사용자가 없거나 현재 사용자가 볼 수 없는 사용자를 가리키는 `slug`, 또는 서로 다른 사용자를 가리키는 `id`와 `slug`는 어떤 글과도 일치하지 않습니다. 작성자를 지원하는 글 유형에서만 지원됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1219
+msgid "Filter readable posts by one or more post statuses. Defaults to publish, or, when `ids` or `slugs` is given, to every status the current user may query. Statuses that are not publicly viewable, other than private, require edit access."
+msgstr "하나 이상의 글 상태로 읽을 수 있는 글을 필터링합니다. 기본값은 publish이며, `ids` 또는 `slugs`를 지정하면 현재 사용자가 조회할 수 있는 모든 상태입니다. private 외에 공개적으로 볼 수 없는 상태에는 편집 권한이 필요합니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1229
+msgid "The user ID of the author, as `author.id` is returned."
+msgstr "`author.id`가 반환하는 작성자의 사용자 ID입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1234
+msgid "The author's user slug (nicename), as `author.slug` is returned and as the REST API users endpoint returns it in `slug`."
+msgstr "`author.slug`가 반환하는 것과 같고, REST API 사용자 엔드포인트가 `slug`로 반환하는 것과 같은 작성자의 사용자 슬러그(닉네임)입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1209
+msgid "Limit the query to posts with these slugs. Each slug is sanitized as a post slug is, so `Hello-World` matches `hello-world`. A slug can match several posts, such as pages under different parents, and every match is returned. The order of the slugs does not affect the order of the results. If `pagination.per_page` is omitted, every matching post is returned on the first page, up to the `per_page` maximum."
+msgstr "쿼리를 해당 슬러그의 글로 제한합니다. 각 슬러그는 글 슬러그와 같은 방식으로 정제되므로 `Hello-World`는 `hello-world`와 일치합니다. 하나의 슬러그가 서로 다른 상위 글 아래의 페이지처럼 여러 글과 일치할 수 있으며, 일치하는 모든 글이 반환됩니다. 슬러그의 순서는 결과 순서에 영향을 주지 않습니다. `pagination.per_page`를 생략하면 `per_page` 최대값까지 일치하는 모든 글이 첫 페이지에 반환됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1187
+msgid "Post type to query for readable posts."
+msgstr "읽을 수 있는 글을 조회할 글 유형입니다."
+
+#. translators: %s: Comma-separated list of field paths.
+#: wp-includes/abilities/class-wp-abilities-content.php:1151
+msgid "Limit each returned post to these fields. A field such as `title` returns all of its sub-fields the current user can see, while a path such as `title.rendered` returns only that sub-field. The `id` is always included. If omitted or empty, the default fields are returned: %s. Requested fields that do not apply to a post are left out of it: raw sub-fields, such as `content.raw`, when the current user cannot edit the post, and fields its post type does not support, such as `parent` for a post type that is not hierarchical. A returned post may therefore hold only its `id`. Password-protected posts differ: when the current user cannot edit one, its `excerpt.rendered` and `content.rendered` are returned as empty strings rather than left out, with `protected` set to true."
+msgstr "각 반환 글을 해당 필드로 제한합니다. `title` 같은 필드는 현재 사용자가 볼 수 있는 모든 하위 필드를 반환하고, `title.rendered` 같은 경로는 해당 하위 필드만 반환합니다. `id`는 항상 포함됩니다. 생략하거나 비워 두면 기본 필드가 반환됩니다: %s. 글에 적용되지 않는 요청 필드는 제외됩니다. 현재 사용자가 글을 편집할 수 없을 때의 `content.raw` 같은 원본 하위 필드와, 계층형이 아닌 글 유형의 `parent`처럼 글 유형이 지원하지 않는 필드가 해당합니다. 따라서 반환된 글에는 `id`만 있을 수도 있습니다. 비밀번호로 보호된 글은 다릅니다. 현재 사용자가 편집할 수 없으면 `excerpt.rendered`와 `content.rendered`는 제외되지 않고 빈 문자열로 반환되며 `protected`가 true로 설정됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1198
+msgid "Limit the query to these post IDs. The order of the IDs does not affect the order of the results. If `pagination.per_page` is omitted, every matching post is returned on the first page."
+msgstr "쿼리를 해당 글 ID로 제한합니다. ID의 순서는 결과 순서에 영향을 주지 않습니다. `pagination.per_page`를 생략하면 일치하는 모든 글이 첫 페이지에 반환됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1051
+msgid "The raw post excerpt. Present when the current user can edit the post."
+msgstr "원본 글 요약입니다. 현재 사용자가 글을 편집할 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1055
+msgid "The rendered post excerpt (HTML). Empty when withheld for a password-protected post."
+msgstr "렌더링된 글 요약(HTML)입니다. 비밀번호로 보호된 글에서 제공되지 않으면 비어 있습니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1062
+msgid "The post excerpt. Present when the post type supports excerpts."
+msgstr "글 요약입니다. 글 유형이 요약을 지원할 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1070
+msgid "The raw, unfiltered post content (block markup). Present when the current user can edit the post."
+msgstr "필터링되지 않은 원본 글 콘텐츠(블록 마크업)입니다. 현재 사용자가 글을 편집할 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1074
+msgid "The rendered post content. Empty when withheld for a password-protected post."
+msgstr "렌더링된 글 콘텐츠입니다. 비밀번호로 보호된 글에서 제공되지 않으면 비어 있습니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1081
+msgid "The post content. Present when the post type supports the editor."
+msgstr "글 콘텐츠입니다. 글 유형이 에디터를 지원할 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1089
+msgid "The user ID of the author, as the `author.id` filter takes it."
+msgstr "`author.id` 필터가 받는 작성자의 사용자 ID입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1093
+msgid "The author's display name, as the REST API users endpoint returns it in `name`. Null when the author no longer exists or the current user may not see them."
+msgstr "REST API 사용자 엔드포인트가 `name`으로 반환하는 작성자의 표시 이름입니다. 작성자가 더 이상 존재하지 않거나 현재 사용자가 볼 수 없으면 null입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1097
+msgid "The author's user slug (nicename), as the REST API users endpoint returns it in `slug`, and as the `author.slug` filter takes it. Null when the author no longer exists or the current user may not see them."
+msgstr "REST API 사용자 엔드포인트가 `slug`로 반환하고 `author.slug` 필터가 받는 작성자의 사용자 슬러그(닉네임)입니다. 작성자가 더 이상 존재하지 않거나 현재 사용자가 볼 수 없으면 null입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1100
+msgid "The post author. Present when the post type supports authors."
+msgstr "글 작성자입니다. 글 유형이 작성자를 지원할 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1104
+msgid "The parent post ID. Present for hierarchical post types."
+msgstr "상위 글 ID입니다. 계층형 글 유형에서 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:146
+msgid "Retrieves a paginated list of the readable posts of a post type exposed to abilities, filtered by any of post IDs, slugs, status, author, and parent. Requires an authenticated user. Filters are exact-match only; the ability does not perform full-text search."
+msgstr "기능에 노출된 글 유형의 읽을 수 있는 글의 페이지 단위 목록을 가져오며, 글 ID, 슬러그, 상태, 작성자, 상위 글 중 일부로 필터링할 수 있습니다. 인증된 사용자가 필요합니다. 필터는 정확히 일치하는 경우만 지원하며, 이 기능은 전체 텍스트 검색을 수행하지 않습니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:414
+#: wp-includes/abilities/class-wp-abilities-users.php:186
+msgid "The where filter must be an object."
+msgstr "where 필터는 객체여야 합니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:432
+msgid "The requested content was not found."
+msgstr "요청한 콘텐츠를 찾을 수 없습니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:452
+msgid "The parent filter is only supported for hierarchical post types."
+msgstr "parent 필터는 계층형 글 유형에서만 지원됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:457
+msgid "The parent filter must be a non-negative integer."
+msgstr "parent 필터는 음이 아닌 정수여야 합니다."
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:472
+msgid "The %s filter is only supported for post types that support authors."
+msgstr "%s 필터는 작성자를 지원하는 글 유형에서만 지원됩니다."
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:486
+msgid "The %s filter must be an object with an id or a slug."
+msgstr "%s 필터는 id 또는 slug가 있는 객체여야 합니다."
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:500
+msgid "The %s ID must be a positive integer."
+msgstr "%s ID는 양의 정수여야 합니다."
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:510
+msgid "The %s slug must be a non-empty string."
+msgstr "%s 슬러그는 비어 있지 않은 문자열이어야 합니다."
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:545
+msgid "The %s filter must list one or more valid post IDs."
+msgstr "%s 필터에는 올바른 글 ID가 하나 이상 있어야 합니다."
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:557
+msgid "The %s filter must list one or more valid post slugs."
+msgstr "%s 필터에는 올바른 글 슬러그가 하나 이상 있어야 합니다."
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:572
+msgid "The %s filter must list one or more post statuses."
+msgstr "%s 필터에는 글 상태가 하나 이상 있어야 합니다."
+
+#. translators: %s: Parameter.
+#: wp-includes/abilities/class-wp-abilities-content.php:586
+msgid "The %s filter must list valid post statuses."
+msgstr "%s 필터에는 올바른 글 상태가 있어야 합니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:977
+msgid "The post ID."
+msgstr "글 ID입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:981
+msgid "The post type."
+msgstr "글 유형입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:985
+msgid "The post status."
+msgstr "글 상태입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:994
+msgid "The publication date, in ISO 8601 format using the site's timezone. Null when the date cannot be resolved."
+msgstr "사이트 시간대를 사용한 ISO 8601 형식의 발행일입니다. 날짜를 확인할 수 없으면 null입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:999
+msgid "The publication date, in ISO 8601 format as GMT. Null when the date cannot be resolved."
+msgstr "GMT 기준 ISO 8601 형식의 발행일입니다. 날짜를 확인할 수 없으면 null입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1002
+msgid "The publication date."
+msgstr "발행일입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1011
+msgid "The last modified date, in ISO 8601 format using the site's timezone. Null when the date cannot be resolved."
+msgstr "사이트 시간대를 사용한 ISO 8601 형식의 마지막 수정일입니다. 날짜를 확인할 수 없으면 null입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1016
+msgid "The last modified date, in ISO 8601 format as GMT. Null when the date cannot be resolved."
+msgstr "GMT 기준 ISO 8601 형식의 마지막 수정일입니다. 날짜를 확인할 수 없으면 null입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1019
+msgid "The last modified date."
+msgstr "마지막 수정일입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1023
+msgid "The post slug."
+msgstr "글 슬러그입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1028
+msgid "The permalink URL."
+msgstr "퍼머링크 URL입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1036
+msgid "The raw post title. Present when the current user can edit the post."
+msgstr "원본 글 제목입니다. 현재 사용자가 글을 편집할 수 있을 때 포함됩니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1040
+msgid "The rendered post title."
+msgstr "렌더링된 글 제목입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:1043
+msgid "The post title. Present when the post type supports titles."
+msgstr "글 제목입니다. 글 유형이 제목을 지원할 때 포함됩니다."
+
+#: wp-includes/abilities-api/class-wp-ability.php:334
+msgid "The ability properties should provide a valid `required_capabilities` list of non-empty strings."
+msgstr "기능 속성에는 비어 있지 않은 문자열로 이루어진 올바른 `required_capabilities` 목록이 있어야 합니다."
+
+#: wp-includes/abilities-api/class-wp-ability.php:351
+msgid "The ability properties must provide a valid `permission_callback` function or a non-empty `required_capabilities` list."
+msgstr "기능 속성에는 올바른 `permission_callback` 함수 또는 비어 있지 않은 `required_capabilities` 목록이 있어야 합니다."
+
+#. translators: %s ability name.
+#: wp-includes/abilities-api/class-wp-ability.php:848
+msgid "Ability \"%s\" must provide a valid permission callback, or omit it and declare required capabilities."
+msgstr "기능 \"%s\"에는 올바른 권한 콜백이 있어야 하며, 콜백을 생략하는 경우 필요한 권한을 선언해야 합니다."
+
+#: wp-includes/abilities.php:43
+msgid "Abilities that retrieve or manage posts and other content."
+msgstr "글과 기타 콘텐츠를 가져오거나 관리하는 기능입니다."
+
+#: wp-includes/abilities/class-wp-abilities-content.php:145
+msgid "Query Content"
+msgstr "콘텐츠 쿼리"
+
+#: wp-includes/class-wp-xmlrpc-server.php:7123
+msgid "Only one pingback can be processed per request."
+msgstr "요청당 핑백은 하나만 처리할 수 있습니다."
+
+#. translators: %s: The attribute name.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1277
+msgid "The \"%s\" attribute cannot be bound on an \"object\" element, so the binding was ignored."
+msgstr "\"object\" 요소에는 \"%s\" 속성을 바인딩할 수 없으므로 바인딩이 무시되었습니다."
 
 #: wp-includes/class-wp-xmlrpc-server.php:1539
 msgid "Sorry, this post type is not supported over XML-RPC."
@@ -1366,6 +1845,63 @@ msgctxt "block description"
 msgid "Container for tab panel content in a tabbed interface."
 msgstr "탭 인터페이스에서 탭 패널 콘텐츠를 담는 컨테이너입니다."
 
+#: wp-includes/build/scripts/core-fields/root_site/title/field.php:12
+#: wp-includes/js/dist/edit-site.js:67460
+msgid "Displays in your site's layout via the Site Title block."
+msgstr "사이트 제목 블록을 통해 사이트 레이아웃에 표시됩니다."
+
+#: wp-includes/build/scripts/core-fields/root_site/description/field.php:12
+#: wp-includes/js/dist/edit-site.js:67469
+msgid "In a few words, explain what this site is about. Displays in your site's layout via the Site Tagline block."
+msgstr "이 사이트가 어떤 사이트인지 간단히 설명하세요. 사이트 태그라인 블록을 통해 사이트 레이아웃에 표시됩니다."
+
+#: wp-includes/build/scripts/core-fields/root_site/site_logo/field.php:12
+#: wp-includes/js/dist/edit-site.js:67478
+msgid "Displays in your site's layout via the Site Logo block."
+msgstr "사이트 로고 블록을 통해 사이트 레이아웃에 표시됩니다."
+
+#: wp-includes/build/scripts/core-fields/root_site/site_icon/field.php:12
+#: wp-includes/js/dist/edit-site.js:67491
+msgid "Shown in browser tabs, bookmarks, and mobile apps. It should be square and at least 512 by 512 pixels."
+msgstr "브라우저 탭, 북마크, 모바일 앱에 표시됩니다. 정사각형이어야 하며 512 × 512 픽셀 이상이어야 합니다."
+
+#: wp-includes/build/scripts/core-fields/post_type_supports/scheduled_date/field.php:13
+msgid "Scheduled Date"
+msgstr "예약 날짜"
+
+#: wp-includes/build/scripts/core-fields/post_type_supports/last_edited_date/field.php:12
+msgid "Last edited"
+msgstr "마지막 편집"
+
+#: wp-includes/build/scripts/core-fields/post_type_supports/post_content_info/field.php:16
+msgid "Post content information"
+msgstr "글 콘텐츠 정보"
+
+#: wp-includes/js/dist/block-library.js:54360
+#: wp-includes/js/dist/editor.js:109012 wp-includes/js/dist/editor.js:109268
+#: wp-admin/includes/image-edit.php:92
+msgid "Flip horizontal"
+msgstr "좌우 뒤집기"
+
+#: wp-includes/js/dist/block-library.js:54371
+#: wp-includes/js/dist/editor.js:109028 wp-includes/js/dist/editor.js:109272
+#: wp-admin/includes/image-edit.php:91
+msgid "Flip vertical"
+msgstr "상하 뒤집기"
+
+#: wp-includes/script-loader.php:1020
+msgid "The server cannot process HEIC images. Convert it to JPEG before uploading."
+msgstr "서버에서 HEIC 이미지를 처리할 수 없습니다. 업로드하기 전에 JPEG로 변환하세요."
+
+#. translators: %s: RSS feed title.
+#: wp-includes/widgets/class-wp-widget-rss.php:98
+msgid "RSS feed: %s"
+msgstr "RSS 피드: %s"
+
+#: wp-login.php:1547
+msgid "Selecting \"Remember Me\" increases the length of time until you&#8217;re asked to log in again on this device. To keep your account secure, use this option only on your personal devices."
+msgstr "\"로그인 상태 유지\"를 선택하면 이 기기에서 다시 로그인하라는 요청을 받기까지의 시간이 늘어납니다. 계정을 안전하게 보호하려면 개인 기기에서만 이 옵션을 사용하세요."
+
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:164
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:307
 msgid "Whether to convert image formats."
@@ -1375,6 +1911,203 @@ msgstr "이미지 형식 변환 여부입니다."
 msgid "Whether to generate image sub sizes."
 msgstr "이미지 하위 크기 생성 여부입니다."
 
+#. translators: %s: Parameter name.
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2622
+msgid "%s contains an invalid image size."
+msgstr "%s에 올바르지 않은 이미지 크기가 포함되어 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2671
+msgid "Uploaded image must have positive dimensions."
+msgstr "업로드한 이미지의 크기는 양수여야 합니다."
+
+#. translators: 1: Actual width, 2: actual height, 3: expected width, 4:
+#. expected height.
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2697
+msgid "Uploaded image dimensions (%1$dx%2$d) do not match original image dimensions (%3$dx%4$d)."
+msgstr "업로드한 이미지 크기(%1$d×%2$d)가 원본 이미지 크기(%3$d×%4$d)와 일치하지 않습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2730
+msgid "Unknown image size."
+msgstr "알 수 없는 이미지 크기입니다."
+
+#. translators: 1: Image size name, 2: maximum width, 3: actual width.
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2748
+msgid "Uploaded image width (%3$d) exceeds maximum for \"%1$s\" size (%2$d)."
+msgstr "업로드한 이미지 너비(%3$d)가 \"%1$s\" 크기의 최대값(%2$d)을 초과합니다."
+
+#. translators: 1: Image size name, 2: maximum height, 3: actual height.
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2762
+msgid "Uploaded image height (%3$d) exceeds maximum for \"%1$s\" size (%2$d)."
+msgstr "업로드한 이미지 높이(%3$d)가 \"%1$s\" 크기의 최대값(%2$d)을 초과합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2841
+msgid "Invalid post ID. Only images and PDFs can be sideloaded."
+msgstr "올바르지 않은 글 ID입니다. 이미지와 PDF만 사이드로드할 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2861
+msgid "The attachment is not stored in the uploads directory, so a file cannot be sideloaded for it."
+msgstr "첨부 파일이 업로드 디렉터리에 저장되어 있지 않으므로 파일을 사이드로드할 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2978
+msgid "Could not read image dimensions. The file may be corrupted or an unsupported format."
+msgstr "이미지 크기를 읽을 수 없습니다. 파일이 손상되었거나 지원되지 않는 형식일 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:3057
+msgid "Unable to read the sideloaded image file."
+msgstr "사이드로드한 이미지 파일을 읽을 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:3072
+msgid "Unable to update the attached file for this attachment."
+msgstr "이 첨부 파일의 첨부된 파일을 업데이트할 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:3206
+msgid "Invalid sub-size file name. File names must have been produced by a prior sideload for this attachment."
+msgstr "올바르지 않은 하위 크기 파일 이름입니다. 파일 이름은 이 첨부 파일에 대한 이전 사이드로드에서 생성된 것이어야 합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:3389
+msgid "A grouped sub-size entry may only name regular image sizes."
+msgstr "그룹화된 하위 크기 항목에는 일반 이미지 크기만 지정할 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-global-styles-controller.php:697
+msgid "CSS must be a string."
+msgstr "CSS는 문자열이어야 합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icon-collections-controller.php:56
+#: wp-includes/rest-api/endpoints/class-wp-rest-icons-controller.php:58
+msgid "Icon collection slug."
+msgstr "아이콘 컬렉션 슬러그입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icon-collections-controller.php:97
+msgid "Sorry, you are not allowed to view the registered icon collections."
+msgstr "죄송합니다. 등록된 아이콘 컬렉션을 볼 권한이 없습니다."
+
+#. translators: %s: Icon collection slug.
+#: wp-includes/rest-api/endpoints/class-wp-rest-icon-collections-controller.php:177
+#: wp-includes/rest-api/endpoints/class-wp-rest-icons-controller.php:161
+msgid "Icon collection not found: \"%s\"."
+msgstr "아이콘 컬렉션을 찾을 수 없습니다: \"%s\"."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icon-collections-controller.php:234
+msgid "The icon collection slug."
+msgstr "아이콘 컬렉션 슬러그입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icon-collections-controller.php:240
+msgid "The icon collection label."
+msgstr "아이콘 컬렉션 레이블입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icon-collections-controller.php:246
+msgid "The icon collection description."
+msgstr "아이콘 컬렉션 설명입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icons-controller.php:317
+msgid "The slug of the collection this icon belongs to."
+msgstr "이 아이콘이 속한 컬렉션의 슬러그입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-icons-controller.php:351
+msgid "Limit results to icons belonging to the given collection slug."
+msgstr "결과를 지정한 컬렉션 슬러그에 속한 아이콘으로 제한합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php:1208
+msgid "The date the template was published, in the site's timezone."
+msgstr "사이트 시간대 기준으로 템플릿이 발행된 날짜입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:52
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:186
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:52
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:192
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:46
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:204
+msgid "Entity kind."
+msgstr "엔티티 종류입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:58
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:191
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:58
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:197
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:51
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:209
+msgid "Entity name."
+msgstr "엔티티 이름입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php:87
+#: wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php:87
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:79
+msgid "Invalid entity kind or name."
+msgstr "올바르지 않은 엔티티 종류 또는 이름입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:87
+msgid "Sorry, you are not allowed to read view config."
+msgstr "죄송합니다. 보기 구성을 읽을 권한이 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:214
+msgid "The schema version of the configuration."
+msgstr "구성의 스키마 버전입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:219
+msgid "Default view configuration."
+msgstr "기본 보기 구성입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:233
+msgid "Default layout configurations."
+msgstr "기본 레이아웃 구성입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:294
+msgid "List of default views."
+msgstr "기본 보기 목록입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php:322
+msgid "Default form configuration."
+msgstr "기본 폼 구성입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:388
+msgid "Limit results to abilities matching the given behavioral annotations."
+msgstr "결과를 지정한 동작 어노테이션과 일치하는 기능으로 제한합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:130
+msgid "Image size. Can be a single size name or an array of size names to register the same file under multiple sizes."
+msgstr "이미지 크기입니다. 단일 크기 이름이거나, 같은 파일을 여러 크기로 등록하기 위한 크기 이름 배열일 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:187
+msgid "Array of sub-size metadata collected from sideload responses."
+msgstr "사이드로드 응답에서 수집한 하위 크기 메타데이터 배열입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:234
+msgid "Size name, or an array of size names when a single file is registered under multiple sizes with matching dimensions."
+msgstr "크기 이름이며, 크기가 일치하는 하나의 파일을 여러 크기로 등록하는 경우 크기 이름 배열입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:313
+msgid "URL of an external image to sideload into the media library, instead of uploading a file."
+msgstr "파일을 업로드하는 대신 미디어 라이브러리로 사이드로드할 외부 이미지의 URL입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:334
+msgid "Invalid URL. Provide a valid, publicly reachable HTTP or HTTPS image URL."
+msgstr "올바르지 않은 URL입니다. 공개적으로 접근할 수 있는 올바른 HTTP 또는 HTTPS 이미지 URL을 입력하세요."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:678
+msgid "Could not determine a filename from the provided URL."
+msgstr "제공된 URL에서 파일 이름을 확인할 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:693
+msgid "The provided URL does not point to a supported image file."
+msgstr "제공된 URL이 지원되는 이미지 파일을 가리키지 않습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1905
+msgid "Encode quality (1-100) from the wp_editor_set_quality filter, resolved against the output MIME type. The \"default\" value applies to the full-size image; \"sizes\" lists per-registered-size overrides where the filtered value differs from \"default\"."
+msgstr "wp_editor_set_quality 필터의 인코딩 품질(1-100)이며, 출력 MIME 유형을 기준으로 확인됩니다. \"default\" 값은 원본 크기 이미지에 적용되고, \"sizes\"는 필터링된 값이 \"default\"와 다른 경우 등록된 크기별 재정의를 나열합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1923
+msgid "The output MIME type this image should be converted to, based on the image_editor_output_format filter. Null if no conversion is needed."
+msgstr "image_editor_output_format 필터에 따라 이 이미지를 변환할 출력 MIME 유형입니다. 변환이 필요하지 않으면 null입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1930
+msgid "Whether to use progressive/interlaced encoding when saving this image."
+msgstr "이 이미지를 저장할 때 프로그레시브/인터레이스 인코딩을 사용할지 여부입니다."
+
+#. translators: %s: Parameter name.
+#: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2613
+msgid "%s must be a string or an array of strings."
+msgstr "%s은(는) 문자열 또는 문자열 배열이어야 합니다."
+
 #: wp-includes/icons.php:100 wp-admin/includes/class-wp-debug-data.php:298
 #: wp-admin/includes/class-wp-privacy-policy-content.php:710
 #: wp-admin/includes/media.php:558 wp-admin/includes/template.php:2141
@@ -1383,11 +2116,235 @@ msgstr "이미지 하위 크기 생성 여부입니다."
 msgid "WordPress"
 msgstr "워드프레스"
 
+#: wp-includes/html-api/class-wp-html-tag-processor.php:4034
+msgid "Comment text cannot contain a comment closer."
+msgstr "주석 텍스트에는 주석 닫기 문자열을 포함할 수 없습니다."
+
+#: wp-includes/html-api/class-wp-html-tag-processor.php:4058
+msgid "Processing instruction data cannot contain \">\"."
+msgstr "처리 명령 데이터에는 \">\"를 포함할 수 없습니다."
+
+#: wp-includes/html-api/class-wp-html-tag-processor.php:4071
+msgid "Processing instruction data cannot start with whitespace. Try ltrim( $plaintext_content, \" \\t\\f\\r\\n\" )."
+msgstr "처리 명령 데이터는 공백으로 시작할 수 없습니다. ltrim( $plaintext_content, \" \\t\\f\\r\\n\" )을 사용해 보세요."
+
+#: wp-includes/html-api/class-wp-html-tag-processor.php:4108
+msgid "This token does not support setting modifiable text."
+msgstr "이 토큰은 수정 가능한 텍스트 설정을 지원하지 않습니다."
+
+#: wp-includes/html-api/class-wp-html-tag-processor.php:4155
+msgid "SCRIPT text with an unrecognized content type cannot contain a SCRIPT tag. Apply the escaping appropriate for the content type."
+msgstr "인식할 수 없는 콘텐츠 유형의 SCRIPT 텍스트에는 SCRIPT 태그를 포함할 수 없습니다. 콘텐츠 유형에 맞는 이스케이프를 적용하세요."
+
+#. translators: %s: HTML tag name.
+#: wp-includes/html-api/class-wp-html-tag-processor.php:4184
+msgid "%s text cannot contain its own closing tag."
+msgstr "%s 텍스트에는 자체 닫는 태그를 포함할 수 없습니다."
+
+#: wp-includes/html-api/class-wp-html-tag-processor.php:4264
+msgid "Only the IFRAME, NOEMBED, NOFRAMES, SCRIPT, STYLE, TEXTAREA, TITLE, and XMP tags support setting modifiable text."
+msgstr "IFRAME, NOEMBED, NOFRAMES, SCRIPT, STYLE, TEXTAREA, TITLE, XMP 태그만 수정 가능한 텍스트 설정을 지원합니다."
+
+#: wp-includes/icons.php:101
+msgid "Default icon collection."
+msgstr "기본 아이콘 컬렉션입니다."
+
+#. translators: %s: The attribute name.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1334
+msgid "Attempted to bind a non-scalar value to the \"%s\" attribute. Ensure the state/context property or the derived state closure resolves to a string, number, or boolean."
+msgstr "\"%s\" 속성에 스칼라가 아닌 값을 바인딩하려고 했습니다. 상태/컨텍스트 속성 또는 파생 상태 클로저가 문자열, 숫자 또는 불리언으로 확인되도록 하세요."
+
+#. translators: %s: The attribute name.
+#: wp-includes/interactivity-api/class-wp-interactivity-api.php:1366
+msgid "Attempted to bind a non-finite number to the \"%s\" attribute. Ensure the state/context property or the derived state closure resolves to a finite number or a string."
+msgstr "\"%s\" 속성에 유한하지 않은 숫자를 바인딩하려고 했습니다. 상태/컨텍스트 속성 또는 파생 상태 클로저가 유한한 숫자 또는 문자열로 확인되도록 하세요."
+
+#: wp-includes/media-template.php:542 wp-includes/media-template.php:798
+#: wp-admin/includes/media.php:3031 wp-admin/includes/media.php:3356
+msgid "Image Caption"
+msgstr "이미지 캡션"
+
+#: wp-includes/media-template.php:544 wp-includes/media-template.php:800
+#: wp-admin/includes/media.php:3358
+msgid "Short Description"
+msgstr "간단한 설명"
+
+#. translators: %s: Media item title or file name.
+#: wp-includes/media.php:5201
+msgid "Viewing media item: %s"
+msgstr "미디어 항목 보기: %s"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:313
+msgid "Behavioral annotations for the ability."
+msgstr "기능의 동작 어노테이션입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:317
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:392
+msgid "Whether the ability does not modify its environment."
+msgstr "기능이 환경을 수정하지 않는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:321
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:396
+msgid "Whether the ability may perform destructive updates to its environment."
+msgstr "기능이 환경에 파괴적인 업데이트를 수행할 수 있는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:325
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:400
+msgid "Whether repeated calls with the same arguments have no additional effect."
+msgstr "같은 인수로 반복 호출해도 추가적인 영향이 없는지 여부입니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:332
+msgid "Whether the ability is meant to be available to clients such as the REST API, MCP, or AI agents. Defaults to false, but individual channel settings such as show_in_rest can override it."
+msgstr "기능을 REST API, MCP 또는 AI 에이전트와 같은 클라이언트에서 사용할 수 있게 할지 여부입니다. 기본값은 false이며, show_in_rest 같은 개별 채널 설정으로 재정의할 수 있습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:377
+msgid "Limit results to abilities in a specific namespace."
+msgstr "결과를 특정 네임스페이스의 기능으로 제한합니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php:383
+msgid "Limit results to abilities matching all of the given meta fields."
+msgstr "결과를 지정한 모든 메타 필드와 일치하는 기능으로 제한합니다."
+
 #. translators: %s: the configuration key.
 #: wp-includes/class-wp-view-config-data.php:283
 #: wp-includes/class-wp-view-config-data.php:427
 msgid "\"%s\" is not a documented view configuration key."
 msgstr "\"%s\"은(는) 문서화된 뷰 구성 키가 아닙니다."
+
+#: wp-includes/class-wp-icons-registry.php:227
+msgid "Icon is already registered."
+msgstr "아이콘이 이미 등록되어 있습니다."
+
+#. translators: %s: Icon name.
+#: wp-includes/class-wp-icons-registry.php:261
+msgid "Icon \"%s\" is not registered."
+msgstr "아이콘 \"%s\"이(가) 등록되지 않았습니다."
+
+#: wp-includes/class-wp-icons-registry.php:397
+msgid "Icon file is missing or unreadable."
+msgstr "아이콘 파일이 없거나 읽을 수 없습니다."
+
+#: wp-includes/class-wp-view-config-data.php:265
+#: wp-includes/class-wp-view-config-data.php:414
+msgid "A view configuration patch must declare a supported schema version."
+msgstr "보기 구성 패치는 지원되는 스키마 버전을 선언해야 합니다."
+
+#: wp-includes/class-wp-view-config-data.php:529
+#: wp-includes/class-wp-view-config-data.php:559
+msgid "A view configuration patch value must match the shape of the value it patches: a list merges into a list, and an associative array into an associative array."
+msgstr "보기 구성 패치 값은 패치 대상 값의 형태와 일치해야 합니다. 목록은 목록에, 연관 배열은 연관 배열에 병합됩니다."
+
+#: wp-includes/class-wp-xmlrpc-server.php:6656
+#: wp-includes/class-wp-xmlrpc-server.php:6663
+msgid "Invalid attachment data."
+msgstr "올바르지 않은 첨부 파일 데이터입니다."
+
+#. translators: 1: oembed_providers, 2: The oEmbed provider URL pattern.
+#: wp-includes/class-wp-oembed.php:235
+msgid "The oEmbed provider data returned by the %1$s filter at key %2$s is malformed. The providers array must be a mapping of provider URL patterns to a tuple array consisting of a provider endpoint URL string at index 0 and an optional boolean regex flag at index 1."
+msgstr "%2$s 키에서 %1$s 필터가 반환한 oEmbed 제공자 데이터의 형식이 올바르지 않습니다. 제공자 배열은 제공자 URL 패턴을, 인덱스 0의 제공자 엔드포인트 URL 문자열과 인덱스 1의 선택적 불리언 정규식 플래그로 이루어진 튜플 배열에 대응시키는 맵이어야 합니다."
+
+#: wp-includes/comment.php:2842 wp-admin/includes/ajax-actions.php:2089
+msgid "Someone"
+msgstr "누군가"
+
+#. translators: 1: Note author's name, 2: Post title.
+#: wp-includes/comment.php:2859
+msgid "%1$s mentioned you in a note on \"%2$s\"."
+msgstr "%1$s님이 \"%2$s\"의 메모에서 회원님을 언급했습니다."
+
+#. translators: Note mention notification email subject. 1: Site title, 2: Post
+#. title.
+#: wp-includes/comment.php:2861
+msgid "[%1$s] You were mentioned in a note on \"%2$s\""
+msgstr "[%1$s] \"%2$s\"의 메모에서 회원님이 언급되었습니다"
+
+#: wp-includes/comment.php:3598
+msgid "Trackbacks are disabled in non-production environments."
+msgstr "프로덕션이 아닌 환경에서는 트랙백이 비활성화됩니다."
+
+#. translators: %s: Environment variable name.
+#: wp-includes/connectors.php:539
+msgid "The %s environment variable must contain application password credentials in \"username:password\" format."
+msgstr "%s 환경 변수에는 \"username:password\" 형식의 애플리케이션 비밀번호 자격 증명이 있어야 합니다."
+
+#. translators: %s: PHP constant name.
+#: wp-includes/connectors.php:562
+msgid "The %s constant must contain application password credentials in \"username:password\" format."
+msgstr "%s 상수에는 \"username:password\" 형식의 애플리케이션 비밀번호 자격 증명이 있어야 합니다."
+
+#. translators: %s: Connector name.
+#: wp-includes/connectors.php:818
+msgid "%s Credentials"
+msgstr "%s 자격 증명"
+
+#. translators: %s: Connector name.
+#: wp-includes/connectors.php:823
+msgid "Application password credentials for the %s connector."
+msgstr "%s 커넥터의 애플리케이션 비밀번호 자격 증명입니다."
+
+#. translators: %s: Connector ID.
+#: wp-includes/class-wp-connector-registry.php:207
+msgid "Connector \"%s\" authentication method must be \"api_key\", \"application_password\", or \"none\"."
+msgstr "커넥터 \"%s\"의 인증 방식은 \"api_key\", \"application_password\" 또는 \"none\"이어야 합니다."
+
+#. translators: %s: Theme name.
+#: wp-includes/class-wp-customize-manager.php:4951
+#: wp-admin/theme-install.php:71 wp-admin/themes.php:241
+#: wp-admin/js/theme.js:40
+msgid "Theme details: %s"
+msgstr "테마 상세 정보: %s"
+
+#: wp-includes/class-wp-editor.php:1390
+msgid "Extended Toolbar"
+msgstr "확장 툴바"
+
+#: wp-includes/class-wp-icon-collections-registry.php:61
+msgid "Icon collection slug must be a string."
+msgstr "아이콘 컬렉션 슬러그는 문자열이어야 합니다."
+
+#: wp-includes/class-wp-icon-collections-registry.php:70
+msgid "Icon collection slug must start and end with a lowercase letter or digit and contain only lowercase letters, digits, hyphens, and underscores."
+msgstr "아이콘 컬렉션 슬러그는 소문자 또는 숫자로 시작하고 끝나야 하며, 소문자, 숫자, 하이픈, 밑줄만 포함할 수 있습니다."
+
+#: wp-includes/class-wp-icon-collections-registry.php:79
+msgid "Icon collection is already registered."
+msgstr "아이콘 컬렉션이 이미 등록되어 있습니다."
+
+#: wp-includes/class-wp-icon-collections-registry.php:88
+msgid "Icon collection properties must be an array."
+msgstr "아이콘 컬렉션 속성은 배열이어야 합니다."
+
+#. translators: %s: The name of a user-provided key.
+#: wp-includes/class-wp-icon-collections-registry.php:101
+msgid "Invalid icon collection property: \"%s\"."
+msgstr "올바르지 않은 아이콘 컬렉션 속성입니다: \"%s\"."
+
+#: wp-includes/class-wp-icon-collections-registry.php:113
+msgid "Icon collection label must be a string."
+msgstr "아이콘 컬렉션 레이블은 문자열이어야 합니다."
+
+#: wp-includes/class-wp-icon-collections-registry.php:122
+msgid "Icon collection description must be a string."
+msgstr "아이콘 컬렉션 설명은 문자열이어야 합니다."
+
+#. translators: %s: Icon collection slug.
+#: wp-includes/class-wp-icon-collections-registry.php:169
+msgid "Icon collection \"%s\" not found."
+msgstr "아이콘 컬렉션 \"%s\"을(를) 찾을 수 없습니다."
+
+#: wp-includes/class-wp-icons-registry.php:100
+msgid "Icon name must be namespaced in the form \"collection/icon-name\"."
+msgstr "아이콘 이름은 \"collection/icon-name\" 형식으로 네임스페이스가 지정되어야 합니다."
+
+#: wp-includes/class-wp-icons-registry.php:121
+msgid "Icon names must start and end with a lowercase letter or digit and contain only lowercase letters, digits, hyphens, and underscores."
+msgstr "아이콘 이름은 소문자 또는 숫자로 시작하고 끝나야 하며, 소문자, 숫자, 하이픈, 밑줄만 포함할 수 있습니다."
+
+#. translators: %s: Icon collection slug.
+#: wp-includes/class-wp-icons-registry.php:148
+msgid "Icon collection \"%s\" is not registered."
+msgstr "아이콘 컬렉션 \"%s\"이(가) 등록되지 않았습니다."
 
 #. translators: %1$s: current audio time, %2$s: total audio duration.
 #: wp-includes/blocks/playlist.php:104
@@ -1395,6 +2352,37 @@ msgstr "\"%s\"은(는) 문서화된 뷰 구성 키가 아닙니다."
 msgctxt "audio current time of total duration"
 msgid "%1$s of %2$s"
 msgstr "%1$s / %2$s"
+
+#: wp-includes/blocks/playlist-track.php:36 wp-includes/blocks/playlist.php:46
+msgid "Unknown title"
+msgstr "알 수 없는 제목"
+
+#. translators: Visually hidden label for the track duration (screen reader
+#. text).
+#: wp-includes/blocks/playlist-track.php:56
+#: wp-includes/js/dist/block-library.js:76304
+msgid "Duration:"
+msgstr "재생 시간:"
+
+#: wp-includes/blocks/playlist.php:102
+#: wp-includes/js/dist/block-library.js:74989
+#: wp-includes/js/dist/block-library.js:75089
+msgid "Seek"
+msgstr "탐색"
+
+#: wp-includes/blocks/tab-list.php:26
+msgid "Tabbed content"
+msgstr "탭 콘텐츠"
+
+#. translators: %s: The received block type name type.
+#: wp-includes/class-wp-block-type-registry.php:61
+msgid "Block type names must be strings, received %s."
+msgstr "블록 유형 이름은 문자열이어야 하지만 %s을(를) 받았습니다."
+
+#. translators: %s: Block name.
+#: wp-includes/class-wp-block-type-registry.php:71
+msgid "Block type names must not contain uppercase characters. \"%s\" was given."
+msgstr "블록 유형 이름에는 대문자를 포함할 수 없습니다. \"%s\"이(가) 주어졌습니다."
 
 #: wp-includes/abilities.php:98 wp-includes/abilities.php:306
 #: wp-admin/includes/class-wp-site-health.php:2854
@@ -1435,6 +2423,67 @@ msgstr "이름."
 msgid "Family name."
 msgstr "성."
 
+#: wp-includes/abilities.php:94
+msgid "The site locale in dash form (e.g. en-US)."
+msgstr "대시 형식의 사이트 로케일입니다(예: en-US)."
+
+#: wp-includes/abilities.php:169
+msgid "Public-facing name selected by the user."
+msgstr "사용자가 선택한 공개용 이름입니다."
+
+#: wp-includes/abilities.php:206 wp-admin/user-edit.php:535
+msgid "Nickname"
+msgstr "별명"
+
+#: wp-includes/abilities.php:211 wp-admin/user-edit.php:661
+msgid "Biographical Info"
+msgstr "자기소개"
+
+#: wp-includes/abilities.php:212
+msgid "User-authored biography. May be empty."
+msgstr "사용자가 작성한 소개글입니다. 비어 있을 수 있습니다."
+
+#: wp-includes/abilities.php:217
+msgid "Personal website URL."
+msgstr "개인 웹사이트 URL입니다."
+
+#: wp-includes/abilities.php:226
+msgid "Returns profile details for the current authenticated user to support personalization, auditing, and access-aware behavior. By default returns all fields, or optionally a filtered subset."
+msgstr "개인화, 감사, 접근 권한 인식 동작을 지원하기 위해 현재 인증된 사용자의 프로필 상세 정보를 반환합니다. 기본적으로 모든 필드를 반환하며, 필터링한 일부만 반환할 수도 있습니다."
+
+#: wp-includes/abilities.php:290
+msgid "Environment Type"
+msgstr "환경 유형"
+
+#: wp-includes/abilities.php:291
+msgid "The site's runtime environment classification."
+msgstr "사이트 런타임 환경의 분류입니다."
+
+#: wp-includes/abilities.php:296
+#: wp-admin/includes/class-wp-site-health.php:2866
+msgid "PHP Version"
+msgstr "PHP 버전"
+
+#: wp-includes/abilities.php:301
+msgid "Database Server Info"
+msgstr "데이터베이스 서버 정보"
+
+#: wp-includes/abilities.php:316
+msgid "Returns core details about the site's runtime context for diagnostics and compatibility (environment, PHP runtime, database server info, WordPress version). By default returns all fields, or optionally a filtered subset."
+msgstr "진단 및 호환성을 위해 사이트 런타임 컨텍스트의 핵심 정보(환경, PHP 런타임, 데이터베이스 서버 정보, 워드프레스 버전)를 반환합니다. 기본적으로 모든 필드를 반환하며, 필터링한 일부만 반환할 수도 있습니다."
+
+#: wp-includes/abilities.php:173
+msgid "User Nicename"
+msgstr "사용자 별명"
+
+#: wp-includes/abilities.php:207
+msgid "Informal name. Defaults to the username."
+msgstr "비공식적인 이름입니다. 기본값은 사용자명입니다."
+
+#: wp-includes/abilities.php:174
+msgid "URL-friendly slug for the user. Defaults to the username."
+msgstr "사용자의 URL 친화적인 슬러그입니다. 기본값은 사용자명입니다."
+
 #: wp-includes/abilities.php:83 wp-admin/options-general.php:298
 msgid "Administration Email Address"
 msgstr "관리자 이메일 주소"
@@ -1446,6 +2495,22 @@ msgstr "유효하지 않은 출력입니다."
 #: wp-includes/abilities-api/class-wp-ability.php:697
 msgid "Invalid input."
 msgstr "유효하지 않은 입력입니다."
+
+#: wp-includes/abilities-api/class-wp-ability.php:389
+msgid "The ability meta should provide a valid `public` boolean."
+msgstr "기능 메타에는 올바른 `public` 불리언이 있어야 합니다."
+
+#: wp-includes/abilities.php:74
+msgid "The public URL where visitors access the site. May differ from the WordPress installation URL."
+msgstr "방문자가 사이트에 접속하는 공개 URL입니다. 워드프레스 설치 URL과 다를 수 있습니다."
+
+#: wp-includes/abilities.php:79 wp-includes/option.php:2787
+msgid "The URL where WordPress core files are served. May differ from the public site URL."
+msgstr "워드프레스 코어 파일이 제공되는 URL입니다. 공개 사이트 URL과 다를 수 있습니다."
+
+#: wp-includes/abilities.php:88
+msgid "Site Charset"
+msgstr "사이트 문자셋"
 
 #. translators: 1: 'module_dependencies', 2: Script handle, 3: 'in_footer', 4:
 #. 'strategy', 5: 'defer'.
@@ -4700,10 +5765,6 @@ msgstr "죄송하지만, 폰트 페이스에 접근할 수 없습니다."
 msgid "Sorry, you are not allowed to access font collections."
 msgstr "죄송하지만, 글꼴 모음에 접근할 수 없습니다."
 
-#: wp-includes/taxonomy.php:244
-msgid "Pattern Categories list navigation"
-msgstr "패턴 카테고리 목록 탐색"
-
 #: wp-includes/rest-api/endpoints/class-wp-rest-block-types-controller.php:765
 msgid "Allowed child block types."
 msgstr "허용되는 하위 블록 유형입니다."
@@ -4795,6 +5856,10 @@ msgstr "%1$s 값(\"%2$s\")은 올바른 URL 또는 파일 참조여야 합니다
 #: wp-includes/rest-api/endpoints/class-wp-rest-font-faces-controller.php:180
 msgid "font_face_settings parameter must be a valid JSON string."
 msgstr "font_face_settings 파라미터는 올바른 JSON 문자열이어야 합니다."
+
+#: wp-includes/taxonomy.php:244
+msgid "Pattern Categories list navigation"
+msgstr "패턴 카테고리 목록 내비게이션"
 
 #. translators: %s: The selected image alt text.
 #: wp-includes/customize/class-wp-customize-site-icon-control.php:73
@@ -5610,22 +6675,6 @@ msgstr "별칭(`src` 값이 없음)이기 때문에 `%2$s` 스크립트에 전�
 msgid "Invalid strategy `%1$s` defined for `%2$s` during script registration."
 msgstr "스크립트 등록 중 `%2$s`에 대해 잘못된 전략 `%1$s`이(가) 정의되었습니다."
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-navigation-fallback-controller.php:86
-msgid "Sorry, you are not allowed to edit Navigation Menus as this user."
-msgstr "죄송하지만, 이 사용자 자격으로 탐색 메뉴를 편집하실 수 없습니다."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-navigation-fallback-controller.php:132
-msgid "The unique identifier for the Navigation Menu."
-msgstr "탐색 메뉴 고유의 식별자입니다."
-
-#: wp-includes/rest-api/endpoints/class-wp-rest-navigation-fallback-controller.php:78
-msgid "Sorry, you are not allowed to create Navigation Menus as this user."
-msgstr "죄송하지만, 이 사용자 자격으로 탐색 메뉴를 생성하실 수 없습니다."
-
-#: wp-includes/post.php:324
-msgid "Patterns list navigation"
-msgstr "패턴 목록 탐색"
-
 #: wp-includes/blocks/search.php:146 wp-includes/blocks/search.php:176
 msgid "Expand search field"
 msgstr "검색창 확장"
@@ -5679,6 +6728,22 @@ msgstr "이중 톤 id \"%1$s\"이(가) %2$s 설정에 등록되지 않았습니�
 #: wp-includes/class-wp-classic-to-block-menu-converter.php:31
 msgid "The menu provided is not a valid menu."
 msgstr "제공된 메뉴는 올바른 메뉴가 아닙니다."
+
+#: wp-includes/post.php:324
+msgid "Patterns list navigation"
+msgstr "패턴 목록 내비게이션"
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-navigation-fallback-controller.php:78
+msgid "Sorry, you are not allowed to create Navigation Menus as this user."
+msgstr "죄송합니다. 이 사용자 자격으로 내비게이션 메뉴를 생성하실 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-navigation-fallback-controller.php:86
+msgid "Sorry, you are not allowed to edit Navigation Menus as this user."
+msgstr "죄송하지만, 이 사용자 자격으로 내비게이션 메뉴를 편집하실 수 없습니다."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-navigation-fallback-controller.php:132
+msgid "The unique identifier for the Navigation Menu."
+msgstr "내비게이션 메뉴 고유의 식별자입니다."
 
 #: wp-includes/block-template-utils.php:195
 msgctxt "Template name"
@@ -6092,17 +7157,17 @@ msgstr "동영상 또는 오디오를 포함하는 다양한 레이아웃입니�
 msgid "Different layouts for displaying images."
 msgstr "이미지를 표시하기 위한 다양한 레이아웃입니다."
 
-#: wp-includes/block-patterns.php:233
-msgid "A variety of header designs displaying your site title and navigation."
-msgstr "사이트 제목과 탐색을 표시하는 다양한 헤더 디자인입니다."
-
-#: wp-includes/block-patterns.php:226
-msgid "A variety of footer designs displaying information and site navigation."
-msgstr "정보 및 사이트 탐색을 표시하는 다양한 푸터 디자인입니다."
-
 #: wp-includes/block-patterns.php:184
 msgid "Showcase your latest work."
 msgstr "최신 작품을 전시하세요."
+
+#: wp-includes/block-patterns.php:226
+msgid "A variety of footer designs displaying information and site navigation."
+msgstr "정보 및 사이트 내비게이션을 표시하는 다양한 푸터 디자인입니다."
+
+#: wp-includes/block-patterns.php:233
+msgid "A variety of header designs displaying your site title and navigation."
+msgstr "사이트 제목과 내비게이션을 표시하는 다양한 헤더 디자인입니다."
 
 #. translators: %s: plugins_loaded
 #: wp-includes/class-wp-user-query.php:790
@@ -6495,15 +7560,15 @@ msgctxt "block title"
 msgid "Comments Pagination"
 msgstr "댓글 페이지 매김"
 
-#: wp-includes/blocks/comments-pagination/block.json
-msgctxt "block description"
-msgid "Displays a paginated navigation to next/previous set of comments, when applicable."
-msgstr "가능할 경우 댓글의 다음/이전 세트에 페이지 매김 탐색을 표시합니다."
-
 #: wp-includes/blocks/comments-pagination-previous/block.json
 msgctxt "block description"
 msgid "Displays the previous comment's page link."
 msgstr "이전 댓글의 페이지 링크를 표시합니다."
+
+#: wp-includes/blocks/comments-pagination/block.json
+msgctxt "block description"
+msgid "Displays a paginated navigation to next/previous set of comments, when applicable."
+msgstr "가능할 경우 댓글의 다음/이전 세트에 페이지 내비게이션을 표시합니다."
 
 #: wp-includes/blocks/comment-template/block.json
 msgctxt "block title"
@@ -6969,7 +8034,7 @@ msgstr "글의 댓글 양식 표시."
 #: wp-includes/blocks/post-navigation-link/block.json
 msgctxt "block title"
 msgid "Post Navigation Link"
-msgstr "글 탐색 링크"
+msgstr "글 내비게이션 링크"
 
 #: wp-includes/blocks/block/block.json
 msgctxt "block title"
@@ -6991,25 +8056,25 @@ msgctxt "block title"
 msgid "Submenu"
 msgstr "하위 메뉴"
 
-#: wp-includes/blocks/navigation/block.json
-msgctxt "block title"
-msgid "Navigation"
-msgstr "탐색"
-
 #: wp-includes/blocks/pattern/block.json
 msgctxt "block description"
 msgid "Show a block pattern."
 msgstr "블록 패턴을 표시하세요."
 
+#: wp-includes/blocks/navigation/block.json
+msgctxt "block title"
+msgid "Navigation"
+msgstr "내비게이션"
+
 #: wp-includes/blocks/navigation-link/block.json
 msgctxt "block description"
 msgid "Add a page, link, or another item to your navigation."
-msgstr "탐색에 페이지, 링크 또는 다른 항목을 추가하세요."
+msgstr "내비게이션에 페이지, 링크 또는 다른 항목을 추가하세요."
 
 #: wp-includes/blocks/navigation-submenu/block.json
 msgctxt "block description"
 msgid "Add a submenu to your navigation."
-msgstr "탐색에 하위 메뉴를 추가하세요."
+msgstr "내비게이션에 하위 메뉴를 추가하세요."
 
 #: wp-includes/blocks/columns/block.json
 msgctxt "block description"
@@ -7216,7 +8281,7 @@ msgstr "특정 템플릿 부분 영역에 제한."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-post-types-controller.php:418
 msgid "Whether to make the post type available for selection in navigation menus."
-msgstr "탐색 메뉴에서 글 형식 선택 가능화 여부입니다."
+msgstr "내비게이션 메뉴에서 글 형식 선택 가능화 여부입니다."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-menu-locations-controller.php:57
 msgid "An alphanumeric identifier for the menu location."
@@ -7282,10 +8347,6 @@ msgstr "죄송하지만, 메뉴 위치를 볼 수 없습니다."
 msgid "The ID of the assigned menu."
 msgstr "할당된 메뉴의 ID입니다."
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:907
-msgid "The XFN relationship expressed in the link of this menu item."
-msgstr "XFN 관계를 이 메뉴 항목의 링크에 표현했습니다."
-
 #: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:874
 msgid "The target attribute of the link element for this menu item."
 msgstr "이 메뉴 항목에 대한 링크 요소의 타겟 속성."
@@ -7309,6 +8370,10 @@ msgstr "이 메뉴 항목에서 나타내는 원래 객체의 DB ID입니다(예
 #: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:857
 msgid "The type of object originally represented, such as \"category\", \"post\", or \"attachment\"."
 msgstr "“카테고리”, “글” 또는 “첨부파일”와 같은 원래 나타낸 객체의 유형."
+
+#: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:907
+msgid "The XFN relationship expressed in the link of this menu item."
+msgstr "이 메뉴 항목의 링크에 표현된 XFN 관계입니다."
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php:849
 msgid "The DB ID of the nav_menu_item that is this item's menu parent, if any, otherwise 0."
@@ -7432,65 +8497,65 @@ msgctxt "file type group"
 msgid "Video"
 msgstr "동영상"
 
-#: wp-includes/post.php:567
-msgid "Navigation Menus list"
-msgstr "탐색 메뉴 목록"
-
-#: wp-includes/post.php:566
-msgid "Navigation Menus list navigation"
-msgstr "탐색 메뉴 목록 탐색"
-
-#: wp-includes/post.php:565
-msgid "Filter Navigation Menu list"
-msgstr "탐색 메뉴 목록 필터"
-
-#: wp-includes/post.php:564
-msgid "Uploaded to this Navigation Menu"
-msgstr "이 탐색 메뉴에 업로드 됨"
-
-#: wp-includes/post.php:563
-msgid "Insert into Navigation Menu"
-msgstr "탐색 메뉴에 추가"
-
-#: wp-includes/post.php:562
-msgid "Navigation Menu archives"
-msgstr "탐색 메뉴 글보관함"
-
-#: wp-includes/post.php:561
-msgid "No Navigation Menu found in Trash."
-msgstr "휴지통에 탐색 메뉴가 없습니다."
-
-#: wp-includes/post.php:560
-msgid "No Navigation Menu found."
-msgstr "탐색 메뉴가 없습니다."
-
-#: wp-includes/post.php:559
-msgid "Parent Navigation Menu:"
-msgstr "상위 탐색 메뉴:"
-
-#: wp-includes/post.php:558
-msgid "Search Navigation Menus"
-msgstr "탐색 메뉴 검색"
-
-#: wp-includes/post.php:556
-msgid "View Navigation Menu"
-msgstr "탐색 메뉴 보기"
-
-#: wp-includes/post.php:555
-msgid "Edit Navigation Menu"
-msgstr "탐색 메뉴 편집"
+#: wp-includes/post.php:552 wp-includes/post.php:553
+msgid "Add Navigation Menu"
+msgstr "새 내비게이션 메뉴 추가"
 
 #: wp-includes/post.php:554
 msgid "New Navigation Menu"
-msgstr "새 탐색 메뉴"
+msgstr "새 내비게이션 메뉴"
 
-#: wp-includes/post.php:552 wp-includes/post.php:553
-msgid "Add Navigation Menu"
-msgstr "새 탐색 메뉴 추가"
+#: wp-includes/post.php:555
+msgid "Edit Navigation Menu"
+msgstr "내비게이션 메뉴 편집"
+
+#: wp-includes/post.php:556
+msgid "View Navigation Menu"
+msgstr "내비게이션 메뉴 보기"
+
+#: wp-includes/post.php:558
+msgid "Search Navigation Menus"
+msgstr "내비게이션 메뉴 검색"
+
+#: wp-includes/post.php:559
+msgid "Parent Navigation Menu:"
+msgstr "상위 내비게이션 메뉴:"
+
+#: wp-includes/post.php:560
+msgid "No Navigation Menu found."
+msgstr "내비게이션 메뉴가 없습니다."
+
+#: wp-includes/post.php:561
+msgid "No Navigation Menu found in Trash."
+msgstr "휴지통에 내비게이션 메뉴가 없습니다."
+
+#: wp-includes/post.php:562
+msgid "Navigation Menu archives"
+msgstr "내비게이션 메뉴 글보관함"
+
+#: wp-includes/post.php:563
+msgid "Insert into Navigation Menu"
+msgstr "내비게이션 메뉴에 추가"
+
+#: wp-includes/post.php:564
+msgid "Uploaded to this Navigation Menu"
+msgstr "이 내비게이션 메뉴에 업로드 됨"
+
+#: wp-includes/post.php:565
+msgid "Filter Navigation Menu list"
+msgstr "내비게이션 메뉴 목록 필터"
+
+#: wp-includes/post.php:566
+msgid "Navigation Menus list navigation"
+msgstr "내비게이션 메뉴 목록 내비게이션"
+
+#: wp-includes/post.php:567
+msgid "Navigation Menus list"
+msgstr "내비게이션 메뉴 목록"
 
 #: wp-includes/post.php:570
 msgid "Navigation menus that can be inserted into your site."
-msgstr "사이트에 삽입할 수 있는 탐색 메뉴입니다."
+msgstr "사이트에 삽입할 수 있는 내비게이션 메뉴입니다."
 
 #: wp-includes/post.php:380
 msgctxt "post type singular name"
@@ -7575,16 +8640,16 @@ msgstr "템플릿 부분을 찾을 수 없습니다."
 #: wp-includes/post.php:551
 msgctxt "post type singular name"
 msgid "Navigation Menu"
-msgstr "탐색 메뉴"
+msgstr "내비게이션 메뉴"
 
 #: wp-includes/post.php:550
 msgctxt "post type general name"
 msgid "Navigation Menus"
-msgstr "탐색 메뉴"
+msgstr "내비게이션 메뉴"
 
 #: wp-includes/post.php:460
 msgid "Template parts list navigation"
-msgstr "템플릿 부분 목록 탐색"
+msgstr "템플릿 부분 목록 내비게이션"
 
 #: wp-includes/post.php:379
 msgctxt "post type general name"
@@ -8299,19 +9364,6 @@ msgctxt "block description"
 msgid "Display the query title."
 msgstr "쿼리 제목 표시."
 
-#: wp-includes/blocks/navigation-overlay-close/block.json
-#: wp-includes/blocks/navigation/block.json
-#: wp-includes/blocks/page-list-item/block.json
-#: wp-includes/blocks/page-list/block.json
-msgctxt "block keyword"
-msgid "navigation"
-msgstr "탐색"
-
-#: wp-includes/blocks/query-pagination/block.json
-msgctxt "block description"
-msgid "Displays a paginated navigation to next/previous set of posts, when applicable."
-msgstr "해당되는 경우, 다음/이전 글 모음의 페이지 탐색을 표시합니다."
-
 #: wp-includes/blocks/query-pagination-previous/block.json
 msgctxt "block description"
 msgid "Displays the previous posts page link."
@@ -8326,6 +9378,19 @@ msgstr "다음 글 페이지 링크를 표시합니다."
 msgctxt "block description"
 msgid "Displays the title of a post, page, or any other content-type."
 msgstr "글, 페이지, 그 외 다른 유형의 콘텐츠 제목을 표시합니다."
+
+#: wp-includes/blocks/navigation-overlay-close/block.json
+#: wp-includes/blocks/navigation/block.json
+#: wp-includes/blocks/page-list-item/block.json
+#: wp-includes/blocks/page-list/block.json
+msgctxt "block keyword"
+msgid "navigation"
+msgstr "내비게이션"
+
+#: wp-includes/blocks/query-pagination/block.json
+msgctxt "block description"
+msgid "Displays a paginated navigation to next/previous set of posts, when applicable."
+msgstr "해당되는 경우, 다음/이전 글 모음의 페이지 내비게이션을 표시합니다."
 
 #: wp-includes/blocks/media-text/block.json
 msgctxt "block keyword"
@@ -9147,10 +10212,6 @@ msgstr "부모 템플릿:"
 msgid "No templates found."
 msgstr "템플릿을 찾을 수 없습니다."
 
-#: wp-includes/post.php:391
-msgid "Template archives"
-msgstr "템플릿 보관함"
-
 #: wp-includes/post.php:396
 msgid "Templates list"
 msgstr "템플릿 목록"
@@ -9217,9 +10278,13 @@ msgstr "글 링크."
 msgid "Unique identifier for the attachment."
 msgstr "첨부파일의 고유 식별자."
 
+#: wp-includes/post.php:391
+msgid "Template archives"
+msgstr "템플릿 아카이브"
+
 #: wp-includes/post.php:395
 msgid "Templates list navigation"
-msgstr "템플릿 목록 탐색"
+msgstr "템플릿 목록 내비게이션"
 
 #: wp-includes/block-template.php:254
 msgid "No matching template found"
@@ -9244,41 +10309,6 @@ msgstr "위젯"
 msgctxt "block category"
 msgid "Design"
 msgstr "디자인"
-
-#: wp-includes/blocks/site-logo.php:47
-msgid "(Home link, opens in a new tab)"
-msgstr "(홈 링크, 새 탭에서 열림)"
-
-#. translators: 1: Block type, 2: Typography supports key, e.g: fontSize,
-#. lineHeight, etc. 3: block.json, 4: Old metadata key, 5: New metadata key.
-#: wp-includes/blocks.php:2934
-msgid "Block \"%1$s\" is declaring %2$s support in %3$s file under %4$s. %2$s support is now declared under %5$s."
-msgstr "블록 \"%1$s\"이(가) %4$s 아래의 %3$s 파일에서 %2$s의 지원을 선언하고 있습니다. %2$s 지원은 현재 %5$s아래에서 선언됐습니다."
-
-#: wp-includes/block-patterns/social-links-shared-background-color.php:11
-msgctxt "Block pattern title"
-msgid "Social links with a shared background color"
-msgstr "공유된 배경 색상이 있는 소셜 링크"
-
-#: wp-includes/block-patterns/query-standard-posts.php:9
-msgctxt "Block pattern title"
-msgid "Standard"
-msgstr "표준"
-
-#: wp-includes/block-patterns/query-offset-posts.php:9
-msgctxt "Block pattern title"
-msgid "Offset"
-msgstr "오프셋"
-
-#: wp-includes/block-patterns/query-medium-posts.php:9
-msgctxt "Block pattern title"
-msgid "Image at left"
-msgstr "왼쪽에 이미지"
-
-#: wp-includes/block-patterns/query-grid-posts.php:9
-msgctxt "Block pattern title"
-msgid "Grid"
-msgstr "그리드"
 
 #. translators: Custom template title in the Site Editor. 1: Post type singular
 #. name, 2: Post title.
@@ -9315,6 +10345,41 @@ msgstr "그리드"
 #: wp-admin/edit-form-comment.php:362
 msgid "%1$s: %2$s"
 msgstr "%1$s: %2$s"
+
+#: wp-includes/blocks/site-logo.php:47
+msgid "(Home link, opens in a new tab)"
+msgstr "(홈 링크, 새 탭에서 열림)"
+
+#. translators: 1: Block type, 2: Typography supports key, e.g: fontSize,
+#. lineHeight, etc. 3: block.json, 4: Old metadata key, 5: New metadata key.
+#: wp-includes/blocks.php:2934
+msgid "Block \"%1$s\" is declaring %2$s support in %3$s file under %4$s. %2$s support is now declared under %5$s."
+msgstr "블록 \"%1$s\"이(가) %4$s 아래의 %3$s 파일에서 %2$s의 지원을 선언하고 있습니다. %2$s 지원은 현재 %5$s아래에서 선언됐습니다."
+
+#: wp-includes/block-patterns/social-links-shared-background-color.php:11
+msgctxt "Block pattern title"
+msgid "Social links with a shared background color"
+msgstr "공유된 배경 색상이 있는 소셜 링크"
+
+#: wp-includes/block-patterns/query-standard-posts.php:9
+msgctxt "Block pattern title"
+msgid "Standard"
+msgstr "표준"
+
+#: wp-includes/block-patterns/query-offset-posts.php:9
+msgctxt "Block pattern title"
+msgid "Offset"
+msgstr "오프셋"
+
+#: wp-includes/block-patterns/query-medium-posts.php:9
+msgctxt "Block pattern title"
+msgid "Image at left"
+msgstr "왼쪽에 이미지"
+
+#: wp-includes/block-patterns/query-grid-posts.php:9
+msgctxt "Block pattern title"
+msgid "Grid"
+msgstr "그리드"
 
 #: wp-includes/block-template.php:122
 msgid "No matching template found."
@@ -9536,11 +10601,6 @@ msgctxt "block title"
 msgid "Gallery"
 msgstr "갤러리"
 
-#: wp-includes/blocks/archives/block.json
-msgctxt "block title"
-msgid "Archives"
-msgstr "보관함"
-
 #: wp-includes/blocks/audio/block.json
 msgctxt "block title"
 msgid "Audio"
@@ -9560,6 +10620,11 @@ msgstr "제목"
 msgctxt "block title"
 msgid "Paragraph"
 msgstr "단락"
+
+#: wp-includes/blocks/archives/block.json
+msgctxt "block title"
+msgid "Archives"
+msgstr "아카이브"
 
 #: wp-includes/query.php:964
 msgid "https://developer.wordpress.org/reference/functions/is_main_query/"
@@ -10038,10 +11103,6 @@ msgstr "테스트를 설명하는 라벨."
 msgid "Sorry, you are not allowed to manage application passwords for this user."
 msgstr "죄송하지만, 이 사용자에 대한 애플리케이션 비밀번호를 관리하도록 허용하지 않았습니다."
 
-#: wp-includes/theme.php:2750
-msgid "You need to pass an array of post formats."
-msgstr "글 형식의 배열을 전달할 필요가 있습니다."
-
 #: wp-includes/rest-api/class-wp-rest-server.php:1990
 msgid "The requested route does not support batch requests."
 msgstr "요청한 라우트는 일괄 요청을 지원하지 않습니다."
@@ -10066,6 +11127,10 @@ msgstr "이 비밀번호 재설정은 IP 주소 %s에서 요청됐습니다."
 #: wp-includes/rest-api/class-wp-rest-request.php:1042
 msgid "Invalid parameters."
 msgstr "유효하지 않은 파라미터."
+
+#: wp-includes/theme.php:2750
+msgid "You need to pass an array of post formats."
+msgstr "글 형식의 배열을 전달해야 합니다."
 
 #: wp-includes/class-wp-xmlrpc-server.php:4123
 #: wp-includes/class-wp-xmlrpc-server.php:4130
@@ -11376,7 +12441,7 @@ msgstr "작업"
 #: wp-includes/post.php:3825
 msgctxt "file type group"
 msgid "Archives"
-msgstr "보관함"
+msgstr "아카이브"
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:1865
 msgid "List of the missing image sizes of the attachment."
@@ -11463,10 +12528,6 @@ msgstr "글"
 msgid "Block \"%1$s\" does not contain a style named \"%2$s\"."
 msgstr "블록 “%1$s”은(는) “%2$s”(이)라는 이름의 스타일이 없습니다."
 
-#: wp-includes/class-wp-icons-registry.php:90
-msgid "Icon name must be a string."
-msgstr "블록 이름은 문자열이어야만 합니다."
-
 #: wp-includes/class-wp-block-styles-registry.php:95
 msgid "Block style name must be a string."
 msgstr "블록 스타일 이름은 문자열이어야만 합니다."
@@ -11489,6 +12550,10 @@ msgstr "이 웹사이트에 치명적인 오류가 있어서 복구 모드로 �
 #: wp-includes/customize/class-wp-customize-date-time-control.php:287
 msgid "Your timezone is set to %1$s (Coordinated Universal Time %2$s)."
 msgstr "시간대가 %1$s로 설정되었습니다 (협정세계시 %2$s)."
+
+#: wp-includes/class-wp-icons-registry.php:90
+msgid "Icon name must be a string."
+msgstr "아이콘 이름은 문자열이어야 합니다."
 
 #: wp-includes/media.php:5199
 msgid "No media items found. Try a different search."
@@ -11940,10 +13005,6 @@ msgctxt "User role"
 msgid "Subscriber"
 msgstr "구독자"
 
-#: wp-includes/class-wp-recovery-mode-email-service.php:59
-msgid "Could not update the email last sent time."
-msgstr "이메일을 마지막으로 보낸 시간을 업데이트 할 수 없습니다."
-
 #. translators: User role for editors.
 #: wp-includes/capabilities.php:1370
 msgctxt "User role"
@@ -11990,6 +13051,10 @@ msgstr "작성자"
 #: wp-includes/class-wp-recovery-mode-key-service.php:102
 msgid "Recovery key expired."
 msgstr "복구키가 만료되었습니다."
+
+#: wp-includes/class-wp-recovery-mode-email-service.php:59
+msgid "Could not update the email last sent time."
+msgstr "이메일 마지막 발송 시간을 업데이트할 수 없습니다."
 
 #: wp-includes/admin-bar.php:1370
 msgid "Exit Recovery Mode"
@@ -12111,11 +13176,6 @@ msgstr "%s 테이블을 설치하지 않았습니다. 네트워크 데이터베�
 msgid "Site %d"
 msgstr "사이트 %d"
 
-#: wp-includes/ms-site.php:163 wp-includes/ms-site.php:216
-#: wp-includes/ms-site.php:665 wp-includes/ms-site.php:796
-msgid "Site ID must not be empty."
-msgstr "사이트 ID는 비어있으면 안 됩니다."
-
 #: wp-includes/ms-site.php:594
 msgid "Site network ID must be provided."
 msgstr "사이트 네트워크 ID를 제공해야만 합니다."
@@ -12172,6 +13232,11 @@ msgstr "사이트 도메인은 비어있으면 안됩니다."
 #: wp-includes/ms-site.php:612
 msgid "Both registration and last updated dates must be valid dates."
 msgstr "등록과 최신 업데이트 날짜는 모두 올바른 날짜여야 합니다."
+
+#: wp-includes/ms-site.php:163 wp-includes/ms-site.php:216
+#: wp-includes/ms-site.php:665 wp-includes/ms-site.php:796
+msgid "Site ID must not be empty."
+msgstr "사이트 ID는 비어 있으면 안 됩니다."
 
 #. translators: Used to join items in a list with more than 2 items.
 #. translators: 1: Calendar type. 2: Current month and year.
@@ -12245,7 +13310,7 @@ msgstr "연관 글 유형 테이블에서 택소노미 열의 자동 생성을 �
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-taxonomies-controller.php:428
 msgid "Whether to make the taxonomy available for selection in navigation menus."
-msgstr "탐색 메뉴에서 택소노미가 선택할 수 있게 할 것인지 여부."
+msgstr "내비게이션 메뉴에서 택소노미가 선택할 수 있게 할 것인지 여부."
 
 #: wp-includes/user.php:3133 wp-includes/user.php:3314
 #: wp-includes/user.php:3368
@@ -12272,7 +13337,7 @@ msgstr[0] "%s개 단어"
 
 #: wp-includes/class-wp-editor.php:1407
 msgid "Classic Block Keyboard Shortcuts"
-msgstr "고전 블록 키보드 단축키"
+msgstr "클래식 블록 키보드 단축키"
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-autosaves-controller.php:170
 msgid "Sorry, you are not allowed to view autosaves of this post."
@@ -12713,10 +13778,6 @@ msgstr "요청한 오프셋 수가 사용할 수 있는 리비전의 수보다 �
 msgid "Unable to send personal data export confirmation email."
 msgstr "개인 데이터 내보내기 확인 이메일을 보낼 수 없습니다."
 
-#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:2880
-msgid "The current user can publish this post."
-msgstr "현재 사용자는 이 글을 발행할 수 있습니다."
-
 #: wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php:2299
 #: wp-admin/includes/ms.php:45
 msgid "You have used your space quota. Please delete files before uploading."
@@ -12752,9 +13813,9 @@ msgstr "현재 사용자는 이 글을 고정할 수 있습니다."
 msgid "The current user can change the author on this post."
 msgstr "현재 사용자는 이 글의 작성자를 변경할 수 있습니다."
 
-#: wp-includes/user.php:4811
-msgid "Thanks for confirming your erasure request."
-msgstr "삭제 요청을 확인해 주어 감사합니다."
+#: wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php:2880
+msgid "The current user can publish this post."
+msgstr "현재 사용자는 이 글을 공개할 수 있습니다."
 
 #: wp-includes/user.php:4808
 msgid "Thanks for confirming your export request."
@@ -12797,6 +13858,10 @@ msgstr ""
 "\n"
 "###SITEURL###"
 
+#: wp-includes/user.php:4811
+msgid "Thanks for confirming your erasure request."
+msgstr "삭제 요청을 확인해 주셔서 감사합니다."
+
 #. translators: Do not translate SITENAME, SITEURL; those are placeholders.
 #: wp-includes/user.php:4622
 msgid ""
@@ -12824,7 +13889,7 @@ msgstr ""
 #. title.
 #: wp-includes/user.php:4569
 msgid "[%s] Erasure Request Fulfilled"
-msgstr "[%s] 지우기 요청을 완수했습니다"
+msgstr "[%s] 지우기 요청 처리 완료"
 
 #. translators: Do not translate SITENAME, USER_EMAIL, DESCRIPTION, MANAGE_URL,
 #. SITEURL; those are placeholders.
@@ -12879,10 +13944,6 @@ msgstr "다음 번 댓글 작성을 위해 이 브라우저에 이름, 이메일
 msgid "User Description"
 msgstr "사용자 설명"
 
-#: wp-includes/user.php:4115
-msgid "User First Name"
-msgstr "사용자 이름"
-
 #: wp-includes/abilities.php:163 wp-includes/user.php:4107
 msgid "User ID"
 msgstr "사용자 ID"
@@ -12922,6 +13983,10 @@ msgstr "사용자 회원가입 일자"
 #: wp-includes/user.php:4109
 msgid "User Nice Name"
 msgstr "사용자 별명"
+
+#: wp-includes/user.php:4115
+msgid "User First Name"
+msgstr "이름"
 
 #: wp-includes/block-template-utils.php:211 wp-admin/includes/upgrade.php:399
 #: wp-admin/options-privacy.php:100
@@ -13034,11 +14099,6 @@ msgctxt "request status"
 msgid "Completed"
 msgstr "완료됨"
 
-#: wp-includes/post.php:778 wp-includes/post.php:1409
-msgctxt "request status"
-msgid "Pending"
-msgstr "대기중"
-
 #: wp-includes/post.php:808 wp-includes/post.php:1411
 msgctxt "request status"
 msgid "Failed"
@@ -13080,6 +14140,11 @@ msgstr "댓글 작성자 이메일"
 msgid "Comment Author"
 msgstr "댓글 작성자"
 
+#: wp-includes/post.php:778 wp-includes/post.php:1409
+msgctxt "request status"
+msgid "Pending"
+msgstr "대기 중"
+
 #: wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php:1652
 msgid "Limit result set to users who are considered authors."
 msgstr "작성자로 간주되는 사용자에 결과모음을 제한."
@@ -13096,7 +14161,7 @@ msgstr "내 것"
 
 #: wp-includes/rest-api/endpoints/class-wp-rest-post-types-controller.php:351
 msgid "Whether or not the post type can be viewed."
-msgstr "글 유형을 볼 수 있는지 여부."
+msgstr "게시물 유형을 볼 수 있는지 여부."
 
 #: wp-includes/functions.php:3833
 msgid "The link you followed has expired."
@@ -13200,7 +14265,7 @@ msgstr "이 위치에 대해 메뉴 생성"
 
 #: wp-includes/widgets/class-wp-nav-menu-widget.php:26
 msgid "Add a navigation menu to your sidebar."
-msgstr "사이드바에 탐색 메뉴를 추가."
+msgstr "사이드바에 내비게이션 메뉴를 추가."
 
 #. translators: %s: Display name of the user who has taken over the changeset
 #. in customizer.
@@ -13646,10 +14711,6 @@ msgstr "독일어"
 msgid "Greek"
 msgstr "그리스어"
 
-#: wp-includes/script-loader.php:1118
-msgid "Haitian Creole"
-msgstr "아이디 크리폴어"
-
 #: wp-includes/script-loader.php:1119
 msgid "Hebrew"
 msgstr "히브리어"
@@ -13677,6 +14738,10 @@ msgstr "중국어 (번체)"
 #: wp-includes/script-loader.php:1104
 msgid "Chinese (Simplified)"
 msgstr "중국어 (간체)"
+
+#: wp-includes/script-loader.php:1118
+msgid "Haitian Creole"
+msgstr "아이티 크리올어"
 
 #: wp-includes/script-loader.php:1097
 msgid "Afrikaans"
@@ -13970,11 +15035,6 @@ msgid "Hour"
 msgstr "시간"
 
 #. translators: Hidden accessibility text.
-#: wp-includes/customize/class-wp-customize-date-time-control.php:198
-msgid "Meridian"
-msgstr "자오선"
-
-#. translators: Hidden accessibility text.
 #: wp-includes/customize/class-wp-customize-date-time-control.php:190
 #: wp-admin/includes/template.php:863
 msgid "Minute"
@@ -14000,15 +15060,20 @@ msgstr "월"
 msgid "Usage of user levels is deprecated. Use capabilities instead."
 msgstr "사용자 레벨의 사용은 폐기예정입니다. 대신 권한을 사용하세요."
 
-#. translators: URL to the Widgets panel of the Customizer.
-#: wp-includes/class-wp-customize-nav-menus.php:706
-msgid "If your theme has widget areas, you can also add menus there. Visit the <a href=\"%s\">Widgets panel</a> and add a &#8220;Navigation Menu widget&#8221; to display a menu in a sidebar or footer."
-msgstr "테마에 위젯 영역이 있으면, 메뉴를 거기에도 추가할 수 있습니다. <a href=\"%s\">위젯 패널</a>에 가서 &#8220;탐색 메뉴 위젯&#8221;을 추가하여 사이드바나 푸터의 메뉴에 보일 수 있습니다."
-
 #: wp-includes/class-wp-editor.php:195 wp-includes/class-wp-editor.php:1401
 msgctxt "Name for the Visual editor tab"
 msgid "Visual"
 msgstr "비주얼"
+
+#. translators: Hidden accessibility text.
+#: wp-includes/customize/class-wp-customize-date-time-control.php:198
+msgid "Meridian"
+msgstr "오전/오후"
+
+#. translators: URL to the Widgets panel of the Customizer.
+#: wp-includes/class-wp-customize-nav-menus.php:706
+msgid "If your theme has widget areas, you can also add menus there. Visit the <a href=\"%s\">Widgets panel</a> and add a &#8220;Navigation Menu widget&#8221; to display a menu in a sidebar or footer."
+msgstr "테마에 위젯 영역이 있으면, 메뉴를 거기에도 추가할 수 있습니다. <a href=\"%s\">위젯 패널</a>에 가서 &#8220;내비게이션 메뉴 위젯&#8221;을 추가하여 사이드바나 푸터의 메뉴에 보일 수 있습니다."
 
 #: wp-includes/class-wp-customize-manager.php:5765
 msgid "CSS code"
@@ -14279,10 +15344,6 @@ msgstr "네트워크는 현재 등록을 허용하지 않고 있습니다."
 msgid "Title for the widget"
 msgstr "위젯용 제목"
 
-#: wp-includes/widgets/class-wp-widget-media.php:153
-msgid "URL to the media file"
-msgstr "미디어 파일로 가는 URL"
-
 #: wp-includes/widgets/class-wp-widget-media.php:502
 msgid "Add to Widget"
 msgstr "위젯에 추가"
@@ -14344,6 +15405,10 @@ msgstr "미디어 항목."
 #: wp-includes/widgets/class-wp-widget-media.php:146
 msgid "Attachment post ID"
 msgstr "첨부파일 글 ID"
+
+#: wp-includes/widgets/class-wp-widget-media.php:153
+msgid "URL to the media file"
+msgstr "미디어 파일의 URL"
 
 #: wp-includes/widgets/class-wp-widget-media-audio.php:49
 msgid "Audio Widget"
@@ -16848,11 +17913,6 @@ msgctxt "post status"
 msgid "Private"
 msgstr "비공개"
 
-#: wp-includes/post.php:714 wp-admin/includes/template.php:2366
-msgctxt "post status"
-msgid "Pending"
-msgstr "대기중"
-
 #: wp-includes/post.php:671
 msgctxt "post status"
 msgid "Published"
@@ -16871,6 +17931,11 @@ msgstr "<strong>오류</strong>:유효하지 않은 사용자명, 이메일 주�
 msgctxt "post password form"
 msgid "Enter"
 msgstr "입력"
+
+#: wp-includes/post.php:714 wp-admin/includes/template.php:2366
+msgctxt "post status"
+msgid "Pending"
+msgstr "대기 중"
 
 #. translators: Hidden accessibility text.
 #: wp-includes/functions.php:7768
@@ -16895,10 +17960,6 @@ msgstr "로고 선택되지 않음"
 msgid "The called constructor method for %1$s class in %2$s is <strong>deprecated</strong> since version %3$s! Use %4$s instead."
 msgstr "%2$s에서 %1$s에 호출된 컨스트럭터 메소드는 버전 %3$s 이후 <strong>폐기 예정입니다.</strong> 대신 %4$s을(를) 사용하세요."
 
-#: wp-includes/customize/class-wp-customize-partial.php:226
-msgid "Partial render must echo the content or return the content string (or array), but not both."
-msgstr "부분 렌더는 콘텐츠를 반향하거나 콘텐츠 문자열(또는 배열)을 반환해야만 하지만, 둘 모두는 아닙니다."
-
 #: wp-includes/class-wp-customize-manager.php:5244
 msgid "Change logo"
 msgstr "로고 변경"
@@ -16912,6 +17973,10 @@ msgstr "로고 선택"
 #: wp-includes/customize/class-wp-customize-selective-refresh.php:179
 msgid "%s is forbidden"
 msgstr "%s 금지됨"
+
+#: wp-includes/customize/class-wp-customize-partial.php:226
+msgid "Partial render must echo the content or return the content string (or array), but not both."
+msgstr "부분 렌더링은 콘텐츠를 출력(echo)하거나 콘텐츠 문자열(또는 배열)을 반환해야 하며, 둘 다 해서는 안 됩니다."
 
 #: wp-includes/comment.php:347 wp-admin/edit-form-comment.php:138
 msgctxt "comment status"
@@ -17115,27 +18180,27 @@ msgstr "중간-큰 크기 이미지의 높이"
 
 #: wp-includes/class-wp-xmlrpc-server.php:685
 msgid "Medium-Large size image width"
-msgstr "중간-큰 크기 이미지 넓이"
+msgstr "중간-큰 크기 이미지 너비"
 
 #. translators: %s: Site link.
 #: wp-includes/theme-compat/sidebar.php:107
 msgid "You are currently browsing the %s blog archives."
-msgstr "현재 %s 블로그 보관함을 탐색하고 있습니다."
+msgstr "현재 %s 블로그 아카이브을 탐색하고 있습니다."
 
 #. translators: 1: Site link, 2: Archive month.
 #: wp-includes/theme-compat/sidebar.php:70
 msgid "You are currently browsing the %1$s blog archives for %2$s."
-msgstr "현재 %2$s에 대한 %1$s 블로그 보관함을 탐색하고 있습니다."
+msgstr "현재 %2$s에 대한 %1$s 블로그 아카이브을 탐색하고 있습니다."
 
 #. translators: 1: Site link, 2: Archive date.
 #: wp-includes/theme-compat/sidebar.php:57
 msgid "You are currently browsing the %1$s blog archives for the day %2$s."
-msgstr "현재 %2$s일에 대한 %1$s 블로그 보관함을 탐색하고 있습니다."
+msgstr "현재 %2$s일에 대한 %1$s 블로그 아카이브을 탐색하고 있습니다."
 
 #. translators: 1: Site link, 2: Archive year.
 #: wp-includes/theme-compat/sidebar.php:83
 msgid "You are currently browsing the %1$s blog archives for the year %2$s."
-msgstr "현재 %2$s년에 대한 %1$s 블로그 보관함을 탐색하고 있습니다."
+msgstr "현재 %2$s년에 대한 %1$s 블로그 아카이브을 탐색하고 있습니다."
 
 #. translators: %s: Admin email link.
 #: wp-includes/ms-load.php:111
@@ -17155,7 +18220,7 @@ msgstr "찾으시는 %s 란 사이트는 존재하지 않습니다."
 #. translators: %s: A link to the embedded site.
 #: wp-includes/theme-compat/embed-404.php:21
 msgid "It looks like nothing was found at this location. Maybe try visiting %s directly?"
-msgstr "이 위치에서 아무것도 찾을 수 없습니다. %s(으)로 직접 방문을 시도하시겠어요?"
+msgstr "이 위치에서 아무것도 찾을 수 없습니다. %s에 직접 방문해 보시겠어요?"
 
 #. translators: %s: Post title.
 #: wp-includes/embed.php:1021 wp-includes/post-template.php:310
@@ -17262,12 +18327,12 @@ msgid "Tags list"
 msgstr "태그 목록"
 
 #: wp-includes/class-wp-taxonomy.php:634
-msgid "Categories list navigation"
-msgstr "카테고리 목록 탐색"
+msgid "Tags list navigation"
+msgstr "태그 목록 내비게이션"
 
 #: wp-includes/class-wp-taxonomy.php:634
-msgid "Tags list navigation"
-msgstr "태그 목록 탐색"
+msgid "Categories list navigation"
+msgstr "카테고리 목록 내비게이션"
 
 #. translators: 1: Function name, 2: WordPress version number, 3: Error
 #. message.
@@ -17304,7 +18369,7 @@ msgstr "지정된 네임스페이스를 찾을 수 없습니다."
 
 #: wp-includes/rest-api/class-wp-rest-server.php:1328
 msgid "No route was found matching the URL and request method."
-msgstr "URL과 요청한 메소드에 일치하는 라우트를 찾을 수 없습니다."
+msgstr "URL 및 요청 메서드와 일치하는 라우트를 찾을 수 없습니다."
 
 #: wp-includes/rest-api/class-wp-rest-server.php:2069
 msgid "The handler for the route is invalid"
@@ -17341,15 +18406,7 @@ msgstr "페이지 목록"
 
 #: wp-includes/class-wp-post-type.php:1024
 msgid "Pages list navigation"
-msgstr "페이지 목록 탐색"
-
-#: wp-includes/class-wp-post-type.php:1014
-msgid "Post Archives"
-msgstr "글 보관함"
-
-#: wp-includes/class-wp-post-type.php:1014
-msgid "Page Archives"
-msgstr "페이지 보관함"
+msgstr "페이지 목록 내비게이션"
 
 #: wp-includes/class-wp-post-type.php:1022
 msgid "Filter pages list"
@@ -17359,15 +18416,17 @@ msgstr "페이지 목록 필터"
 msgid "Filter posts list"
 msgstr "글 목록 필터"
 
+#: wp-includes/class-wp-post-type.php:1014
+msgid "Post Archives"
+msgstr "글 아카이브"
+
+#: wp-includes/class-wp-post-type.php:1014
+msgid "Page Archives"
+msgstr "페이지 아카이브"
+
 #: wp-includes/class-wp-post-type.php:1024
 msgid "Posts list navigation"
-msgstr "글 목록 탐색"
-
-#: wp-includes/class-wp-customize-nav-menus.php:202
-#: wp-includes/customize/class-wp-customize-nav-menu-item-setting.php:337
-#: wp-includes/nav-menu.php:913
-msgid "Post Type Archive"
-msgstr "글 유형 보관함"
+msgstr "글 목록 내비게이션"
 
 #: wp-includes/ms-functions.php:668
 msgid "Site names can only contain lowercase letters (a-z) and numbers."
@@ -17378,6 +18437,12 @@ msgstr "사이트 이름은 소문자(a-z)와 숫자만 사용할 수 있습니�
 #: wp-includes/user.php:2370
 msgid "Sorry, that username is not allowed."
 msgstr "죄송하지만, 해당 사용자명을 허용하지 않습니다."
+
+#: wp-includes/class-wp-customize-nav-menus.php:202
+#: wp-includes/customize/class-wp-customize-nav-menu-item-setting.php:337
+#: wp-includes/nav-menu.php:913
+msgid "Post Type Archive"
+msgstr "게시물 유형 아카이브"
 
 #. translators: Three-letter abbreviation of the month.
 #: wp-includes/class-wp-locale.php:214
@@ -17786,11 +18851,6 @@ msgstr "메뉴 항목 재정렬"
 msgid "Add or remove menu items"
 msgstr "메뉴 항목 추가 또는 제거"
 
-#. translators: %s: URL to the Widgets panel of the Customizer.
-#: wp-includes/class-wp-customize-nav-menus.php:669
-msgid "Menus can be displayed in locations defined by your theme or in <a href=\"%s\">widget areas</a> by adding a &#8220;Navigation Menu&#8221; widget."
-msgstr "메뉴는 테마에서 정의된 위치나 &#8220;탐색 메뉴&#8221; 위젯을 추가해 <a href=\"%s\">위젯영역</a> 에 표시할 수 있습니다."
-
 #: wp-includes/customize/class-wp-customize-themes-panel.php:44
 msgid "Previewing theme"
 msgstr "테마 미리보기"
@@ -17798,6 +18858,11 @@ msgstr "테마 미리보기"
 #: wp-includes/customize/class-wp-customize-themes-panel.php:42
 msgid "Active theme"
 msgstr "테마 활성화"
+
+#. translators: %s: URL to the Widgets panel of the Customizer.
+#: wp-includes/class-wp-customize-nav-menus.php:669
+msgid "Menus can be displayed in locations defined by your theme or in <a href=\"%s\">widget areas</a> by adding a &#8220;Navigation Menu&#8221; widget."
+msgstr "메뉴는 테마에서 정의된 위치나 &#8220;내비게이션 메뉴&#8221; 위젯을 추가해 <a href=\"%s\">위젯영역</a> 에 표시할 수 있습니다."
 
 #. translators: Do not translate USERNAME, ADMIN_EMAIL, NEW_EMAIL, EMAIL,
 #. SITENAME, SITEURL: those are placeholders.
@@ -18051,7 +19116,7 @@ msgstr "메뉴 항목 추가"
 
 #: wp-includes/class-wp-customize-nav-menus.php:665
 msgid "This panel is used for managing navigation menus for content you have already published on your site. You can create menus and add items for existing content such as pages, posts, categories, tags, formats, or custom links."
-msgstr "이 패널은 사이트에서 이미 발행한 콘텐츠에 대한 탐색 메뉴를 관리하는데 사용합니다. 메뉴를 만들고 페이지, 글, 카테고리, 태그, 형식, 또는 사용자 정의 링크와 같은 기존의 콘텐츠에 대한 항목을 추가할 수 있습니다."
+msgstr "이 패널은 사이트에서 이미 발행한 콘텐츠에 대한 내비게이션 메뉴를 관리하는데 사용합니다. 메뉴를 만들고 페이지, 글, 카테고리, 태그, 형식, 또는 사용자 정의 링크와 같은 기존의 콘텐츠에 대한 항목을 추가할 수 있습니다."
 
 #. translators: %s: Previous item name.
 #: wp-includes/class-wp-customize-nav-menus.php:574 wp-admin/nav-menus.php:581
@@ -18103,7 +19168,7 @@ msgstr "발견한 항목 수: %d"
 #: wp-includes/class-wp-customize-nav-menus.php:538
 #: wp-admin/includes/class-walker-nav-menu-edit.php:113
 msgid "%s (Pending)"
-msgstr "%s (대기중)"
+msgstr "%s (대기 중)"
 
 #: wp-includes/class-wp-customize-nav-menus.php:530 wp-admin/nav-menus.php:595
 msgid "Menu item moved down"
@@ -18191,7 +19256,7 @@ msgstr "제목 속성"
 #: wp-includes/customize/class-wp-customize-nav-menu-item-control.php:118
 #: wp-admin/includes/class-walker-nav-menu-edit.php:205
 msgid "Navigation Label"
-msgstr "탐색 라벨"
+msgstr "내비게이션 라벨"
 
 #: wp-includes/class-wp-customize-nav-menus.php:521
 #: wp-includes/js/dist/core-data.js:15705 wp-admin/nav-menus.php:855
@@ -18216,7 +19281,7 @@ msgstr "항목 추가"
 #. translators: User dashboard screen title. %s: Network title.
 #: wp-includes/admin-bar.php:423 wp-admin/admin-header.php:48
 msgid "User Dashboard: %s"
-msgstr "사용자 알림판: %s"
+msgstr "사용자 대시보드: %s"
 
 #: wp-includes/admin-bar.php:231
 msgid "https://learn.wordpress.org/"
@@ -18263,44 +19328,6 @@ msgstr "사용자 정의 도구"
 #: wp-includes/nav-menu.php:946 wp-includes/js/dist/block-library.js:70671
 msgid "Custom Link"
 msgstr "사용자 정의 링크"
-
-#. translators: Do not translate USERNAME, SITE_NAME, BLOG_URL, PASSWORD: those
-#. are placeholders.
-#: wp-includes/ms-functions.php:1692 wp-admin/includes/schema.php:1297
-msgid ""
-"Howdy USERNAME,\n"
-"\n"
-"Your new SITE_NAME site has been successfully set up at:\n"
-"BLOG_URL\n"
-"\n"
-"You can log in to the administrator account with the following information:\n"
-"\n"
-"Username: USERNAME\n"
-"Password: PASSWORD\n"
-"Log in here: BLOG_URLwp-login.php\n"
-"\n"
-"We hope you enjoy your new site. Thanks!\n"
-"\n"
-"--The Team @ SITE_NAME"
-msgstr ""
-"안녕하세요 USERNAME님,\n"
-"\n"
-"SITE_NAME 사이트를 성공적으로 설치했습니다:\n"
-"BLOG_URL\n"
-"\n"
-"아래 정보를 이용해 관리자로 로그인할 수 있습니다:\n"
-"\n"
-"사용자 이름: USERNAME\n"
-"비밀번호: PASSWORD\n"
-"로그인 주소: BLOG_URLwp-login.php\n"
-"\n"
-"새로운 사이트와 함께 즐거운 시간 보내세요. 고맙습니다!\n"
-"\n"
-"-- SITE_NAME의 팀"
-
-#: wp-includes/post.php:1870 wp-includes/post.php:1871
-msgid "Post type names must be between 1 and 20 characters in length."
-msgstr "글 유형 이름은 길이가 1에서 20글자여야만 합니다."
 
 #. translators: Revision date format, see
 #. https://www.php.net/manual/datetime.format.php
@@ -18366,6 +19393,44 @@ msgstr "<strong>데이터베이스 테이블이 없습니다.</strong> 이는 �
 #: wp-admin/includes/class-wp-media-list-table.php:643
 msgid "Detach"
 msgstr "첨부파일 해제"
+
+#. translators: Do not translate USERNAME, SITE_NAME, BLOG_URL, PASSWORD: those
+#. are placeholders.
+#: wp-includes/ms-functions.php:1692 wp-admin/includes/schema.php:1297
+msgid ""
+"Howdy USERNAME,\n"
+"\n"
+"Your new SITE_NAME site has been successfully set up at:\n"
+"BLOG_URL\n"
+"\n"
+"You can log in to the administrator account with the following information:\n"
+"\n"
+"Username: USERNAME\n"
+"Password: PASSWORD\n"
+"Log in here: BLOG_URLwp-login.php\n"
+"\n"
+"We hope you enjoy your new site. Thanks!\n"
+"\n"
+"--The Team @ SITE_NAME"
+msgstr ""
+"안녕하세요 USERNAME님,\n"
+"\n"
+"SITE_NAME 사이트를 성공적으로 설치했습니다:\n"
+"BLOG_URL\n"
+"\n"
+"아래 정보를 이용해 관리자로 로그인할 수 있습니다:\n"
+"\n"
+"사용자명: USERNAME\n"
+"비밀번호: PASSWORD\n"
+"로그인 주소: BLOG_URLwp-login.php\n"
+"\n"
+"새로운 사이트와 함께 즐거운 시간 보내세요. 고맙습니다!\n"
+"\n"
+"-- SITE_NAME의 팀"
+
+#: wp-includes/post.php:1870 wp-includes/post.php:1871
+msgid "Post type names must be between 1 and 20 characters in length."
+msgstr "게시물 유형 이름은 길이가 1자에서 20자 사이여야 합니다."
 
 #: wp-includes/blocks/archives.php:59
 #: wp-includes/widgets/class-wp-widget-archives.php:97
@@ -18562,11 +19627,6 @@ msgctxt "noun"
 msgid "Trash"
 msgstr "휴지통"
 
-#: wp-includes/l10n.php:1998
-msgctxt "translations"
-msgid "Available"
-msgstr "사용 가능"
-
 #: wp-includes/media-template.php:823
 msgid "Edit Selection"
 msgstr "선택 편집"
@@ -18576,10 +19636,15 @@ msgctxt "translations"
 msgid "Installed"
 msgstr "설치됨"
 
+#: wp-includes/l10n.php:1998
+msgctxt "translations"
+msgid "Available"
+msgstr "사용 가능한 번역"
+
 #. translators: Hidden accessibility text.
 #: wp-includes/link-template.php:2921 wp-includes/link-template.php:3061
 msgid "Posts navigation"
-msgstr "글 탐색"
+msgstr "글 내비게이션"
 
 #: wp-includes/class-wp-editor.php:1312 wp-includes/js/dist/editor.js:114461
 msgid "Border color"
@@ -18619,11 +19684,6 @@ msgstr "인용"
 msgctxt "post format archive title"
 msgid "Statuses"
 msgstr "상태"
-
-#: wp-includes/class-wp-editor.php:1346
-msgctxt "vertical table cell alignment"
-msgid "V Align"
-msgstr "수평 정렬"
 
 #. translators: See https://www.php.net/manual/datetime.format.php
 #: wp-includes/general-template.php:2018 wp-includes/general-template.php:2816
@@ -18674,6 +19734,11 @@ msgstr "작성자: %s"
 #: wp-includes/class-wp-date-query.php:432
 msgid "The following values do not describe a valid date: year %1$s, month %2$s, day %3$s."
 msgstr "다음 값은 올바른 날짜를 설명하지 않습니다: %1$s년, %2$s월, %3$s일."
+
+#: wp-includes/class-wp-editor.php:1346
+msgctxt "vertical table cell alignment"
+msgid "V Align"
+msgstr "수직 정렬"
 
 #: wp-includes/class-wp-editor.php:1280
 #: wp-includes/js/dist/block-editor.js:111642
@@ -18815,11 +19880,6 @@ msgstr "최대 업로드 파일 크기: %s."
 msgid "Read more..."
 msgstr "더 보기..."
 
-#. translators: Hidden accessibility text.
-#: wp-includes/class-wp-editor.php:1922
-msgid "Search or use up and down arrow keys to select an item."
-msgstr "검색하거나 위와 아래 화살키를 이용하여 항목을 선택하세요."
-
 #: wp-includes/media-template.php:447 wp-admin/includes/media.php:3440
 #: wp-admin/includes/media.php:3442
 msgid "Uploaded by:"
@@ -18893,12 +19953,10 @@ msgstr "더 많은 세부 사항 편집"
 msgid "(Unattached)"
 msgstr "(첨부되지 않음)"
 
-#. translators: %s: The site/panel title in the Customizer.
-#: wp-includes/class-wp-customize-panel.php:387
-#: wp-includes/customize/class-wp-customize-nav-menus-panel.php:83
-#: wp-admin/customize.php:247
-msgid "You are customizing %s"
-msgstr "%s을(를) 사용자정의 중입니다"
+#. translators: Hidden accessibility text.
+#: wp-includes/class-wp-editor.php:1922
+msgid "Search or use up and down arrow keys to select an item."
+msgstr "검색하거나 위쪽, 아래쪽 화살표 키로 항목을 선택하세요."
 
 #: wp-includes/class-wp-customize-widgets.php:422
 msgid "Widgets are independent sections of content that can be placed into widgetized areas provided by your theme (commonly called sidebars)."
@@ -18907,6 +19965,13 @@ msgstr "위젯은 콘텐츠의 독립적인 영역이며 사용 중인 테마가
 #: wp-includes/comment.php:4268
 msgid "<strong>Error:</strong> The comment could not be saved. Please try again later."
 msgstr "<strong>오류</strong>: 댓글을 저장할 수 없습니다. 나중에 다시 시도해주세요."
+
+#. translators: %s: The site/panel title in the Customizer.
+#: wp-includes/class-wp-customize-panel.php:387
+#: wp-includes/customize/class-wp-customize-nav-menus-panel.php:83
+#: wp-admin/customize.php:247
+msgid "You are customizing %s"
+msgstr "%s을(를) 사용자 정의하는 중입니다"
 
 #: wp-includes/update.php:255 wp-includes/update.php:481
 #: wp-includes/update.php:767 wp-admin/includes/plugin-install.php:171
@@ -18964,10 +20029,6 @@ msgstr "앨범"
 msgid "Artist"
 msgstr "아티스트"
 
-#: wp-includes/media-template.php:1160
-msgid "Display Settings"
-msgstr "보기 설정"
-
 #: wp-includes/class-wp-editor.php:1173 wp-includes/post.php:609
 msgid "Font Family"
 msgstr "글꼴 집합"
@@ -18984,10 +20045,6 @@ msgstr "장르"
 #: wp-includes/widgets/class-wp-widget-media-image.php:121
 msgid "Image CSS Class"
 msgstr "이미지 CSS 클래스"
-
-#: wp-includes/media.php:5238
-msgid "There has been an error cropping your image."
-msgstr "이미지를 자르는데 오류가 발생했습니다."
 
 #: wp-includes/media.php:3494
 msgctxt "video or audio"
@@ -19047,6 +20104,14 @@ msgstr "이미지 제목 속성"
 #: wp-includes/class-wp-editor.php:1335
 msgid "Split table cell"
 msgstr "표 셀 나누기"
+
+#: wp-includes/media-template.php:1160
+msgid "Display Settings"
+msgstr "표시 설정"
+
+#: wp-includes/media.php:5238
+msgid "There has been an error cropping your image."
+msgstr "이미지를 자르는 중 오류가 발생했습니다."
 
 #: wp-includes/class-wp-editor.php:1146
 msgctxt "TinyMCE"
@@ -19386,15 +20451,6 @@ msgstr "포스터 이미지"
 msgid "Select and crop"
 msgstr "선택하고 자르기"
 
-#: wp-includes/media.php:5232
-msgid "Skip cropping"
-msgstr "자르게 건너뛰기"
-
-#. translators: %s: wpdb::prepare()
-#: wp-includes/class-wpdb.php:1504
-msgid "The query argument of %s must have a placeholder."
-msgstr "%s의 쿼리 인자는 자리표시자가 있어야만 합니다."
-
 #: wp-includes/widgets/class-wp-widget-search.php:31
 msgctxt "Search widget"
 msgid "Search"
@@ -19508,6 +20564,15 @@ msgstr "오디오 세부 사항"
 #: wp-includes/media.php:5224
 msgid "Image details"
 msgstr "이미지 세부 사항"
+
+#: wp-includes/media.php:5232
+msgid "Skip cropping"
+msgstr "자르기 건너뛰기"
+
+#. translators: %s: wpdb::prepare()
+#: wp-includes/class-wpdb.php:1504
+msgid "The query argument of %s must have a placeholder."
+msgstr "%s의 쿼리 인자에는 플레이스홀더가 있어야 합니다."
 
 #: wp-login.php:413 wp-admin/includes/class-wp-users-list-table.php:318
 msgid "Change"
@@ -19651,10 +20716,6 @@ msgstr "숫자 있는 목록"
 msgid "Row group"
 msgstr "행 그룹"
 
-#: wp-includes/class-wp-editor.php:1353
-msgid "Row type"
-msgstr "열 유형"
-
 #: wp-includes/class-wp-editor.php:1315
 #: wp-includes/js/dist/block-editor.js:20239
 msgid "Rows"
@@ -19680,10 +20741,6 @@ msgstr "이모티콘"
 msgid "Encoding"
 msgstr "인코딩"
 
-#: wp-includes/class-wp-editor.php:1262
-msgid "Horizontal line"
-msgstr "수평줄"
-
 #: wp-includes/class-wp-editor.php:1219
 msgid "Keywords"
 msgstr "키워드"
@@ -19691,10 +20748,6 @@ msgstr "키워드"
 #: wp-includes/class-wp-editor.php:1272
 msgid "New window"
 msgstr "새 창"
-
-#: wp-includes/class-wp-editor.php:1255
-msgid "Nonbreaking space"
-msgstr "깨지지 않는 공백"
 
 #: wp-includes/class-wp-editor.php:1217
 msgid "Robots"
@@ -19874,6 +20927,18 @@ msgstr "표 삽입"
 msgid "Paste is now in plain text mode. Contents will now be pasted as plain text until you turn this option off."
 msgstr "붙여넣기가 이제 일반 문자 모드입니다. 이 옵션을 끄지 않으면 콘텐츠는 일반 문자로 붙여넣어집니다."
 
+#: wp-includes/class-wp-editor.php:1353
+msgid "Row type"
+msgstr "행 유형"
+
+#: wp-includes/class-wp-editor.php:1262
+msgid "Horizontal line"
+msgstr "가로줄"
+
+#: wp-includes/class-wp-editor.php:1255
+msgid "Nonbreaking space"
+msgstr "줄 바꿈 없는 공백"
+
 #: wp-includes/general-template.php:5357
 msgctxt "admin color scheme"
 msgid "Coffee"
@@ -20010,15 +21075,15 @@ msgstr "about,an,are,as,at,be,by,com,for,from,how,in,is,it,of,on,or,that,the,thi
 msgid "This content is password-protected. To view it, please enter the password below."
 msgstr "이 콘텐츠는 비밀번호로 보호되어 있습니다. 이 콘텐츠를 보려면 아래에 비밀번호를 입력해주세요."
 
-#: wp-includes/class-wp-http-curl.php:298
-#: wp-includes/class-wp-http-streams.php:332
-msgid "Failed to write request to temporary file."
-msgstr "임시 파일에 요청을 쓰는데 실패했습니다."
-
 #: wp-includes/class-wp-http-streams.php:201
 #: wp-includes/class-wp-http-streams.php:210
 msgid "The SSL certificate for the host could not be verified."
 msgstr "호스트의 SSL 증명서를 검증하지 않았습니다."
+
+#: wp-includes/class-wp-http-curl.php:298
+#: wp-includes/class-wp-http-streams.php:332
+msgid "Failed to write request to temporary file."
+msgstr "임시 파일에 요청을 쓰지 못했습니다."
 
 #: wp-includes/media-template.php:877
 msgid "Embed Media Player"
@@ -20703,7 +21768,7 @@ msgstr "사용자 정의"
 
 #: wp-includes/class-wp-xmlrpc-server.php:832
 msgid "Insufficient arguments passed to this XML-RPC method."
-msgstr "불충분한 인자를 이 XML-RPC 메소드에 전달했습니다."
+msgstr "이 XML-RPC 메서드에 전달된 인자가 부족합니다."
 
 #: wp-includes/class-wp-xmlrpc-server.php:1452
 msgid "Sorry, you cannot stick a private post."
@@ -20996,7 +22061,7 @@ msgstr "사용자 정의: %s"
 #: wp-includes/js/dist/edit-site.js:80803 wp-includes/js/dist/editor.js:127489
 #: wp-admin/index.php:57
 msgid "Navigation"
-msgstr "탐색"
+msgstr "내비게이션"
 
 #: wp-includes/class-wp-xmlrpc-server.php:1552
 #: wp-includes/class-wp-xmlrpc-server.php:5978
@@ -21161,16 +22226,16 @@ msgstr "환경 설정 파일 만들기"
 msgid "Your account has been activated. You may now <a href=\"%1$s\">log in</a> to the site using your chosen username of &#8220;%2$s&#8221;. Please check your email inbox at %3$s for your password and login instructions. If you do not receive an email, please check your junk or spam folder. If you still do not receive an email within an hour, you can <a href=\"%4$s\">reset your password</a>."
 msgstr "계정을 활성화했습니다. 이제 선택한 &#8220;%2$s&#8221;의 사용자명을 이용하여 사이트에  <a href=\"%1$s\">로그인</a>할 수 있을 수도 있습니다. 비밀번호와 로그인 지침에 대하여 %3$s의 받은 편지함을 확인해주세요. 이메일을 받지 않았다면, 정크나 스팸 폴더를 확인해주세요. 한 시간이 지나도 여전히 이메일을 받지 않았다면, <a href=\"%4$s\">비밀번호를 재설정</a>할 수 있습니다."
 
-#. translators: 1: Site URL, 2: Username, 3: User email address, 4: Lost
-#. password URL.
-#: wp-activate.php:167
-msgid "Your site at %1$s is active. You may now log in to your site using your chosen username of &#8220;%2$s&#8221;. Please check your email inbox at %3$s for your password and login instructions. If you do not receive an email, please check your junk or spam folder. If you still do not receive an email within an hour, you can <a href=\"%4$s\">reset your password</a>."
-msgstr "%1$s의 사이트를 활성화했습니다. 이제 선택한 &#8220;%2$s&#8221;의 사용자 이름을 이용하여 사이트에 로그인할 수 있을 수도 있습니다. 비밀번호와 로그인 지침에 대하여 %3$s의 이메일 받은 편지함을 확인하시기 바랍니다. 이메일을 받지 않았다면, 정크나 스팸 폴더를 확인하시기 바랍니다. 한 시간이 지나도 여전히 이메일을 받지 않았다면, <a href=\"%4$s\">비밀번호를 재설정</a> 할 수 있습니다."
-
 #. translators: 1: Link to new site, 2: Login URL, 3: Username.
 #: wp-signup.php:570
 msgid "%1$s is your new site. <a href=\"%2$s\">Log in</a> as &#8220;%3$s&#8221; using your existing password."
 msgstr "%1$s은(는) 자신의 새 사이트입니다. 기존의 비밀번호를 이용하여 &#8220;%3$s&#8221;로 <a href=\"%2$s\">로그인하세요</a>."
+
+#. translators: 1: Site URL, 2: Username, 3: User email address, 4: Lost
+#. password URL.
+#: wp-activate.php:167
+msgid "Your site at %1$s is active. You may now log in to your site using your chosen username of &#8220;%2$s&#8221;. Please check your email inbox at %3$s for your password and login instructions. If you do not receive an email, please check your junk or spam folder. If you still do not receive an email within an hour, you can <a href=\"%4$s\">reset your password</a>."
+msgstr "%1$s의 사이트를 활성화했습니다. 이제 선택한 &#8220;%2$s&#8221;의 사용자명을 이용하여 사이트에 로그인할 수 있을 수도 있습니다. 비밀번호와 로그인 지침에 대하여 %3$s의 이메일 받은 편지함을 확인하시기 바랍니다. 이메일을 받지 않았다면, 정크나 스팸 폴더를 확인하시기 바랍니다. 한 시간이 지나도 여전히 이메일을 받지 않았다면, <a href=\"%4$s\">비밀번호를 재설정</a> 할 수 있습니다."
 
 #. translators: %s: Database repair URL.
 #: wp-includes/functions.php:1884
@@ -21191,16 +22256,16 @@ msgstr "새로 추가"
 msgid "%s exceeds the maximum upload size for the multi-file uploader when used in your browser."
 msgstr "브라우저에서 사용할 때 %s은(는) 여러파일 업로더에 대한 최대 업로드 크기를 초과합니다."
 
-#. translators: %s: File name.
-#. translators: %s: Name of the file that failed to upload.
-#: wp-includes/script-loader.php:1019 wp-admin/async-upload.php:127
-msgid "&#8220;%s&#8221; has failed to upload."
-msgstr "&#8220;%s&#8221;의 업로드를 실패했습니다."
-
 #. translators: 1: Opening link tag, 2: Closing link tag.
 #: wp-includes/script-loader.php:1008
 msgid "Please try uploading this file with the %1$sbrowser uploader%2$s."
 msgstr "%1$s브라우저 업로더%2$s로 이 파일의 업로드를 다시 시도해주세요."
+
+#. translators: %s: File name.
+#. translators: %s: Name of the file that failed to upload.
+#: wp-includes/script-loader.php:1019 wp-admin/async-upload.php:127
+msgid "&#8220;%s&#8221; has failed to upload."
+msgstr "&#8220;%s&#8221; 파일을 업로드하지 못했습니다."
 
 #: wp-includes/widgets/class-wp-widget-links.php:149
 msgctxt "links widget"
@@ -21221,7 +22286,7 @@ msgstr "&#8212;"
 
 #: wp-includes/class-wp-admin-bar.php:146
 msgid "The menu ID should not be empty."
-msgstr "메뉴 ID는 비어있으면 안 됩니다."
+msgstr "메뉴 ID는 비어 있으면 안 됩니다."
 
 #. translators: Hidden accessibility text.
 #: wp-includes/admin-bar.php:164 wp-includes/admin-bar.php:168
@@ -21404,13 +22469,13 @@ msgstr "모든 페이지"
 msgid "Pingback:"
 msgstr "핑백:"
 
-#: wp-includes/link-template.php:2837
-msgid "Post navigation"
-msgstr "글 탐색"
-
 #: wp-includes/link-template.php:3365
 msgid "Comments navigation"
-msgstr "댓글 탐색"
+msgstr "댓글 내비게이션"
+
+#: wp-includes/link-template.php:2837
+msgid "Post navigation"
+msgstr "글 내비게이션"
 
 #: wp-includes/class-wp-editor.php:1244
 msgid "Poster"
@@ -21441,7 +22506,7 @@ msgstr "도구 표시줄"
 
 #: wp-includes/class-wp-http.php:321
 msgid "Destination directory for file streaming does not exist or is not writable."
-msgstr "파일 스트리밍에 대한 목적 디렉터리는 존재하지 않거나 쓸 수 없습니다."
+msgstr "파일 스트리밍 대상 디렉터리가 없거나 쓸 수 없습니다."
 
 #: wp-includes/class-wp-http.php:618
 msgid "There are no HTTP transports available which can complete the requested request."
@@ -21730,11 +22795,6 @@ msgstr "네트워크 관리자"
 msgid "This post is password protected. Enter the password to view comments."
 msgstr "이 글은 비밀번호로 보호하고 있습니다. 댓글을 보려면 비밀번호를 입력하세요."
 
-#. translators: %s: Category name.
-#: wp-includes/theme-compat/sidebar.php:46
-msgid "You are currently browsing the archives for the %s category."
-msgstr "현재 %s 카테고리에 대한 보관함을 탐색하고 있습니다."
-
 #. translators: Monthly archives date format. See
 #. https://www.php.net/manual/datetime.format.php
 #: wp-includes/theme-compat/sidebar.php:73
@@ -21773,6 +22833,11 @@ msgstr[0] "%s개 응답"
 #: wp-includes/js/dist/block-library.js:39585
 msgid "One response"
 msgstr "1개 응답"
+
+#. translators: %s: Category name.
+#: wp-includes/theme-compat/sidebar.php:46
+msgid "You are currently browsing the archives for the %s category."
+msgstr "현재 %s 카테고리에 대한 아카이브을 탐색하고 있습니다."
 
 #: wp-includes/class-wp-taxonomy.php:630
 msgid "Choose from the most used tags"
@@ -22099,17 +23164,17 @@ msgstr "예약한 유지보수로 인해 잠시 사용할 수 없습니다. 잠�
 msgid "Maintenance"
 msgstr "유지 보수"
 
-#: wp-includes/post.php:557 wp-includes/taxonomy.php:116
-msgid "Navigation Menus"
-msgstr "탐색 메뉴"
+#: wp-includes/post.php:158
+msgid "Navigation Menu Items"
+msgstr "내비게이션 메뉴 항목"
 
 #: wp-includes/post.php:159
 msgid "Navigation Menu Item"
-msgstr "탐색 메뉴 항목"
+msgstr "내비게이션 메뉴 항목"
 
-#: wp-includes/post.php:158
-msgid "Navigation Menu Items"
-msgstr "탐색 메뉴 항목"
+#: wp-includes/post.php:557 wp-includes/taxonomy.php:116
+msgid "Navigation Menus"
+msgstr "내비게이션 메뉴"
 
 #. translators: %s: Site title.
 #: wp-links-opml.php:33
@@ -22249,7 +23314,7 @@ msgstr "검색 결과: \"%s\""
 #: wp-includes/taxonomy.php:117
 #: wp-includes/widgets/class-wp-nav-menu-widget.php:30
 msgid "Navigation Menu"
-msgstr "탐색 메뉴"
+msgstr "내비게이션 메뉴"
 
 #: wp-includes/admin-bar.php:1246
 #: wp-includes/class-wp-customize-nav-menus.php:685
@@ -22301,24 +23366,6 @@ msgstr "유효하지 않은 댓글 ID."
 msgid "Is there no link to us?"
 msgstr "저희에 대한 링크가 없나요?"
 
-#. translators: 1: File name, 2: Error message.
-#: wp-includes/class-wp-xmlrpc-server.php:6700
-msgid "Could not write file %1$s (%2$s)."
-msgstr "%1$s 파일이 쓰기 가능하지 않습니다. (%2$s)."
-
-#: wp-includes/load.php:208
-msgid "Your PHP installation appears to be missing the MySQL extension which is required by WordPress."
-msgstr "PHP 설치에 워드프레스가 요구하는 MySQL 확장이 없는 것 같습니다."
-
-#: wp-includes/class-wp-xmlrpc-server.php:7400
-msgid "The specified target URL does not exist."
-msgstr "특정된 대상 URL이 존재하지 않습니다."
-
-#. translators: 1: URL of the page linked from, 2: URL of the page linked to.
-#: wp-includes/class-wp-xmlrpc-server.php:7367
-msgid "Pingback from %1$s to %2$s registered. Keep the web talking! :-)"
-msgstr "%1$s에서 %2$s로 핑백 등록됨. 웹 소통을 계속하세요! :-)"
-
 #: wp-includes/class-wp-xmlrpc-server.php:1546
 #: wp-includes/class-wp-xmlrpc-server.php:1849
 #: wp-includes/class-wp-xmlrpc-server.php:1931
@@ -22348,6 +23395,11 @@ msgstr "%1$s에서 %2$s로 핑백 등록됨. 웹 소통을 계속하세요! :-)"
 msgid "Invalid post ID."
 msgstr "유효하지 않은 글 ID."
 
+#. translators: 1: File name, 2: Error message.
+#: wp-includes/class-wp-xmlrpc-server.php:6700
+msgid "Could not write file %1$s (%2$s)."
+msgstr "%1$s 파일이 쓰기 가능하지 않습니다. (%2$s)."
+
 #: wp-includes/class-wp-customize-nav-menus.php:961
 #: wp-includes/class-wp-xmlrpc-server.php:1512
 #: wp-includes/class-wp-xmlrpc-server.php:2106
@@ -22364,6 +23416,19 @@ msgstr "유효하지 않은 글 ID."
 #: wp-admin/post.php:295 wp-admin/post.php:324 wp-admin/site-editor.php:170
 msgid "Invalid post type."
 msgstr "유효하지 않은 글 유형."
+
+#: wp-includes/load.php:208
+msgid "Your PHP installation appears to be missing the MySQL extension which is required by WordPress."
+msgstr "PHP 설치에 워드프레스가 요구하는 MySQL 확장이 없는 것 같습니다."
+
+#: wp-includes/class-wp-xmlrpc-server.php:7400
+msgid "The specified target URL does not exist."
+msgstr "특정된 대상 URL이 존재하지 않습니다."
+
+#. translators: 1: URL of the page linked from, 2: URL of the page linked to.
+#: wp-includes/class-wp-xmlrpc-server.php:7367
+msgid "Pingback from %1$s to %2$s registered. Keep the web talking! :-)"
+msgstr "%1$s에서 %2$s로 핑백 등록됨. 웹 소통을 계속하세요! :-)"
 
 #: wp-includes/class-wp-xmlrpc-server.php:7320
 msgid "The source URL does not contain a link to the target URL, and so cannot be used as a source."
@@ -22850,10 +23915,6 @@ msgstr "[%1$s] 댓글: \"%2$s\""
 msgid "[%1$s] Trackback: \"%2$s\""
 msgstr "[%1$s] 트랙백: \"%2$s\""
 
-#: wp-includes/class-wp-editor.php:1278
-msgid "The URL you entered seems to be an external link. Do you want to add the required http:// prefix?"
-msgstr "입력한 URL은 외부 링크로 보입니다. 필수 http:// 접두를 넣기 원하시나요?"
-
 #. translators: Pingback notification email subject. 1: Site title, 2: Post
 #. title.
 #: wp-includes/pluggable.php:1923
@@ -23038,10 +24099,6 @@ msgstr "헤딩 5"
 msgid "Heading 6"
 msgstr "헤딩 6"
 
-#: wp-includes/class-wp-editor.php:1157 wp-includes/script-loader.php:792
-msgid "Blockquote"
-msgstr "다수 인용"
-
 #: wp-includes/comment.php:2933
 msgid "Could not update comment status."
 msgstr "댓글 상태를 업데이트할 수 없습니다."
@@ -23085,13 +24142,6 @@ msgstr "이전 페이지"
 #: wp-signup.php:888
 msgid "Still waiting for your email?"
 msgstr "여전히 이메일을 기다리고 있나요?"
-
-#. translators: %s: Number of pending posts.
-#. translators: %s: Number of pending requests.
-#: wp-includes/post.php:718 wp-includes/post.php:782
-msgid "Pending <span class=\"count\">(%s)</span>"
-msgid_plural "Pending <span class=\"count\">(%s)</span>"
-msgstr[0] "대기중 <span class=\"count\">(%s)</span>"
 
 #: wp-includes/widgets/class-wp-widget-text.php:43
 #: wp-includes/build/routes/font-list/content.js:27188
@@ -23937,6 +24987,21 @@ msgstr "트랙백 요약: %s"
 msgid "Email&nbsp;Address"
 msgstr "이메일&nbsp;주소"
 
+#: wp-includes/class-wp-editor.php:1278
+msgid "The URL you entered seems to be an external link. Do you want to add the required http:// prefix?"
+msgstr "입력한 URL이 외부 링크로 보입니다. 필요한 http:// 접두사를 추가하시겠습니까?"
+
+#: wp-includes/class-wp-editor.php:1157 wp-includes/script-loader.php:792
+msgid "Blockquote"
+msgstr "인용"
+
+#. translators: %s: Number of pending posts.
+#. translators: %s: Number of pending requests.
+#: wp-includes/post.php:718 wp-includes/post.php:782
+msgid "Pending <span class=\"count\">(%s)</span>"
+msgid_plural "Pending <span class=\"count\">(%s)</span>"
+msgstr[0] "대기 중 <span class=\"count\">(%s)</span>"
+
 #: wp-includes/admin-bar.php:715 wp-includes/js/dist/block-editor.js:121077
 #: wp-includes/js/dist/block-editor.js:137042
 #: wp-includes/js/dist/block-library.js:4619
@@ -24294,19 +25359,6 @@ msgstr "파란색"
 msgid "Black"
 msgstr "검정색"
 
-#. translators: Network menu item.
-#: wp-includes/admin-bar.php:491 wp-includes/admin-bar.php:661
-#: wp-includes/admin-bar.php:783 wp-includes/deprecated.php:2845
-#: wp-includes/deprecated.php:2847
-#: wp-includes/js/dist/script-modules/boot/index.js:12181 wp-admin/index.php:33
-#: wp-admin/menu.php:30 wp-admin/my-sites.php:142 wp-admin/user/menu.php:15
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:713
-#: wp-admin/network/index.php:21 wp-admin/network/menu.php:16
-#: wp-admin/network/site-info.php:146 wp-admin/network/site-settings.php:95
-#: wp-admin/network/site-themes.php:181 wp-admin/network/site-users.php:246
-msgid "Dashboard"
-msgstr "알림판"
-
 #: wp-includes/comment-template.php:2021
 msgid "Click here to cancel reply."
 msgstr "여기를 눌러 답글 작성을 취소합니다."
@@ -24315,6 +25367,15 @@ msgstr "여기를 눌러 답글 작성을 취소합니다."
 #: wp-admin/widgets-form.php:294
 msgid "There are no options for this widget."
 msgstr "이 위젯은 옵션이 없습니다."
+
+#. translators: %s: Login URL.
+#: wp-includes/comment-template.php:2652
+msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
+msgstr "댓글을 달기 위해서는 <a href=\"%s\">로그인</a>해야합니다."
+
+#: wp-includes/comment-template.php:1708
+msgid "Enter your password to view comments."
+msgstr "댓글을 보려면 비밀번호를 입력하세요."
 
 #: wp-includes/widgets/class-wp-nav-menu-widget.php:185
 #: wp-includes/widgets/class-wp-widget-archives.php:235
@@ -24332,25 +25393,6 @@ msgstr "이 위젯은 옵션이 없습니다."
 #: wp-includes/widgets/class-wp-widget-text.php:533
 msgid "Title:"
 msgstr "제목:"
-
-#: wp-includes/blocks/comment-content.php:44
-#: wp-includes/class-walker-comment.php:312
-#: wp-includes/class-walker-comment.php:416
-msgid "Your comment is awaiting moderation."
-msgstr "입력한 댓글이 검토중입니다."
-
-#: wp-includes/theme-compat/comments.php:72
-msgid "Comments are closed."
-msgstr "댓글이 닫혀있습니다."
-
-#. translators: %s: Login URL.
-#: wp-includes/comment-template.php:2652
-msgid "You must be <a href=\"%s\">logged in</a> to post a comment."
-msgstr "댓글을 달기 위해서는 <a href=\"%s\">로그인</a>해야합니다."
-
-#: wp-includes/comment-template.php:1708
-msgid "Enter your password to view comments."
-msgstr "댓글을 보려면 비밀번호를 입력하세요."
 
 #. translators: %s: Date and time of last update.
 #: wp-includes/bookmark-template.php:90
@@ -24485,6 +25527,29 @@ msgstr "블로그 제목"
 #: wp-admin/themes.php:1257
 msgid "Tags:"
 msgstr "태그:"
+
+#. translators: Network menu item.
+#: wp-includes/admin-bar.php:491 wp-includes/admin-bar.php:661
+#: wp-includes/admin-bar.php:783 wp-includes/deprecated.php:2845
+#: wp-includes/deprecated.php:2847
+#: wp-includes/js/dist/script-modules/boot/index.js:12181 wp-admin/index.php:33
+#: wp-admin/menu.php:30 wp-admin/my-sites.php:142 wp-admin/user/menu.php:15
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:713
+#: wp-admin/network/index.php:21 wp-admin/network/menu.php:16
+#: wp-admin/network/site-info.php:146 wp-admin/network/site-settings.php:95
+#: wp-admin/network/site-themes.php:181 wp-admin/network/site-users.php:246
+msgid "Dashboard"
+msgstr "대시보드"
+
+#: wp-includes/blocks/comment-content.php:44
+#: wp-includes/class-walker-comment.php:312
+#: wp-includes/class-walker-comment.php:416
+msgid "Your comment is awaiting moderation."
+msgstr "입력한 댓글은 검토 대기 중입니다."
+
+#: wp-includes/theme-compat/comments.php:72
+msgid "Comments are closed."
+msgstr "댓글이 닫혀 있습니다."
 
 #: wp-includes/build/scripts/core-actions/post_type_supports/restore/action.php:11
 #: wp-includes/js/dist/editor.js:119250
@@ -25142,6 +26207,10 @@ msgstr "페이지"
 msgid "View Page"
 msgstr "페이지 보기"
 
+#: wp-includes/class-wp-taxonomy.php:614
+msgid "Search Categories"
+msgstr "카테고리 검색"
+
 #: wp-includes/class-wp-customize-widgets.php:805
 #: wp-includes/class-wp-editor.php:1399 wp-includes/media.php:5190
 #: wp-includes/js/dist/block-editor.js:68593
@@ -25167,10 +26236,6 @@ msgstr "페이지 보기"
 msgid "Apply"
 msgstr "적용"
 
-#: wp-includes/class-wp-taxonomy.php:614
-msgid "Search Categories"
-msgstr "카테고리 검색"
-
 #: wp-includes/abilities.php:178 wp-login.php:1159 wp-signup.php:289
 #: wp-includes/js/dist/script-modules/connectors/index.js:399
 #: wp-admin/includes/class-wp-users-list-table.php:373
@@ -25185,10 +26250,6 @@ msgstr "카테고리 검색"
 #: wp-admin/network/user-new.php:141
 msgid "Username"
 msgstr "사용자명"
-
-#: wp-includes/class-wp-taxonomy.php:625
-msgid "Update Category"
-msgstr "카테고리 업데이트"
 
 #: wp-includes/media.php:5151 wp-includes/script-loader.php:1255
 #: wp-login.php:728 wp-includes/build/routes/font-list/content.js:29102
@@ -25208,6 +26269,10 @@ msgstr "카테고리 업데이트"
 #: wp-admin/includes/class-wp-ms-themes-list-table.php:504
 msgid "Update"
 msgstr "업데이트"
+
+#: wp-includes/class-wp-taxonomy.php:625
+msgid "Update Category"
+msgstr "카테고리 업데이트"
 
 #: wp-includes/media.php:5149
 #: wp-includes/build/routes/font-list/content.js:23682
@@ -25265,6 +26330,20 @@ msgstr "이미지 편집"
 #: wp-includes/class-wp-editor.php:1403 wp-admin/includes/media.php:713
 msgid "Add Media"
 msgstr "미디어 추가"
+
+#: wp-includes/js/dist/block-editor.js:117012
+#: wp-includes/js/dist/block-editor.js:120112
+#: wp-admin/includes/dashboard.php:1416 wp-admin/setup-config.php:288
+msgid "Submit"
+msgstr "제출"
+
+#: wp-includes/class-wp-post-type.php:1005
+msgid "Edit Post"
+msgstr "글 편집"
+
+#: wp-includes/class-wp-taxonomy.php:623
+msgid "Edit Tag"
+msgstr "태그 편집"
 
 #: wp-includes/class-wp-editor.php:1191 wp-includes/class-wp-editor.php:1935
 #: wp-includes/media.php:5150 wp-includes/script-loader.php:1301
@@ -25329,44 +26408,9 @@ msgstr "미디어 추가"
 msgid "Cancel"
 msgstr "취소"
 
-#: wp-includes/js/dist/block-editor.js:117012
-#: wp-includes/js/dist/block-editor.js:120112
-#: wp-admin/includes/dashboard.php:1416 wp-admin/setup-config.php:288
-msgid "Submit"
-msgstr "제출"
-
-#: wp-includes/class-wp-post-type.php:1005
-msgid "Edit Post"
-msgstr "글 편집"
-
-#: wp-includes/class-wp-taxonomy.php:623
-msgid "Edit Tag"
-msgstr "태그 편집"
-
 #: wp-includes/post.php:104
 msgid "Edit Media"
 msgstr "미디어 편집"
-
-#: wp-includes/class-wp-editor.php:1260
-#: wp-includes/js/dist/block-editor.js:104079
-#: wp-includes/js/dist/block-library.js:35079
-#: wp-includes/js/dist/block-library.js:77455
-#: wp-includes/js/dist/core-data.js:21970
-#: wp-includes/js/dist/edit-site.js:42334
-#: wp-includes/js/dist/edit-site.js:80070 wp-includes/js/dist/editor.js:71308
-#: wp-includes/js/dist/editor.js:98767 wp-includes/js/dist/editor.js:100942
-#: wp-includes/js/dist/editor.js:109857 wp-includes/js/dist/patterns.js:1869
-#: wp-includes/js/dist/patterns.js:2275
-#: wp-includes/js/dist/script-modules/connectors/index.js:274
-#: wp-includes/js/dist/script-modules/core-actions/post_type_supports.js:784
-#: wp-includes/js/dist/script-modules/core-actions/post_type_supports.js:1034
-#: wp-includes/js/dist/widgets.js:14759 wp-admin/edit-form-comment.php:105
-#: wp-admin/edit-link-form.php:30 wp-admin/includes/meta-boxes.php:44
-#: wp-admin/includes/meta-boxes.php:427 wp-admin/includes/meta-boxes.php:1107
-#: wp-admin/includes/meta-boxes.php:1564 wp-admin/includes/widgets.php:301
-#: wp-admin/js/widgets.js:134
-msgid "Save"
-msgstr "저장"
 
 #: wp-includes/class-wp-editor.php:1938 wp-includes/script-loader.php:1256
 #: wp-admin/edit-link-form.php:23 wp-admin/edit-link-form.php:90
@@ -25392,6 +26436,27 @@ msgstr "링크 카테고리 편집"
 #: wp-admin/js/post.js:808
 msgid "Publish"
 msgstr "공개"
+
+#: wp-includes/class-wp-editor.php:1260
+#: wp-includes/js/dist/block-editor.js:104079
+#: wp-includes/js/dist/block-library.js:35079
+#: wp-includes/js/dist/block-library.js:77455
+#: wp-includes/js/dist/core-data.js:21970
+#: wp-includes/js/dist/edit-site.js:42334
+#: wp-includes/js/dist/edit-site.js:80070 wp-includes/js/dist/editor.js:71308
+#: wp-includes/js/dist/editor.js:98767 wp-includes/js/dist/editor.js:100942
+#: wp-includes/js/dist/editor.js:109857 wp-includes/js/dist/patterns.js:1869
+#: wp-includes/js/dist/patterns.js:2275
+#: wp-includes/js/dist/script-modules/connectors/index.js:274
+#: wp-includes/js/dist/script-modules/core-actions/post_type_supports.js:784
+#: wp-includes/js/dist/script-modules/core-actions/post_type_supports.js:1034
+#: wp-includes/js/dist/widgets.js:14759 wp-admin/edit-form-comment.php:105
+#: wp-admin/edit-link-form.php:30 wp-admin/includes/meta-boxes.php:44
+#: wp-admin/includes/meta-boxes.php:427 wp-admin/includes/meta-boxes.php:1107
+#: wp-admin/includes/meta-boxes.php:1564 wp-admin/includes/widgets.php:301
+#: wp-admin/js/widgets.js:134
+msgid "Save"
+msgstr "저장"
 
 #. translators: Hidden accessibility text.
 #: wp-includes/blocks/comment-edit-link.php:47
