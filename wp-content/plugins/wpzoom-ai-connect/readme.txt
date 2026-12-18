@@ -4,7 +4,7 @@ Tags: ai, mcp, claude, chatgpt, connector
 Requires at least: 6.9
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.23.0
+Stable tag: 0.24.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -50,7 +50,7 @@ Everything in the list below is code in this plugin, running on your site. Plain
 * Clear the page cache after every change made through the WPZOOM connector (WP Rocket, LiteSpeed Cache, W3 Total Cache, WP Super Cache, SiteGround, Breeze, Kinsta, WP Engine and others), so visitors see it right away.
 * Browse the starter sites of Inspiro Starter Sites (you import the one you pick in WordPress admin), then adapt the imported pages to your business; build new draft pages with AI-written copy.
 * Create portfolio items, forms and recipe cards with the WPZOOM plugins you use, and find, read and edit existing recipe cards (details, ingredients, steps, find-and-replace).
-* Read and set the Yoast SEO or Rank Math title, description, focus keyword and noindex flag of a post or page, plus Yoast SEO Premium's synonyms and related keyphrases, and read the SEO and readability scores.
+* Read and set the Yoast SEO, Rank Math or SEOPress title, description, focus keyword and noindex flag of a post or page, plus Yoast SEO Premium's synonyms and related keyphrases, and read the SEO and readability scores.
 * Check a page for common accessibility problems (missing alt text, empty links, skipped headings, unlabelled fields, missing page language, untitled embeds, low contrast in the theme's colors) and fix them with the tools above.
 * Change the site title and tagline. The other Settings stay read-only for the connection.
 * Check the license and run theme-aware diagnostics, including outdated themes and plugins and an old PHP version.
@@ -73,7 +73,7 @@ Step-by-step guides and answers are in the [documentation](https://www.wpzoom.co
 
 **Free, with a paid plan for heavy use**
 
-The plugin is free, and no ability is held back for a paid plan: the plans differ only in how many tool calls a day they include. The WPZOOM connector, the service that links your AI app to your site, includes 200 tool calls a day for free. Each time your AI reads or changes something on your site is one call, and the count starts again at midnight UTC. A WPZOOM theme license raises that to 500 a day. AI Connect Plus ($9 a month or $79 a year, plus tax where it applies), the All Access Pass and the All Themes Package give 2,000 a day. Today's usage and the plans are on your [WPZOOM AI account](https://mcp.wpzoom.com/plan). There are no credits and no fee per change, and you keep using your own Claude, ChatGPT or other AI plan.
+The plugin is free, and no ability is held back for a paid plan: the plans differ only in how many tool calls a day they include. The WPZOOM connector, the service that links your AI app to your site, includes 200 tool calls a day for free. Each time your AI reads or changes something on your site is one call, and the count starts again at midnight UTC. A WPZOOM theme license, the All Access Pass or the All Themes Package raises that to 500 a day. AI Connect Plus ($9 a month or $79 a year, plus tax where it applies) gives 2,000 a day. Today's usage and the plans are on your [WPZOOM AI account](https://mcp.wpzoom.com/plan). There are no credits and no fee per change, and you keep using your own Claude, ChatGPT or other AI plan.
 
 **Themes and plugins**
 
@@ -103,7 +103,7 @@ Theme settings work with WPZOOM themes built on the WPZOOM framework (Inspiro Pr
 
 = Is AI Connect free? =
 
-Yes. The plugin is free, and the free plan of the WPZOOM connector holds back no ability and includes 200 tool calls a day, which covers ordinary editing. A tool call is one read or one change your AI makes on your site; the count starts again at midnight UTC. If you work on a site all day, a WPZOOM theme license gives 500 calls a day, and AI Connect Plus ($9 a month or $79 a year), the All Access Pass and the All Themes Package give 2,000. You see today's usage and can upgrade on your [WPZOOM AI account](https://mcp.wpzoom.com/plan). When the day's calls are used up, your AI tells you and your site stays as it is; work continues the next day or after you upgrade. The daily number belongs to the WPZOOM connector: if you reach the abilities through another MCP plugin on your site, that plugin's own terms apply.
+Yes. The plugin is free, and the free plan of the WPZOOM connector holds back no ability and includes 200 tool calls a day, which covers ordinary editing. A tool call is one read or one change your AI makes on your site; the count starts again at midnight UTC. If you work on a site all day, a WPZOOM theme license, the All Access Pass or the All Themes Package gives 500 calls a day, and AI Connect Plus ($9 a month or $79 a year) gives 2,000. You see today's usage and can upgrade on your [WPZOOM AI account](https://mcp.wpzoom.com/plan). When the day's calls are used up, your AI tells you and your site stays as it is; work continues the next day or after you upgrade. The daily number belongs to the WPZOOM connector: if you reach the abilities through another MCP plugin on your site, that plugin's own terms apply.
 
 = Does the AI get full access to my site? =
 
@@ -158,6 +158,10 @@ This plugin works with two WPZOOM services. Nothing is sent to either until you 
 8. Settings: choose which content your AI may read or edit.
 
 == Changelog ==
+
+= 0.24.0 =
+* New: SEOPress support for SEO titles, descriptions, keywords and noindex
+* Fixed: clearing a Rank Math focus keyword and its extra keywords together left one behind
 
 = 0.23.0 =
 * New: WooCommerce section for what your AI may do with products and orders (AI Connect → Settings)

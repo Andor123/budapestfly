@@ -25,6 +25,38 @@ class WPZOOM_Forms_REST {
 
 	public function register() {
 		add_action( 'rest_api_init', array( $this, 'register_routes' ) );
+		add_filter( 'rest_prepare_wpzf-form', array( $this, 'hide_form_meta' ), 10, 2 );
+	}
+
+	/**
+	 * Keep form meta out of the core posts route (/wp/v2/wpzf-form) for anyone
+	 * who cannot edit the form.
+	 *
+	 * The meta holds the notification settings (recipient email, subject,
+	 * messages) and the form schema. It is registered with show_in_rest, and
+	 * core returns registered meta to everyone who can read the post, which for
+	 * a published form includes logged out visitors. The meta auth_callback
+	 * only guards writes. This applies the same rule as check_read_form().
+	 *
+	 * @param WP_REST_Response $response The response for one form.
+	 * @param WP_Post          $post     The form.
+	 * @return WP_REST_Response
+	 */
+	public function hide_form_meta( $response, $post ) {
+		if ( ! ( $response instanceof WP_REST_Response ) || ! ( $post instanceof WP_Post ) ) {
+			return $response;
+		}
+		if ( current_user_can( 'edit_post', $post->ID ) ) {
+			return $response;
+		}
+
+		$data = $response->get_data();
+		if ( is_array( $data ) && array_key_exists( 'meta', $data ) ) {
+			unset( $data['meta'] );
+			$response->set_data( $data );
+		}
+
+		return $response;
 	}
 
 	public function register_routes() {
