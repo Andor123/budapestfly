@@ -2,7 +2,7 @@
 # This file is distributed under the same license as the Plugins - Elementor Agent Ready Website Builder - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-12-17 16:23:39+0000\n"
+"PO-Revision-Date: 2026-12-19 10:54:05+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -200,6 +200,577 @@ msgstr "- 言及やユーザーからの「不要」という回答は、その�
 msgid "- No silent workarounds. Never imitate one of these with Free widgets, such as an accordion posing as a popup, before its tool has answered."
 msgstr "- 黙って回避策をとらないでください。ツールが応答する前に、無料版のウィジェットでこれらの機能を模倣しないでください (例: アコーディオンをポップアップに見せかける)。"
 
+#: modules/mcp/utils/pro-features-server-instructions.php:34
+msgid "When using Elementor tools: Elementor Pro is not active on this site. Users usually don't know which features need Pro, so tell them once per feature."
+msgstr "Elementor ツールを使用する場合: このサイトでは Elementor Pro が有効になっていません。ユーザーは通常、どの機能に Pro が必要かを知らないため、機能ごとに1回伝えてください。"
+
+#: modules/mcp/utils/pro-features-discovery.php:28
+msgid "Upgrade to Pro"
+msgstr "Pro にアップグレード"
+
+#: modules/mcp/utils/pro-features-server-instructions.php:35
+msgid "- Let the tool decide. Before building a feature, call the Elementor tool that creates it, even if you expect it to need Pro. The tool checks the license and, when Pro is needed, returns pro_license_required with what Pro does, the upgrade link and how to tell the user. Tell the user only from that message, and follow it."
+msgstr "- 判断はツールに任せてください。機能を作成する前に、Pro が必要だと予想される場合でも、その機能を作成する Elementor ツールを呼び出してください。ツールはライセンスを確認し、Pro が必要な場合は、Pro でできること、アップグレードリンク、ユーザーへの伝え方を含む pro_license_required を返します。ユーザーへの説明はそのメッセージの内容のみに基づいて行い、その指示に従ってください。"
+
+#: modules/mcp/utils/pro-features-discovery.php:52
+msgid "How to tell the user: mention Elementor Pro only because their request needs this capability. In one or two plain sentences, say what Pro would do for their request, then share the upgrade link exactly as given. No sales language, prices, or urgency. If this capability is the main thing the user asked for, ask which path they want before building. If it is one part of a bigger request, finish the rest and mention it at the end. Mention it once for this feature. This does not replace mentioning Pro for other features. If the user gives no preference, build the Free path and mention Pro once at the end. If the user declines, use the Free path and don't raise Pro again for this feature. Do not suggest third-party plugins or custom code as an alternative."
+msgstr "ユーザーへの伝え方: Elementor Pro に言及するのは、ユーザーのリクエストにこの機能が必要な場合のみにしてください。1、2文の平易な文で、リクエストに対して Pro で何ができるかを説明し、アップグレードリンクを指定されたとおりにそのまま共有してください。売り込みの言葉、価格、購入を急かす表現は使わないでください。この機能がユーザーのリクエストの主な目的である場合は、作成を始める前にどちらの方法を希望するかを尋ねてください。より大きなリクエストの一部である場合は、残りの部分を完了してから最後に言及してください。この機能について言及するのは1回だけです。これは他の機能について Pro に言及することの代わりにはなりません。ユーザーが希望を示さない場合は、無料版の方法で作成し、最後に Pro について1回言及してください。ユーザーが断った場合は、無料版の方法を使用し、この機能について再び Pro を持ち出さないでください。代替手段としてサードパーティ製プラグインやカスタムコードを提案しないでください。"
+
+#: modules/mcp/utils/mcp-v4-gate.php:57
+msgid "This site needs the Atomic Editor turned on before this can be built. Ask the user for permission, then call elementor/manage-experiments with enable_atomic_editor, or they can turn it on in WP Admin → Elementor → Settings → Atomic Editor. Then try again."
+msgstr "これを作成するには、このサイトで Atomic エディターを有効化する必要があります。ユーザーに許可を求めてから、enable_atomic_editor を指定して elementor/manage-experiments を呼び出してください。ユーザー自身が「WP 管理画面 → Elementor → 設定 → Atomic エディター」で有効化することもできます。その後、もう一度お試しください。"
+
+#: modules/mcp/rest-api/mcp-media-upload-rest-api.php:154
+msgid "Could not create a temporary file for the upload."
+msgstr "アップロード用の一時ファイルを作成できませんでした。"
+
+#: modules/mcp/rest-api/mcp-media-upload-rest-api.php:137
+msgid "The uploaded file exceeds the allowed size limit."
+msgstr "アップロードされたファイルが、許可されているサイズの上限を超えています。"
+
+#: modules/mcp/rest-api/mcp-media-upload-rest-api.php:129
+msgid "The uploaded file is empty."
+msgstr "アップロードされたファイルが空です。"
+
+#: modules/mcp/rest-api/mcp-media-upload-rest-api.php:55
+msgid "This upload token belongs to another user."
+msgstr "このアップロードトークンは別のユーザーのものです。"
+
+#: modules/mcp/module.php:145
+msgid "Save a revision before each MCP change so it can be undone."
+msgstr "MCP による変更を元に戻せるよう、変更のたびに事前にリビジョンを保存します。"
+
+#: modules/mcp/module.php:144
+msgid "MCP undo through revisions"
+msgstr "リビジョンによる MCP の取り消し"
+
+#: modules/mcp/media/remote-image-fetcher.php:395
+msgid "The source URL is not valid."
+msgstr "ソース URL が無効です。"
+
+#: modules/mcp/media/remote-image-fetcher.php:387
+msgid "The source URL returned an invalid redirect."
+msgstr "ソース URL から無効なリダイレクトが返されました。"
+
+#: modules/mcp/media/remote-image-fetcher.php:379
+msgid "Could not download the image from the source URL."
+msgstr "ソース URL から画像をダウンロードできませんでした。"
+
+#: modules/mcp/media/remote-image-fetcher.php:332
+msgid "Could not write the downloaded image to disk."
+msgstr "ダウンロードした画像をディスクに書き込めませんでした。"
+
+#: modules/mcp/media/remote-image-fetcher.php:316
+msgid "The downloaded image is empty."
+msgstr "ダウンロードした画像が空です。"
+
+#: modules/mcp/media/remote-image-fetcher.php:308
+msgid "The downloaded image exceeds the allowed size limit."
+msgstr "ダウンロードした画像が、許可されているサイズの上限を超えています。"
+
+#: modules/mcp/media/remote-image-fetcher.php:290
+msgid "The source server returned an encoded response, which is not supported."
+msgstr "ソースサーバーがエンコードされたレスポンスを返しました。これはサポートされていません。"
+
+#: modules/mcp/media/remote-image-fetcher.php:279
+msgid "Remote image fetch could not connect to the checked host address."
+msgstr "リモート画像の取得で、確認済みのホストアドレスに接続できませんでした。"
+
+#: modules/mcp/media/remote-image-fetcher.php:229
+msgid "Remote image fetch is not available on this server."
+msgstr "このサーバーではリモート画像の取得を利用できません。"
+
+#: modules/mcp/media/remote-image-fetcher.php:191
+msgid "The source host cannot be used."
+msgstr "このソースホストは使用できません。"
+
+#: modules/mcp/media/remote-image-fetcher.php:130
+msgid "Only the default HTTPS port is allowed."
+msgstr "デフォルトの HTTPS ポートのみ許可されています。"
+
+#: modules/mcp/media/remote-image-fetcher.php:122
+msgid "Only HTTPS source URLs are allowed."
+msgstr "HTTPS のソース URL のみ許可されています。"
+
+#: modules/mcp/media/remote-image-fetcher.php:104
+msgid "The source URL redirected too many times."
+msgstr "ソース URL のリダイレクト回数が多すぎます。"
+
+#: modules/mcp/media/media-upload-token-store.php:64
+msgid "The upload token has expired."
+msgstr "アップロードトークンの有効期限が切れています。"
+
+#: modules/mcp/media/media-upload-token-store.php:54
+#: modules/mcp/media/media-upload-token-store.php:73
+msgid "The upload token is invalid or has expired."
+msgstr "アップロードトークンが無効か、有効期限が切れています。"
+
+#: modules/mcp/media/media-mime-validator.php:51
+#: modules/mcp/media/media-mime-validator.php:69
+msgid "The file type could not be determined or is not allowed."
+msgstr "ファイル形式を判別できないか、許可されていない形式です。"
+
+#: modules/mcp/media/media-attachment-service.php:138
+msgid "You do not have permission to edit this attachment."
+msgstr "この添付ファイルを編集する権限がありません。"
+
+#: modules/mcp/media/media-attachment-service.php:130
+msgid "The attachment was not found."
+msgstr "添付ファイルが見つかりませんでした。"
+
+#: modules/mcp/media/media-attachment-service.php:121
+#: modules/mcp/rest-api/mcp-media-upload-rest-api.php:86
+msgid "You do not have permission to upload files."
+msgstr "ファイルをアップロードする権限がありません。"
+
+#: modules/mcp/abilities/utils/woocommerce-pro-features-discovery.php:70
+msgid "Free path: none. Say plainly that store pages keep WooCommerce's default look, and that the agent can't change them on this site. Don't try another way into WooCommerce pages or settings. Build the rest of the request normally."
+msgstr "無料版での代替: なし。ストアページは WooCommerce のデフォルトの外観のままであり、このサイトではエージェントが変更できないことを率直に伝えてください。別の方法で WooCommerce のページや設定にアクセスしようとしないでください。リクエストの残りの部分は通常どおり作成してください。"
+
+#: modules/mcp/abilities/utils/woocommerce-pro-features-discovery.php:69
+msgid "Elementor's MCP can't design WooCommerce pages on this site without Elementor Pro (Advanced plan or higher), so nothing was changed. What Pro gives the user: their agent can design the whole store in the site's style. That means one product page design used by every product, plus shop, cart, checkout and account pages that match the rest of the site."
+msgstr "Elementor Pro (Advanced プラン以上) がないと、このサイトでは Elementor の MCP で WooCommerce ページをデザインできないため、何も変更していません。Pro でユーザーが得られるもの: エージェントがストア全体をサイトのスタイルに合わせてデザインできます。つまり、すべての商品で使用される1つの商品ページデザインに加え、サイトの他の部分と調和したショップ、カート、チェックアウト、アカウントの各ページを作成できます。"
+
+#: modules/mcp/media/media-mime-validator.php:61
+msgid "SVG uploads require unfiltered file uploads to be enabled in Elementor, and are limited to site administrators."
+msgstr "SVG をアップロードするには、Elementor で「フィルタリングされていないファイルのアップロード」を有効化する必要があります。また、利用できるのはサイト管理者のみです。"
+
+#: modules/mcp/abilities/utils/woocommerce-pro-features-discovery.php:39
+msgid "Free path: the user can assign the store pages themselves in WooCommerce → Settings → Advanced → Page setup. Say plainly that the agent can't do it on this site."
+msgstr "無料版での代替: ユーザー自身が「WooCommerce → 設定 → 高度な設定 → ページ設定」でストアページを割り当てられます。このサイトではエージェントがこれを実行できないことを率直に伝えてください。"
+
+#: modules/mcp/abilities/utils/woocommerce-pro-features-discovery.php:38
+msgid "Assigning WooCommerce store pages through Elementor's MCP needs Elementor Pro (Advanced plan or higher), so nothing was changed. What Pro gives the user: their agent can read and assign the cart, checkout, my account, shop and thank-you pages, and flag any that aren't built with Elementor."
+msgstr "Elementor の MCP で WooCommerce のストアページを割り当てるには Elementor Pro (Advanced プラン以上) が必要なため、何も変更していません。Pro でユーザーが得られるもの: エージェントがカート、チェックアウト、マイアカウント、ショップ、サンクスページを読み取って割り当て、Elementor で作成されていないページを指摘できます。"
+
+#: modules/mcp/abilities/utils/variables-pro-features-discovery.php:27
+msgid "Size variables need Elementor Pro, so this operation wasn't applied. The upgrade link and what to tell the user are in the first size variable error of this response."
+msgstr "サイズ変数には Elementor Pro が必要なため、この操作は適用しませんでした。アップグレードリンクとユーザーに伝える内容は、このレスポンスで最初のサイズ変数エラーに記載されています。"
+
+#: modules/mcp/abilities/utils/variables-pro-features-discovery.php:21
+msgid "Free path: create the color and font variables now and set sizes directly in global classes. Tell the user sizes will need updating class by class."
+msgstr "無料版での代替: 色とフォントの変数を今すぐ作成し、サイズはグローバルクラスで直接設定してください。サイズはクラスごとに更新する必要があることをユーザーに伝えてください。"
+
+#: modules/mcp/abilities/utils/variables-pro-features-discovery.php:20
+msgid "Size variables need Elementor Pro, so this operation wasn't applied. What Pro gives the user: one spacing and type scale for the whole site, where changing a size once updates every element that uses it."
+msgstr "サイズ変数には Elementor Pro が必要なため、この操作は適用しませんでした。Pro でユーザーが得られるもの: サイト全体で共通の余白と文字サイズのスケールです。サイズを1回変更するだけで、それを使用しているすべてのエレメントが更新されます。"
+
+#: modules/mcp/abilities/utils/revision-restorer.php:37
+msgid "Only MCP undo points can be restored. Pass an undo_revision_id returned by a previous MCP call."
+msgstr "復元できるのは MCP の取り消しポイントのみです。以前の MCP 呼び出しで返された undo_revision_id を渡してください。"
+
+#: modules/mcp/abilities/utils/revision-restorer.php:33
+msgid "This revision does not belong to the given post_id."
+msgstr "このリビジョンは指定された post_id に属していません。"
+
+#: modules/mcp/abilities/utils/revision-restorer.php:29
+msgid "Revision not found."
+msgstr "リビジョンが見つかりません。"
+
+#. translators: 1: Row track count, 2: Child count, 3: Rows the children fill
+#: modules/mcp/abilities/utils/grid-empty-rows-warnings.php:50
+msgid "This e-grid has %1$d row tracks but its %2$d children fill only %3$d, so the extra rows render as an empty band. Set grid-template-rows: repeat(%3$d, 1fr) or auto."
+msgstr "この e-grid には%1$d行のトラックがありますが、%2$d個の子要素は%3$d行しか埋めていないため、余分な行が空の帯として表示されます。grid-template-rows: repeat(%3$d, 1fr) または auto を設定してください。"
+
+#: modules/mcp/abilities/utils/generic-widget-pro-features-discovery.php:26
+msgid "Free path: build the closest result with native Free widgets if one fits the request; otherwise say plainly that Free can't do this."
+msgstr "無料版での代替: リクエストに合うものがあれば、無料版の標準ウィジェットで最も近い結果を作成してください。ない場合は、無料版ではこれができないことを率直に伝えてください。"
+
+#. translators: %s: widget type.
+#: modules/mcp/abilities/utils/generic-widget-pro-features-discovery.php:23
+msgid "The %1$s widget needs Elementor Pro, which isn't installed, so it was not added. What Pro gives the user: the %1$s widget ready to use, styled like the rest of the site."
+msgstr "%1$s ウィジェットには Elementor Pro が必要ですが、インストールされていないため追加しませんでした。Pro でユーザーが得られるもの: サイトの他の部分と同じスタイルで、すぐに使える %1$s ウィジェットです。"
+
+#: modules/mcp/abilities/utils/forms-pro-features-discovery.php:38
+msgid "Free path: none for stored messages. Say plainly that Free has no Elementor forms, so nothing is collected. Offer a button or text with their contact email (mailto link) so visitors can still reach them."
+msgstr "無料版での代替: メッセージの保存についてはなし。無料版には Elementor のフォームがないため、何も収集されないことを率直に伝えてください。訪問者が連絡を取れるよう、連絡先メールアドレス (mailto リンク) を記載したボタンまたはテキストを提案してください。"
+
+#: modules/mcp/abilities/utils/forms-pro-features-discovery.php:37
+msgid "Form submissions need Elementor Pro, which isn't installed, so nothing was changed. What Pro gives the user: forms that save every message in WP admin, where their agent can list, search, read, mark and trash them. Each one is also emailed to them."
+msgstr "フォームの送信データには Elementor Pro が必要ですが、インストールされていないため何も変更していません。Pro でユーザーが得られるもの: すべてのメッセージを WP 管理画面に保存するフォームです。エージェントはそこでメッセージの一覧表示、検索、閲覧、マーク付け、ゴミ箱への移動ができます。各メッセージはユーザーにメールでも送信されます。"
+
+#: modules/mcp/abilities/utils/forms-pro-features-discovery.php:29
+msgid "Free path: in the form's place, add a button or text with the user's contact email (mailto link) so visitors can still reach them."
+msgstr "無料版での代替: 訪問者が連絡を取れるよう、フォームの代わりにユーザーの連絡先メールアドレス (mailto リンク) を記載したボタンまたはテキストを追加してください。"
+
+#. translators: 1: Success message, 2: Elementor editor URL the LLM must share
+#. with the user.
+#: modules/mcp/abilities/utils/document-mutation-links.php:100
+msgid "%1$s You MUST show the user this link to review the change in the Elementor editor: %2$s"
+msgstr "%1$s Elementor エディターで変更を確認できるよう、必ずこのリンクをユーザーに提示してください: %2$s"
+
+#. translators: 1: Post ID, 2: Revision ID.
+#: modules/mcp/abilities/utils/document-mutation-links.php:57
+msgid "To undo this change, call elementor/manage-revisions with action=restore, post_id %1$d and revision_id %2$d."
+msgstr "この変更を元に戻すには、action=restore、post_id %1$d、revision_id %2$d を指定して elementor/manage-revisions を呼び出してください。"
+
+#: modules/mcp/abilities/utils/document-mutation-links.php:52
+msgid "Undo is unavailable for this change because revisions are disabled for this post."
+msgstr "この投稿ではリビジョンが無効になっているため、この変更は元に戻せません。"
+
+#: modules/mcp/abilities/utils/forms-pro-features-discovery.php:28
+msgid "Forms need Elementor Pro, which isn't installed, so the form was not added. What Pro gives the user: a working form built right on the page, with no code or extra plugin. Each submission is emailed to them. After submit, the visitor can land on a thank-you page or see a confirmation popup or all of the above combined. Lead with the part that matches the request, like email for a contact form."
+msgstr "フォームには Elementor Pro が必要ですが、インストールされていないためフォームを追加しませんでした。Pro でユーザーが得られるもの: コードや追加プラグインなしで、ページ上に直接作成できる実用的なフォームです。各送信内容はユーザーにメールで届きます。送信後、訪問者をサンクスページに移動させたり、確認用のポップアップを表示したり、これらを組み合わせたりできます。お問い合わせフォームならメールのように、リクエストに合う部分から説明してください。"
+
+#: modules/mcp/abilities/utils/components-pro-features-discovery.php:33
+msgid "Free path: build the block with native widgets and a global class so the styling stays consistent. Tell the user each copy will be edited separately."
+msgstr "無料版での代替: スタイルの一貫性を保てるよう、標準ウィジェットとグローバルクラスでブロックを作成してください。各コピーは個別に編集する必要があることをユーザーに伝えてください。"
+
+#: modules/mcp/abilities/upload-media-ability.php:294
+msgid "A valid HTTPS source URL is required."
+msgstr "有効な HTTPS のソース URL が必要です。"
+
+#: modules/mcp/abilities/upload-media-ability.php:251
+#: modules/mcp/media/remote-image-fetcher.php:371
+msgid "Downloading the image took too long."
+msgstr "画像のダウンロードに時間がかかりすぎました。"
+
+#: modules/mcp/abilities/utils/components-pro-features-discovery.php:32
+msgid "Creating components needs Elementor Pro, so nothing was changed. What Pro gives the user: this block becomes a reusable component. They can place it on any page, change its content per instance, and update the design once for all copies."
+msgstr "コンポーネントの作成には Elementor Pro が必要なため、何も変更していません。Pro でユーザーが得られるもの: このブロックを再利用可能なコンポーネントにできます。どのページにも配置でき、インスタンスごとにコンテンツを変更でき、デザインを1回更新するだけですべてのコピーに反映されます。"
+
+#: modules/mcp/abilities/upload-media-ability.php:215
+msgid "Every entry in images must have a non-empty source_url."
+msgstr "images のすべてのエントリーに、空でない source_url が必要です。"
+
+#. translators: %d: maximum number of images per request.
+#: modules/mcp/abilities/upload-media-ability.php:204
+msgid "images must be a list with at least 1 and at most %d entries."
+msgstr "images は1件以上%d件以下のエントリーを含むリストである必要があります。"
+
+#: modules/mcp/abilities/upload-media-ability.php:191
+msgid "Set title and alt on each entry in images instead of at the top level."
+msgstr "title と alt は、最上位ではなく images の各エントリーに設定してください。"
+
+#: modules/mcp/abilities/upload-media-ability.php:139
+msgid "Provide either source_url or images, not both."
+msgstr "source_url と images のどちらか一方を指定してください。両方は指定できません。"
+
+#: modules/mcp/abilities/upload-media-ability.php:22
+msgid "Upload Media by URL"
+msgstr "URL からメディアをアップロード"
+
+#: modules/mcp/abilities/update-settings-ability.php:336
+msgid "Settings saved to a draft copy. The live page is unchanged until you call elementor/publish-document."
+msgstr "設定を下書きコピーに保存しました。elementor/publish-document を呼び出すまで、公開中のページは変更されません。"
+
+#: modules/mcp/abilities/update-settings-ability.php:333
+msgid "Settings saved to a draft copy of the component. Pages using it are unchanged until you call elementor/manage-component with action=publish."
+msgstr "設定をコンポーネントの下書きコピーに保存しました。action=publish を指定して elementor/manage-component を呼び出すまで、このコンポーネントを使用しているページは変更されません。"
+
+#. translators: %s: Error message returned by WordPress.
+#: modules/mcp/abilities/update-settings-ability.php:301
+msgid "The settings were staged, but post_excerpt could not be saved to the draft copy: %s"
+msgstr "設定は反映待ちとして保存しましたが、post_excerpt を下書きコピーに保存できませんでした: %s"
+
+#: modules/mcp/abilities/update-settings-ability.php:182
+msgid "post_featured_image.id must be the ID of an image in the media library. Pass an empty id to remove the featured image."
+msgstr "post_featured_image.id はメディアライブラリ内の画像の ID である必要があります。アイキャッチ画像を削除するには、空の id を渡してください。"
+
+#: modules/mcp/abilities/update-settings-ability.php:174
+msgid "You do not have permission to modify the featured image."
+msgstr "アイキャッチ画像を変更する権限がありません。"
+
+#. translators: %s: Comma-separated setting keys.
+#: modules/mcp/abilities/update-settings-ability.php:162
+msgid "%s cannot be changed on a published document, because MCP changes there are staged in a draft copy. Remove these keys and retry. Publish staged changes with elementor/publish-document; change the post status, order or comments in WordPress."
+msgstr "公開済みのドキュメントでは MCP による変更が下書きコピーに反映待ちとして保存されるため、%s は変更できません。これらのキーを削除して再試行してください。反映待ちの変更は elementor/publish-document で公開し、投稿のステータス、順序、コメントは WordPress で変更してください。"
+
+#. translators: %d: maximum number of files per request.
+#: modules/mcp/abilities/request-media-upload-ability.php:144
+msgid "The count must be a whole number between 1 and %d."
+msgstr "数は1から%dまでの整数である必要があります。"
+
+#: modules/mcp/abilities/request-media-upload-ability.php:107
+#: modules/mcp/abilities/upload-media-ability.php:128
+msgid "Explicit user consent is required before uploading media."
+msgstr "メディアをアップロードする前に、ユーザーの明示的な同意が必要です。"
+
+#: modules/mcp/abilities/request-media-upload-ability.php:97
+#: modules/mcp/abilities/upload-media-ability.php:118
+msgid "Only administrators can upload media."
+msgstr "メディアをアップロードできるのは管理者のみです。"
+
+#: modules/mcp/abilities/request-media-upload-ability.php:22
+msgid "Request One-Time Media Upload"
+msgstr "1回限りのメディアアップロードのリクエスト"
+
+#: modules/mcp/abilities/update-settings-ability.php:52
+msgid "Updates Elementor document-level settings for a post (for example page layout, title visibility, or custom page settings). Pass only the keys you want to change. Ask the user for the URL or post ID. Use get-page-structure when you also need the element tree. On published documents the change is staged in a draft copy like other MCP edits (staged=true): the live page is unchanged until you call elementor/publish-document, and post_status, menu_order and comment_status cannot be changed there. Requires permission to edit the target post."
+msgstr "投稿の Elementor ドキュメントレベルの設定 (ページレイアウト、タイトルの表示、カスタムページ設定など) を更新します。変更したいキーのみを渡してください。URL または投稿 ID はユーザーに尋ねてください。エレメントツリーも必要な場合は get-page-structure を使用してください。公開済みのドキュメントでは、他の MCP による編集と同様に変更が下書きコピーに反映待ちとして保存されます (staged=true)。elementor/publish-document を呼び出すまで公開中のページは変更されず、post_status、menu_order、comment_status はそこでは変更できません。対象の投稿を編集する権限が必要です。"
+
+#: modules/mcp/abilities/manage-woocommerce-settings-pro-features-discovery-ability.php:25
+msgid "Manage WooCommerce Settings"
+msgstr "WooCommerce 設定の管理"
+
+#: modules/mcp/abilities/manage-site-parts-pro-features-discovery-ability.php:21
+msgid "Manage Elementor Site Parts"
+msgstr "Elementor サイトパーツの管理"
+
+#: modules/mcp/abilities/manage-revisions-ability.php:181
+msgid "Revision restored to a draft copy. The live page is unchanged until you call elementor/publish-document."
+msgstr "リビジョンを下書きコピーに復元しました。elementor/publish-document を呼び出すまで、公開中のページは変更されません。"
+
+#: modules/mcp/abilities/manage-revisions-ability.php:178
+msgid "Revision restored to a draft copy of the component. Pages using it are unchanged until you call elementor/manage-component with action=publish."
+msgstr "リビジョンをコンポーネントの下書きコピーに復元しました。action=publish を指定して elementor/manage-component を呼び出すまで、このコンポーネントを使用しているページは変更されません。"
+
+#: modules/mcp/abilities/manage-revisions-ability.php:174
+msgid "Revision restored."
+msgstr "リビジョンを復元しました。"
+
+#: modules/mcp/abilities/manage-revisions-ability.php:144
+msgid "The document already matches this undo point, so nothing was changed."
+msgstr "ドキュメントはすでにこの取り消しポイントと一致しているため、何も変更していません。"
+
+#: modules/mcp/abilities/manage-revisions-ability.php:116
+msgid "restore requires post_id and revision_id."
+msgstr "restore には post_id と revision_id が必要です。"
+
+#. translators: %s: Comma-separated list of supported actions.
+#: modules/mcp/abilities/manage-revisions-ability.php:105
+msgid "action must be one of: %s."
+msgstr "action は次のいずれかである必要があります: %s。"
+
+#: modules/mcp/abilities/manage-revisions-ability.php:40
+msgid "Undoes MCP changes to an Elementor document (page, post, template, component). Every MCP write tool returns an undo_revision_id holding the document state from before that change; action=restore with that revision_id brings back that state: the element tree, page settings and component overridable props. A restore replaces the whole document with that state, so every change made after it (including unrelated settings) is discarded; to undo several changes, restore the undo_revision_id of the earliest one. On published documents the restore is staged in a draft copy like other MCP edits: pages stay unchanged until you call elementor/publish-document, and components until you call elementor/manage-component with action=publish. The response returns a new undo_revision_id; restore it to redo the change you just undid. When the document already matches the undo point, nothing is changed (changed=false). Only undo_revision_id values returned by MCP calls can be restored, and WordPress revision limits can remove old ones (the restore then returns \"Revision not found\")."
+msgstr "Elementor ドキュメント (ページ、投稿、テンプレート、コンポーネント) に対する MCP による変更を元に戻します。MCP の書き込みツールはすべて、その変更前のドキュメントの状態を保持する undo_revision_id を返します。その revision_id を指定して action=restore を実行すると、エレメントツリー、ページ設定、コンポーネントの上書き可能なプロパティがその状態に戻ります。復元するとドキュメント全体がその状態に置き換わるため、それ以降に行われたすべての変更 (無関係な設定を含む) は破棄されます。複数の変更を元に戻すには、最も古い変更の undo_revision_id を復元してください。公開済みのドキュメントでは、他の MCP による編集と同様に復元内容が下書きコピーに反映待ちとして保存されます。ページは elementor/publish-document を呼び出すまで、コンポーネントは action=publish を指定して elementor/manage-component を呼び出すまで変更されません。レスポンスでは新しい undo_revision_id が返されます。これを復元すると、元に戻した変更をやり直せます。ドキュメントがすでに取り消しポイントと一致している場合は、何も変更されません (changed=false)。復元できるのは MCP 呼び出しで返された undo_revision_id の値のみです。また、WordPress のリビジョン数の上限により古いものが削除される場合があります (その場合、復元すると「リビジョンが見つかりません」が返されます)。"
+
+#: modules/mcp/abilities/manage-revisions-ability.php:39
+msgid "Manage Elementor Revisions"
+msgstr "Elementor リビジョンの管理"
+
+#: modules/mcp/abilities/manage-form-submissions-pro-features-discovery-ability.php:21
+msgid "Manage Form Submissions"
+msgstr "フォーム送信データの管理"
+
+#: modules/mcp/abilities/manage-experiments-ability.php:141
+msgid "The Atomic Editor is now on. Refresh your tool list to use the V4 tools. Editor tabs the user already has open must be reloaded."
+msgstr "Atomic エディターを有効にしました。V4 ツールを使用するには、ツール一覧を更新してください。ユーザーがすでに開いているエディターのタブは再読み込みする必要があります。"
+
+#: modules/mcp/abilities/manage-experiments-ability.php:140
+msgid "The Atomic Editor was already on. Nothing else to do."
+msgstr "Atomic エディターはすでに有効です。これ以上の操作は不要です。"
+
+#: modules/mcp/abilities/manage-experiments-ability.php:115
+msgid "This experiment can not be changed from here."
+msgstr "この実験機能はここからは変更できません。"
+
+#: modules/mcp/abilities/manage-experiments-ability.php:111
+msgid "Experiment not found. Use list-experiments to see the available names."
+msgstr "実験機能が見つかりません。list-experiments を使用して、利用可能な名前を確認してください。"
+
+#: modules/mcp/abilities/manage-experiments-ability.php:105
+msgid "The name of the experiment is required."
+msgstr "実験機能の名前が必要です。"
+
+#: modules/mcp/abilities/manage-experiments-ability.php:34
+msgid "Manage Elementor Experiments"
+msgstr "Elementor 実験機能の管理"
+
+#: modules/mcp/abilities/manage-elements-ability.php:557
+msgid "update requires at least one of settings, editor_settings, style, classes, or interactions."
+msgstr "update には settings、editor_settings、style、classes、interactions のうち少なくとも1つが必要です。"
+
+#: modules/mcp/abilities/manage-elements-ability.php:62
+msgid "Bulk surgical edits on existing V4 (atomic) elements in a document (up to 50 operations applied to a single document tree, saved once). V4 elements and the V3 widgets elementor/list-widget-schemas lists can be operation targets. V3 widgets whose elementor/get-widget-schemas response has `style_targets`: settings follow that schema; style is written per target, where bare declarations style `default_style_target`, other targets use alias blocks such as `dropdown { }` or `pointer:hover { }` with only the states that target lists, and any other selector is dropped; a value the widget cannot store for a target is written to the widget's custom CSS when Elementor Pro is active, otherwise it is skipped with a warning. Other V3 targets return elementor_v3_not_supported per-op and must be edited directly in the Elementor editor. new_parent_id on action=move may reference either V3 or V4 containers. An update whose only change is editor_settings (for example renaming a layer) is also accepted on any V3 element. Each operation: action=update merges partial plain settings, editor-only fields via editor_settings (layer name, decorative), plain-CSS string style (with pseudo-state and breakpoint support; breakpoints use @media (--mobile) syntax — NOT pixel queries), global class labels, and native-shape interactions; action=delete removes the element; action=move re-parents it under new_parent_id at optional index; action=duplicate clones the element (with fresh ids and its own local styles) right after the source; element_id in the result is the source, new_element_id is the copy, so use new_element_id to edit the copy. Every warning is fixable: one field was skipped or adjusted and the rest of the update was saved. Correct only that field (see warning_details config_id and code). Do not treat the skip as unsupported. An error means that operation was not saved. WARNING: This tool performs a read-modify-write on the current document. Do NOT use element IDs obtained from a prior get-page-structure read if build-composition was called in between — use only IDs from the build-composition resolved_xml response to avoid silently overwriting its changes."
+msgstr "ドキュメント内の既存の V4 (Atomic) エレメントに対して、一括でピンポイントの編集を行います (1つのドキュメントツリーに最大50件の操作を適用し、1回で保存)。V4 エレメントと、elementor/list-widget-schemas に一覧表示される V3 ウィジェットを操作対象にできます。elementor/get-widget-schemas のレスポンスに `style_targets` がある V3 ウィジェットの場合: settings はそのスキーマに従います。style はターゲットごとに書き込まれます。単独の宣言は `default_style_target` のスタイルとなり、その他のターゲットには `dropdown { }` や `pointer:hover { }` などのエイリアスブロックを使用し、そのターゲットに記載されている状態のみを指定します。それ以外のセレクターは破棄されます。ウィジェットがターゲットに保存できない値は、Elementor Pro が有効な場合はウィジェットのカスタム CSS に書き込まれ、そうでない場合は警告付きでスキップされます。その他の V3 ターゲットでは操作ごとに elementor_v3_not_supported が返されるため、Elementor エディターで直接編集する必要があります。action=move の new_parent_id では、V3 と V4 のどちらのコンテナーも参照できます。editor_settings のみを変更する update (レイヤー名の変更など) は、どの V3 エレメントでも受け付けます。各操作: action=update は、部分的なプレーン設定、editor_settings によるエディター専用フィールド (レイヤー名、装飾用)、プレーン CSS 文字列のスタイル (疑似状態とブレークポイントに対応、ブレークポイントには @media (--mobile) 構文を使用し、ピクセル単位のクエリーは使用しない)、グローバルクラスのラベル、ネイティブ形式のインタラクションをマージします。action=delete はエレメントを削除します。action=move はエレメントを new_parent_id の下に移動し、必要に応じて index の位置に配置します。action=duplicate はエレメントを複製し (新しい ID と独自のローカルスタイルを持つ)、元のエレメントの直後に配置します。結果の element_id は複製元、new_element_id はコピーなので、コピーを編集するには new_element_id を使用してください。警告はすべて修正可能です。1つのフィールドがスキップまたは調整され、更新の残りの部分は保存されています。そのフィールドのみを修正してください (warning_details の config_id と code を参照)。スキップされたことを非対応とみなさないでください。エラーは、その操作が保存されなかったことを意味します。警告: このツールは現在のドキュメントに対して読み取り、変更、書き込みを行います。間に build-composition が呼び出された場合は、それ以前の get-page-structure で取得したエレメント ID を使用しないでください。build-composition による変更を気付かないうちに上書きしないよう、build-composition の resolved_xml レスポンスの ID のみを使用してください。"
+
+#: modules/mcp/abilities/manage-component-ability.php:639
+msgid "When the user asks to create, rename, or archive a component, call `create`, `rename`, or `archive` anyway, then tell the user that this needs Elementor Pro (not licensed on this site) and share the upgrade link from the response. With Pro, a component is built once, reused on any page, and its design is edited in one place. Each copy can still have its own text and images."
+msgstr "ユーザーがコンポーネントの作成、名前の変更、アーカイブを求めた場合は、そのまま `create`、`rename`、`archive` を呼び出してから、これには Elementor Pro が必要である (このサイトではライセンスがない) ことをユーザーに伝え、レスポンスに含まれるアップグレードリンクを共有してください。Pro では、コンポーネントを1回作成すれば任意のページで再利用でき、デザインを1か所で編集できます。各コピーには、それぞれ独自のテキストや画像を設定することもできます。"
+
+#. translators: %s: Comma-separated list of supported templates.
+#: modules/mcp/abilities/create-page-ability.php:108
+msgid "Unknown template. Use one of: %s."
+msgstr "不明なテンプレートです。次のいずれかを使用してください: %s。"
+
+#: modules/mcp/abilities/create-page-ability.php:33
+msgid "Creates a new draft post or page and marks it as built with Elementor, with no elements yet. Use when the user wants a new layout shell to design in Elementor. On the frontend the theme still wraps it: its page title, and the active header and footer site parts. Pass template `elementor_canvas` for a page with no header, footer or title, or hide_title to remove only the title. Returns the new post ID, edit URL, template and hide_title."
+msgstr "新しい下書きの投稿またはページを作成し、Elementor で作成したものとしてマークします (エレメントはまだありません)。ユーザーが Elementor でデザインするための新しいレイアウトの枠組みを必要としている場合に使用します。フロントエンドでは、引き続きテーマがページタイトルと、有効なヘッダーとフッターのサイトパーツでページを囲みます。ヘッダー、フッター、タイトルのないページにするにはテンプレート `elementor_canvas` を渡し、タイトルのみを削除するには hide_title を渡してください。新しい投稿 ID、編集 URL、テンプレート、hide_title を返します。"
+
+#: modules/mcp/abilities/list-experiments-ability.php:20
+msgid "List Elementor Experiments"
+msgstr "Elementor 実験機能の一覧"
+
+#. translators: %s: Comma separated report names.
+#: modules/mcp/abilities/get-system-info-ability.php:94
+msgid "None of the requested reports exist. Available reports: %s."
+msgstr "リクエストされたレポートはいずれも存在しません。利用可能なレポート: %s。"
+
+#: modules/mcp/abilities/get-system-info-ability.php:23
+msgid "Get Elementor System Info"
+msgstr "Elementor システム情報の取得"
+
+#: modules/mcp/abilities/get-license-status-ability.php:29
+msgid "Get Elementor License Status"
+msgstr "Elementor ライセンス状態の取得"
+
+#: modules/mcp/abilities/find-icons-ability.php:54
+msgid "The icon catalog is missing on this site, so icons cannot be looked up."
+msgstr "このサイトにはアイコンカタログがないため、アイコンを検索できません。"
+
+#: modules/mcp/abilities/find-icons-ability.php:27
+msgid "Find Icons"
+msgstr "アイコンの検索"
+
+#: modules/mcp/abilities/enable-agent-ready-ability.php:25
+msgid "Enable Agent Ready"
+msgstr "Agent Ready を有効化"
+
+#: modules/mcp/abilities/get-structure-ability.php:50
+msgid "Returns a lean Elementor element tree skeleton (id, elType, widgetType, title, nested elements) for a single post or page ID. V4 (atomic, `e-` types) nodes and the V3 widgets elementor/list-widget-schemas lists can be modified via elementor/manage-elements or referenced by elementor/build-composition element_config; their elementor/get-widget-schemas response has `widget_version` 3 for V3 widgets. Other V3 nodes are returned for context only and must be edited directly in the Elementor editor, except for their layer name. `title` is the layer name shown in the Structure panel: rename any node (v3 or v4) with elementor/manage-elements `editor_settings.name`, never through `settings`. Optionally scope to a subtree via element_id. Set include_content=true (requires element_id) to also return each node's settings and styles, plus editor_settings (name, decorative) when set; editor_settings is separate from settings and is written back through the `editor_settings` input. On published pages the tree includes staged MCP changes (`staged: true`). V4 settings use the same plain shape that manage-elements.update.settings / build-composition.element_config accept, so a value can be sent back as-is. All nodes return styles as { css } where css is a raw CSS string round-trippable to manage-elements.update.style / build-composition.style in replace mode; V4 nodes additionally include __style_id when a local style is present, interactions, the rendered HTML tag, and default_styles; V3 widgets with `style_targets` additionally include default_styles in the same style-target CSS as their styles. Only works for posts saved with Elementor."
+msgstr "1つの投稿またはページ ID について、Elementor エレメントツリーの簡潔なスケルトン (id、elType、widgetType、title、入れ子のエレメント) を返します。V4 (Atomic、`e-` タイプ) のノードと、elementor/list-widget-schemas に一覧表示される V3 ウィジェットは、elementor/manage-elements で変更したり、elementor/build-composition の element_config で参照したりできます。これらの elementor/get-widget-schemas のレスポンスでは、V3 ウィジェットの `widget_version` は3です。その他の V3 ノードはコンテキストとしてのみ返され、レイヤー名を除き Elementor エディターで直接編集する必要があります。`title` は構造パネルに表示されるレイヤー名です。どのノード (V3 または V4) の名前も elementor/manage-elements の `editor_settings.name` で変更してください。`settings` では変更しないでください。必要に応じて element_id でサブツリーに範囲を絞れます。include_content=true (element_id が必要) を設定すると、各ノードの設定とスタイルに加え、設定されている場合は editor_settings (name、decorative) も返されます。editor_settings は settings とは別のもので、`editor_settings` 入力を通じて書き戻します。公開済みのページでは、ツリーに反映待ちの MCP による変更が含まれます (`staged: true`)。V4 の settings は manage-elements.update.settings と build-composition.element_config が受け付けるものと同じプレーンな形式なので、値をそのまま送り返せます。すべてのノードはスタイルを { css } として返します。css は、replace モードの manage-elements.update.style と build-composition.style でそのまま往復利用できる生の CSS 文字列です。V4 ノードにはさらに、ローカルスタイルがある場合は __style_id、interactions、レンダリングされる HTML タグ、default_styles が含まれます。`style_targets` を持つ V3 ウィジェットには、さらにスタイルと同じスタイルターゲット CSS 形式の default_styles が含まれます。Elementor で保存された投稿でのみ機能します。"
+
+#: modules/mcp/abilities/clear-cache-ability.php:24
+msgid "Clear Elementor Cache"
+msgstr "Elementor キャッシュのクリア"
+
+#. translators: %s: CSS block selector
+#: modules/mcp/abilities/appliers/v3/v3-style-mapper.php:331
+msgid "CSS block %s could not be parsed and was dropped. Style target blocks cannot be nested."
+msgstr "CSS ブロック %s を解析できなかったため、破棄しました。スタイルターゲットのブロックは入れ子にできません。"
+
+#. translators: 1: CSS block selector, 2: Style target name, 3: Comma-separated
+#. states
+#: modules/mcp/abilities/appliers/v3/v3-style-mapper.php:323
+msgid "The state in %1$s is not supported by style target %2$s and was dropped. Supported states: %3$s."
+msgstr "%1$s の状態はスタイルターゲット %2$s でサポートされていないため、破棄しました。サポートされている状態: %3$s。"
+
+#: modules/mcp/abilities/clear-cache-ability.php:54
+msgid "The Elementor cache was cleared. The files are rebuilt the next time a page is visited, so the first load of each page can be slower. Tell the user that caches outside Elementor (caching plugin, server cache, CDN, browser) were not cleared, and to clear them now, since cached pages can still point to the deleted CSS files. Do not call this tool again for the same problem."
+msgstr "Elementor のキャッシュをクリアしました。ファイルは次にページが表示されたときに再生成されるため、各ページの初回読み込みは遅くなる場合があります。Elementor 以外のキャッシュ (キャッシュプラグイン、サーバーキャッシュ、CDN、ブラウザー) はクリアされていないため、今すぐクリアするようユーザーに伝えてください。キャッシュされたページが、削除された CSS ファイルを参照し続けている可能性があるためです。同じ問題のためにこのツールを再度呼び出さないでください。"
+
+#. translators: 1: CSS block selector, 2: Comma-separated style target names
+#: modules/mcp/abilities/appliers/v3/v3-style-mapper.php:314
+msgid "Style target %1$s is not supported by this Elementor widget and was dropped. Valid style targets: %2$s."
+msgstr "スタイルターゲット %1$s はこの Elementor ウィジェットでサポートされていないため、破棄しました。有効なスタイルターゲット: %2$s。"
+
+#. translators: 1: State name, 2: Style target name
+#: modules/mcp/abilities/appliers/v3/v3-style-mapper.php:295
+msgid "It was skipped because the :%1$s state of style target %2$s cannot hold custom CSS."
+msgstr "スタイルターゲット %2$s の :%1$s 状態にはカスタム CSS を保持できないため、スキップしました。"
+
+#. translators: %s: Style target name
+#: modules/mcp/abilities/appliers/v3/v3-style-mapper.php:287
+msgid "It was skipped because style target %s cannot hold custom CSS."
+msgstr "スタイルターゲット %s にはカスタム CSS を保持できないため、スキップしました。"
+
+#. translators: %s: Media query condition
+#: modules/mcp/abilities/appliers/v3/v3-style-mapper.php:229
+msgid "Media query %s is not a site breakpoint."
+msgstr "メディアクエリー %s はサイトのブレークポイントではありません。"
+
+#: modules/mcp/abilities/appliers/v3/v3-style-mapper.php:209
+msgid "Its desktop value is in the widget custom CSS, which would override a per-device setting."
+msgstr "デスクトップの値がウィジェットのカスタム CSS にあり、デバイスごとの設定を上書きしてしまいます。"
+
+#. translators: 1: Setting name, 2: Previous value, 3: New value, 4: CSS
+#. property (and state), 5: Previous value
+#: modules/mcp/abilities/appliers/v3/v3-overridden-setting-warnings.php:84
+msgid "Setting %1$s was changed from '%2$s' to '%3$s' because the CSS property %4$s only works with it. Remove that declaration to keep '%5$s'."
+msgstr "CSS プロパティ %4$s はこの設定でのみ機能するため、設定 %1$s を '%2$s' から '%3$s' に変更しました。'%5$s' のままにするには、その宣言を削除してください。"
+
+#. translators: 1: Setting name, 2: New value, 3: CSS property (and state)
+#: modules/mcp/abilities/appliers/v3/v3-overridden-setting-warnings.php:74
+msgid "Setting %1$s was off and was set to '%2$s' because the CSS property %3$s only works with it. Remove that declaration to keep it off."
+msgstr "CSS プロパティ %3$s はこの設定でのみ機能するため、オフだった設定 %1$s を '%2$s' に設定しました。オフのままにするには、その宣言を削除してください。"
+
+#. translators: 1: Comma-separated setting keys, 2: Human readable control
+#. condition
+#: modules/mcp/abilities/appliers/v3/v3-inactive-condition-warnings.php:96
+msgid "Settings %1$s were saved but only take effect when %2$s."
+msgstr "設定 %1$s を保存しましたが、有効になるのは次の条件を満たす場合のみです: %2$s。"
+
+#. translators: 1: Setting key, 2: Human readable control condition
+#: modules/mcp/abilities/appliers/v3/v3-inactive-condition-warnings.php:88
+msgid "Setting %1$s was saved but only takes effect when %2$s."
+msgstr "設定 %1$s を保存しましたが、有効になるのは次の条件を満たす場合のみです: %2$s。"
+
+#. translators: %s: Comma-separated allowed units
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:674
+msgid "Allowed units: %s."
+msgstr "使用できる単位: %s。"
+
+#. translators: %s: Comma-separated allowed values
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:669
+msgid "Allowed values: %s."
+msgstr "使用できる値: %s。"
+
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:662
+msgid "Box shadow lengths, offsets and blur must be px, and the color must be a valid color."
+msgstr "ボックスシャドウの長さ、オフセット、ぼかしは px で指定し、色は有効な色である必要があります。"
+
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:608
+msgid "This Elementor widget stores one length for all sides, so use a single value."
+msgstr "この Elementor ウィジェットはすべての辺に1つの長さを保存するため、単一の値を使用してください。"
+
+#. translators: %s: CSS property name
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:603
+msgid "CSS property %s has a value this Elementor widget cannot store."
+msgstr "CSS プロパティ %s に、この Elementor ウィジェットが保存できない値が含まれています。"
+
+#. translators: 1: CSS property name, 2: breakpoint name
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:589
+msgid "CSS property %1$s has no per-device value in this Elementor widget at @media(--%2$s)."
+msgstr "この Elementor ウィジェットでは、CSS プロパティ %1$s に @media(--%2$s) でのデバイスごとの値がありません。"
+
+#. translators: 1: CSS property name, 2: Color value, 3: Variable label
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:451
+msgid "CSS property %1$s is stored as %2$s; it is not linked to var(--%3$s), so later changes to that variable will not update this widget."
+msgstr "CSS プロパティ %1$s は %2$s として保存されています。var(--%3$s) にはリンクされていないため、後でその変数を変更してもこのウィジェットは更新されません。"
+
+#. translators: %s: CSS property name
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:443
+msgid "CSS property %s uses a color variable that does not exist."
+msgstr "CSS プロパティ %s が、存在しない色の変数を使用しています。"
+
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:401
+msgid "This Elementor widget stores one box shadow per state; the full value is applied through the widget custom CSS."
+msgstr "この Elementor ウィジェットは状態ごとに1つのボックスシャドウを保存するため、値全体はウィジェットのカスタム CSS を通じて適用します。"
+
+#. translators: 1: CSS property name, 2: Comma-separated states
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:302
+msgid "CSS property %1$s is only stored in the %2$s state of this style target."
+msgstr "CSS プロパティ %1$s は、このスタイルターゲットの %2$s 状態にのみ保存されます。"
+
+#. translators: %s: CSS property name
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:261
+msgid "CSS property %s is not supported by this Elementor widget."
+msgstr "CSS プロパティ %s はこの Elementor ウィジェットではサポートされていません。"
+
+#. translators: %s: CSS property name
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:253
+msgid "CSS property %s only works with position, which was written to the widget custom CSS."
+msgstr "CSS プロパティ %s は position と組み合わせた場合にのみ機能します。position はウィジェットのカスタム CSS に書き込みました。"
+
+#. translators: %s: CSS property name
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:238
+msgid "This Elementor widget stores only some sides of CSS property %s; the other sides were written to the widget custom CSS."
+msgstr "この Elementor ウィジェットは CSS プロパティ %s の一部の辺のみを保存するため、その他の辺はウィジェットのカスタム CSS に書き込みました。"
+
+#. translators: 1: CSS shorthand property, 2: CSS longhand property
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-style-writer.php:229
+msgid "This Elementor widget does not store the %2$s part of CSS property %1$s, so it was written to the widget custom CSS."
+msgstr "この Elementor ウィジェットは CSS プロパティ %1$s のうち %2$s の部分を保存しないため、ウィジェットのカスタム CSS に書き込みました。"
+
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-fallback-css.php:78
+msgid "Written to the widget custom CSS instead."
+msgstr "代わりにウィジェットのカスタム CSS に書き込みました。"
+
+#: modules/mcp/abilities/appliers/v3/maps/v3-map-fallback-css.php:58
+msgid "It was skipped because custom CSS requires Elementor Pro."
+msgstr "カスタム CSS には Elementor Pro が必要なため、スキップしました。"
+
+#. translators: %s: Comma-separated var() references
+#: modules/mcp/abilities/appliers/style-applier.php:274
+msgid "No Elementor variable matches %s. The declaration was kept as plain CSS and only works if that CSS custom property is defined elsewhere on the page; otherwise the browser ignores it. Use an existing variable from elementor://global-variables or create one with elementor-manage-global-variable."
+msgstr "%s に一致する Elementor 変数がありません。宣言はプレーンな CSS として保持しましたが、その CSS カスタムプロパティがページ上の別の場所で定義されている場合にのみ機能します。定義されていない場合、ブラウザーはこの宣言を無視します。elementor://global-variables の既存の変数を使用するか、elementor-manage-global-variable で変数を作成してください。"
+
+#: modules/mcp/abilities/appliers/style-applier.php:203
+msgid "This style is stored in Site Settings and applies to the whole site, not only this element. It goes live when the page is saved, even if the page itself stays a draft."
+msgstr "このスタイルはサイト設定に保存され、このエレメントだけでなくサイト全体に適用されます。ページ自体が下書きのままでも、ページを保存した時点で公開サイトに反映されます。"
+
 #: modules/atomic-widgets/elements/atomic-list/atomic-list/atomic-list.php:141
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.js:6175
 #: assets/js/packages/editor-editing-panel/editor-editing-panel.strings.js:318
@@ -317,6 +888,106 @@ msgstr "ビジネス情報を更新中です。1分後にもう一度お試し�
 #: modules/agents/components/webmcp/tools/query-business-info.php:44
 msgid "Access business details you wrote yourself or that come from your site’s structured data, including hours and contact information."
 msgstr "自分で入力したビジネス詳細や、サイトの構造化データから取得したビジネス詳細 (営業時間や連絡先など) にアクセスできます。"
+
+#: modules/mcp/abilities/appliers/style-applier.php:191
+msgid "This style is stored in Site Settings, which you do not have permission to edit, so it was not saved."
+msgstr "このスタイルはサイト設定に保存されるものですが、サイト設定を編集する権限がないため、保存できませんでした。"
+
+#: modules/mcp/abilities/agent-ready-scan-ability.php:81
+#: modules/mcp/abilities/enable-agent-ready-ability.php:67
+msgid "Agent Ready is not available."
+msgstr "Agent Ready を利用できません。"
+
+#: modules/mcp/abilities/agent-ready-scan-ability.php:76
+#: modules/mcp/abilities/manage-experiments-ability.php:83
+msgid "A valid action is required."
+msgstr "有効な action が必要です。"
+
+#: modules/mcp/abilities/agent-ready-scan-ability.php:28
+msgid "Agent Ready scan"
+msgstr "Agent Ready スキャン"
+
+#: modules/atomic-widgets/props-resolver/icon-search.php:62
+msgid "At least one of queries, library, or category is required."
+msgstr "queries、library、category のうち少なくとも1つが必要です。"
+
+#: modules/atomic-widgets/props-resolver/font-awesome-7-icon-resolver.php:102
+msgid "All icons"
+msgstr "すべてのアイコン"
+
+#: modules/atomic-widgets/elements/promotions/has-io-promotion-notice.php:83
+msgid "Improve site performance by optimizing your images with Image Optimizer."
+msgstr "Image Optimizer で画像を最適化して、サイトのパフォーマンスを向上させましょう。"
+
+#: modules/atomic-widgets/elements/promotions/has-ally-promotion-notice.php:52
+#: modules/atomic-widgets/elements/promotions/has-ally-promotion-notice.php:69
+msgid "Ally detects common accessibility issues across your site and helps you fix them."
+msgstr "Ally は、サイト全体でよくあるアクセシビリティの問題を検出し、修正をサポートします。"
+
+#: modules/atomic-widgets/elements/promotions/has-ally-promotion-notice.php:51
+#: modules/atomic-widgets/elements/promotions/has-ally-promotion-notice.php:68
+msgid "Make your site accessible"
+msgstr "サイトのアクセシビリティを高める"
+
+#: modules/atomic-widgets/elements/promotions/has-ally-promotion-notice.php:50
+msgid "Improve"
+msgstr "改善"
+
+#: modules/atomic-widgets/elements/atomic-map/providers/google/google-maps-provider.php:73
+msgid "Set up"
+msgstr "セットアップ"
+
+#: modules/atomic-widgets/elements/atomic-map/providers/google/google-maps-provider.php:71
+msgid "Improve map reliability and help ensure maps display correctly."
+msgstr "地図の信頼性を高め、地図が正しく表示されるようにします。"
+
+#: modules/atomic-widgets/elements/atomic-map/providers/google/google-maps-provider.php:70
+msgid "Connect an API key"
+msgstr "API キーを接続"
+
+#: modules/atomic-widgets/elements/atomic-map/atomic-map-base.php:103
+msgid "Type an address or coordinates"
+msgstr "住所または座標を入力"
+
+#. translators: %d: List item position.
+#: modules/atomic-widgets/elements/atomic-list/atomic-list/atomic-list.php:137
+msgid "List item %d"
+msgstr "リスト項目%d"
+
+#: modules/atomic-widgets/elements/atomic-form/atomic-form.php:319
+msgid "Allow agents to submit"
+msgstr "エージェントによる送信を許可"
+
+#: modules/atomic-widgets/elements/atomic-form/atomic-form.php:313
+msgid "Allow agents to fill out"
+msgstr "エージェントによる入力を許可"
+
+#: modules/atomic-widgets/elements/atomic-form/atomic-form.php:303
+msgid "AI agents"
+msgstr "AI エージェント"
+
+#: modules/atomic-widgets/elements/atomic-form/atomic-form.php:291
+msgid "Redirect to"
+msgstr "リダイレクト先"
+
+#: modules/atomic-widgets/elements/atomic-form/atomic-form.php:249
+#: modules/atomic-widgets/elements/atomic-form/atomic-form.php:287
+msgid "Redirect"
+msgstr "リダイレクト"
+
+#: modules/atomic-widgets/elements/atomic-accordion/atomic-accordion.php:164
+msgid "Open angle"
+msgstr "展開時の矢印"
+
+#: modules/atomic-widgets/elements/atomic-accordion/atomic-accordion.php:158
+msgid "Close angle"
+msgstr "折りたたみ時の矢印"
+
+#: modules/atomic-widgets/elements/atomic-accordion/atomic-accordion-item-header/atomic-accordion-item-header.php:197
+#: modules/atomic-widgets/elements/atomic-accordion/atomic-accordion-item-icon-open/atomic-accordion-item-icon-open.php:24
+#: modules/atomic-widgets/elements/atomic-accordion/atomic-accordion.php:170
+msgid "Open icon"
+msgstr "展開時のアイコン"
 
 #: modules/agents/components/webmcp/tools/query-business-info.php:40
 msgid "Get authoritative business details of this site, such as opening hours, phone number, email, address and social profiles, taken from the structured data of the site (has_structured_data is true) or written by the site owner as free text in the details field. When neither is present the site publishes no such details, so do not infer them from page text."
@@ -441,6 +1112,10 @@ msgstr "対応度スコア"
 msgid "Agent Access"
 msgstr "エージェントアクセス"
 
+#: app/modules/onboarding/account-screen-assets.php:65
+msgid "To get the most out of Elementor, we'll connect your account. Then you can:"
+msgstr "Elementor を最大限に活用するために、アカウントを接続します。接続すると、次のことができます:"
+
 #. translators: %s: XML tag name
 #: modules/mcp/abilities/build-composition/xml-parser.php:47
 msgid "Element <%s> is not closed."
@@ -482,6 +1157,56 @@ msgstr "Elementor のテーマビルダー、ダイナミックコンテンツ�
 msgid "Note: needs Atomic Editor (currently off for this site)."
 msgstr "注: Atomic エディターが必要です (このサイトでは現在無効になっています)。"
 
+#: modules/widget-creation/module.php:35
+msgid "Load Angie inside the native Elementor editor panel instead of the legacy push sidebar."
+msgstr "従来のプッシュ型サイドバーではなく、Elementor エディター本来のパネル内に Angie を読み込みます。"
+
+#: modules/widget-creation/module.php:34
+msgid "Angie in editor panels"
+msgstr "エディターパネル内の Angie"
+
+#: modules/mcp/utils/editor-sync-state.php:164
+msgid "The editor has unsaved changes for this document. Ask the user to save or discard their changes in the Elementor editor before retrying this operation."
+msgstr "エディターにこのドキュメントの未保存の変更があります。この操作を再試行する前に、Elementor エディターで変更を保存するか破棄するようユーザーに依頼してください。"
+
+#. translators: By resource URI
+#: modules/mcp/rest-api/mcp-proxy-rest-api.php:106
+msgid "Unknown resource: %s"
+msgstr "不明なリソース: %s"
+
+#. translators: By tool name
+#: modules/mcp/rest-api/mcp-proxy-rest-api.php:72
+msgid "Unknown tool: %s"
+msgstr "不明なツール: %s"
+
+#: modules/mcp/abilities/wordpress-best-practices-ability.php:20
+#: modules/mcp/abilities/wordpress-best-practices-ability.php:29
+msgid "Opinionated WordPress patterns for Elementor builds: repeating layouts (single template vs N pages), include-all + exclude-exceptions condition scoping, Post Content placement, dynamic tags."
+msgstr "Elementor での構築に向けた、推奨する WordPress のパターン集: 繰り返しレイアウト (単一のテンプレートか N 個のページか)、すべてを含めて例外を除外する条件の範囲指定、投稿コンテンツの配置、ダイナミックタグ。"
+
+#: modules/mcp/abilities/wordpress-best-practices-ability.php:19
+msgid "WordPress Best Practices"
+msgstr "WordPress のベストプラクティス"
+
+#. translators: 1: Success message, 2: Preview URL the LLM must share with the
+#. user.
+#: modules/mcp/abilities/utils/document-mutation-links.php:91
+msgid "%1$s You MUST show the user this preview link in your reply (they must be logged into WordPress as an editor): %2$s"
+msgstr "%1$s 返信の中で、必ずこのプレビューリンクをユーザーに提示してください (ユーザーは編集者として WordPress にログインしている必要があります): %2$s"
+
+#: modules/mcp/abilities/utils/document-mutation-links.php:64
+msgid "Change saved."
+msgstr "変更を保存しました。"
+
+#. translators: %s: wrapper element tag
+#: modules/mcp/abilities/utils/composition-compiler.php:260
+msgid "Direct document-root content was wrapped in a %s element."
+msgstr "ドキュメントのルート直下のコンテンツを %s エレメントで囲みました。"
+
+#: modules/mcp/abilities/utils/composition-compiler.php:111
+msgid "xml_structure did not contain any elements. Pass raw XML tags (e.g. <e-div-block configuration-id=\"...\"></e-div-block>) — do not wrap the value in <![CDATA[...]]> or other text-only content."
+msgstr "xml_structure にエレメントが含まれていませんでした。生の XML タグ (例: <e-div-block configuration-id=\"...\"></e-div-block>) を渡してください。値を <![CDATA[...]]> などのテキストのみのコンテンツで囲まないでください。"
+
 #: modules/mcp/abilities/manage-variable-ability.php:251
 msgid "Delete requires id."
 msgstr "削除には ID が必要です。"
@@ -497,6 +1222,109 @@ msgstr "作成にはタイプ、ラベル、値が必要です。"
 #: modules/mcp/abilities/manage-variable-ability.php:303
 msgid "Manage V4 global variables (color, font, size, custom-size). Bulk create, update, or delete on the active kit (up to 50 operations)."
 msgstr "V4グローバル変数 (色、フォント、サイズ、カスタムサイズ) を管理します。アクティブなキットに対して一括での作成、更新、または削除を行います (最大50操作まで)。"
+
+#: modules/mcp/abilities/style-best-practices-ability.php:40
+#: modules/mcp/abilities/wordpress-best-practices-ability.php:40
+msgid "Static resource file not found"
+msgstr "静的リソースファイルが見つかりません"
+
+#: modules/mcp/abilities/style-best-practices-ability.php:20
+#: modules/mcp/abilities/style-best-practices-ability.php:29
+msgid "Design quality guidelines for creating distinctive, intentional aesthetics. Covers typography, color strategy, spacing, motion, and visual hierarchy."
+msgstr "個性的で意図のある美しさを生み出すための、デザイン品質のガイドライン。タイポグラフィー、配色戦略、余白、モーション、視覚的な階層を扱います。"
+
+#: modules/mcp/abilities/style-best-practices-ability.php:19
+msgid "Style Best Practices"
+msgstr "スタイルのベストプラクティス"
+
+#. translators: %s: global class ID
+#: modules/mcp/abilities/reorder-classes-ability.php:295
+msgid "Global class not found: %s."
+msgstr "グローバルクラスが見つかりません: %s。"
+
+#: modules/mcp/abilities/reorder-classes-ability.php:254
+msgid "order must not contain duplicate class IDs."
+msgstr "order に重複したクラス ID を含めることはできません。"
+
+#: modules/mcp/abilities/reorder-classes-ability.php:212
+msgid "A class cannot be moved relative to itself."
+msgstr "クラスを自分自身を基準に移動することはできません。"
+
+#: modules/mcp/abilities/reorder-classes-ability.php:203
+msgid "position must be before, after, start, or end."
+msgstr "position は before、after、start、end のいずれかである必要があります。"
+
+#. translators: %d: move index
+#: modules/mcp/abilities/reorder-classes-ability.php:189
+msgid "Move %d must be an object."
+msgstr "%d番目の移動はオブジェクトである必要があります。"
+
+#: modules/mcp/abilities/reorder-classes-ability.php:146
+msgid "order must be an array."
+msgstr "order は配列である必要があります。"
+
+#. translators: %d: maximum moves per request
+#: modules/mcp/abilities/reorder-classes-ability.php:131
+msgid "Maximum %d moves per request."
+msgstr "1回のリクエストで指定できる移動は最大%d件です。"
+
+#: modules/mcp/abilities/reorder-classes-ability.php:125
+msgid "moves must be a non-empty array."
+msgstr "moves は空でない配列である必要があります。"
+
+#: modules/mcp/abilities/reorder-classes-ability.php:118
+msgid "Provide exactly one of moves or order."
+msgstr "moves と order のどちらか一方のみを指定してください。"
+
+#: modules/mcp/abilities/reorder-classes-ability.php:39
+msgid "Change the priority of V4 global CSS classes on the active kit. Classes earlier in the order override conflicting CSS declarations from classes later in the order."
+msgstr "有効なキットの V4 グローバル CSS クラスの優先順位を変更します。順序が前のクラスは、順序が後のクラスと競合する CSS 宣言を上書きします。"
+
+#: modules/mcp/abilities/reorder-classes-ability.php:38
+msgid "Reorder Global Classes"
+msgstr "グローバルクラスの並べ替え"
+
+#. translators: %s: resource URI
+#: modules/mcp/abilities/read-resource-ability.php:80
+msgid "Resource not found: %s. Use list-resources to discover available URIs."
+msgstr "リソースが見つかりません: %s。list-resources を使用して、利用可能な URI を確認してください。"
+
+#: modules/mcp/abilities/read-resource-ability.php:68
+msgid "Resource URI is required. Use list-resources to discover available URIs."
+msgstr "リソース URI が必要です。list-resources を使用して、利用可能な URI を確認してください。"
+
+#: modules/mcp/abilities/read-resource-ability.php:28
+msgid "Read Elementor Resource"
+msgstr "Elementor リソースの読み取り"
+
+#: modules/mcp/abilities/publish-document-ability.php:199
+msgid "Document published."
+msgstr "ドキュメントを公開しました。"
+
+#: modules/mcp/abilities/publish-document-ability.php:99
+msgid "Sorry, you are not allowed to publish this document."
+msgstr "このドキュメントを公開する権限がありません。"
+
+#: modules/mcp/abilities/publish-document-ability.php:79
+msgid "Revision IDs cannot be published. Pass the parent document ID."
+msgstr "リビジョン ID は公開できません。親ドキュメントの ID を渡してください。"
+
+#: modules/mcp/abilities/publish-document-ability.php:28
+msgid "Publish Elementor Document"
+msgstr "Elementor ドキュメントの公開"
+
+#: modules/mcp/abilities/manage-variable-guide-ability.php:19
+#: modules/mcp/abilities/manage-variable-guide-ability.php:28
+msgid "Detailed guide for using the manage-global-variable tool. Covers available types, naming rules, value rules, and operation examples."
+msgstr "manage-global-variable ツールの詳しい使い方ガイド。利用可能なタイプ、命名ルール、値のルール、操作例を扱います。"
+
+#: modules/mcp/abilities/manage-variable-guide-ability.php:18
+msgid "Manage Global Variable Guide"
+msgstr "グローバル変数の管理ガイド"
+
+#: modules/mcp/abilities/publish-document-ability.php:29
+msgid "Transitions an Elementor document (page, post, theme template, popup) to `publish` so it appears on the front end. Call this AFTER all element edits are complete. Edits via manage-elements, build-composition or update-page-settings on published pages are staged in an autosave; calling this promotes the staged autosave to the live document. When there are no pending edits on an already-published document, the call is a no-op success."
+msgstr "Elementor ドキュメント (ページ、投稿、テーマテンプレート、ポップアップ) を `publish` に移行し、フロントエンドに表示されるようにします。すべてのエレメントの編集が完了した「後」に呼び出してください。公開済みのページに対する manage-elements、build-composition、update-page-settings による編集は、自動保存に反映待ちとして保存されます。このツールを呼び出すと、反映待ちの自動保存が公開中のドキュメントに昇格します。公開済みのドキュメントに保留中の編集がない場合、この呼び出しは何も行わずに成功します。"
 
 #: modules/mcp/abilities/manage-variable-ability.php:41
 msgid "Manage Global Variable"
@@ -538,6 +1366,271 @@ msgstr "操作を指定してください。"
 #: modules/mcp/abilities/manage-variable-ability.php:98
 msgid "operations array is required."
 msgstr "operations 配列は必須です。"
+
+#: modules/mcp/abilities/manage-elements-ability.php:604
+#: modules/mcp/abilities/utils/composition-compiler.php:364
+msgid "Interactions experiment is not active. Interactions were not applied."
+msgstr "インタラクションの実験機能が有効になっていません。インタラクションは適用しませんでした。"
+
+#: modules/mcp/abilities/manage-elements-ability.php:577
+msgid "Element has no resolvable type."
+msgstr "エレメントに解決可能なタイプがありません。"
+
+#: modules/mcp/abilities/manage-elements-ability.php:562
+msgid "style_apply_mode must be \"patch\" or \"replace\"."
+msgstr "style_apply_mode は \"patch\" または \"replace\" である必要があります。"
+
+#: modules/mcp/abilities/manage-elements-ability.php:481
+msgid "new_parent_id is required for action=move."
+msgstr "action=move には new_parent_id が必要です。"
+
+#: modules/mcp/abilities/manage-elements-ability.php:403
+msgid "Legacy V3 element cannot be modified through this MCP. Edit V3 elements directly in the Elementor editor."
+msgstr "従来の V3 エレメントはこの MCP では変更できません。V3 エレメントは Elementor エディターで直接編集してください。"
+
+#: modules/mcp/abilities/manage-elements-ability.php:263
+msgid "element_id is required."
+msgstr "element_id が必要です。"
+
+#: modules/mcp/abilities/manage-elements-ability.php:61
+msgid "Manage Elements"
+msgstr "エレメントの管理"
+
+#: modules/mcp/abilities/manage-default-styles-ability.php:265
+msgid "Default style not found for this tag."
+msgstr "このタグのデフォルトのスタイルが見つかりません。"
+
+#: modules/mcp/abilities/manage-default-styles-ability.php:202
+msgid "update requires css."
+msgstr "update には css が必要です。"
+
+#. translators: %s: HTML tag
+#: modules/mcp/abilities/manage-default-styles-ability.php:174
+msgid "Invalid HTML tag: %s."
+msgstr "無効な HTML タグ: %s。"
+
+#: modules/mcp/abilities/manage-default-styles-ability.php:167
+msgid "tag is required."
+msgstr "tag が必要です。"
+
+#: modules/mcp/abilities/manage-default-styles-ability.php:46
+msgid "Bulk manage the active kit's site-wide default styles, keyed by HTML wrapper tag (h1..h6, p, a, section, div, ...). These styles apply to every V4 atomic element that renders that tag on the whole site, sitting on top of each widget's built-in base_styles and beneath any inline or global class overrides. Use action=update to upsert (patch or replace) a tag's variants via a raw CSS string (supports @media(--breakpoint) + &:hover/&:focus/&:active), and action=delete to remove a tag's default style entirely."
+msgstr "有効なキットのサイト全体のデフォルトのスタイルを、HTML のラッパータグ (h1..h6、p、a、section、div など) ごとに一括管理します。これらのスタイルは、そのタグをレンダリングするサイト全体のすべての V4 Atomic エレメントに適用され、各ウィジェットに組み込まれた base_styles の上、インラインやグローバルクラスによる上書きの下に位置します。action=update を使用すると、生の CSS 文字列 (@media(--breakpoint) と &:hover/&:focus/&:active に対応) でタグのバリアントを upsert (patch または replace) できます。action=delete を使用すると、タグのデフォルトのスタイルを完全に削除できます。"
+
+#: modules/mcp/abilities/manage-default-styles-ability.php:45
+msgid "Manage Default Styles (Site-Wide)"
+msgstr "デフォルトのスタイルの管理 (サイト全体)"
+
+#. translators: %s: Component editor URL.
+#: modules/mcp/abilities/manage-component-ability.php:598
+msgid "You MUST show the user this link to review the component: %s"
+msgstr "コンポーネントを確認できるよう、必ずこのリンクをユーザーに提示してください: %s"
+
+#: modules/mcp/abilities/manage-component-ability.php:472
+msgid "element_id was not found on source_post_id."
+msgstr "source_post_id に element_id が見つかりませんでした。"
+
+#: modules/mcp/abilities/manage-component-ability.php:467
+msgid "source_post_id not found."
+msgstr "source_post_id が見つかりません。"
+
+#: modules/mcp/abilities/manage-component-ability.php:458
+msgid "You do not have permission to read source_post_id."
+msgstr "source_post_id を読み取る権限がありません。"
+
+#: modules/mcp/abilities/manage-component-ability.php:440
+msgid "A component composition must contain exactly one root element."
+msgstr "コンポーネントの構成には、ルートエレメントがちょうど1つ含まれている必要があります。"
+
+#: modules/mcp/abilities/manage-component-ability.php:386
+msgid "create accepts either xml_structure or source_post_id/element_id, not both."
+msgstr "create では xml_structure または source_post_id/element_id のどちらか一方のみを指定できます。"
+
+#: modules/mcp/abilities/manage-component-ability.php:328
+msgid "Failed to save component."
+msgstr "コンポーネントの保存に失敗しました。"
+
+#: modules/mcp/abilities/manage-component-ability.php:258
+msgid "update without xml_structure requires non-empty overridable_props."
+msgstr "xml_structure を指定しない update には、空でない overridable_props が必要です。"
+
+#: modules/mcp/abilities/manage-component-ability.php:243
+msgid "Failed to publish component."
+msgstr "コンポーネントの公開に失敗しました。"
+
+#: modules/mcp/abilities/manage-component-ability.php:232
+msgid "publish requires component_id."
+msgstr "publish には component_id が必要です。"
+
+#: modules/mcp/abilities/manage-component-ability.php:212
+msgid "archive requires a non-empty component_ids array of positive integers."
+msgstr "archive には、正の整数からなる空でない component_ids 配列が必要です。"
+
+#: modules/mcp/abilities/manage-component-ability.php:195
+msgid "Component not found or title could not be updated."
+msgstr "コンポーネントが見つからないか、タイトルを更新できませんでした。"
+
+#: modules/mcp/abilities/manage-component-ability.php:190
+msgid "rename requires component_id and a title of at least 2 characters."
+msgstr "rename には component_id と2文字以上の title が必要です。"
+
+#: modules/mcp/abilities/manage-component-ability.php:165
+msgid "update requires component_id."
+msgstr "update には component_id が必要です。"
+
+#: modules/mcp/abilities/manage-component-ability.php:121
+msgid "Validation failed: "
+msgstr "検証に失敗しました: "
+
+#: modules/mcp/abilities/manage-component-ability.php:92
+msgid "create requires a title of at least 2 characters."
+msgstr "create には2文字以上の title が必要です。"
+
+#: modules/mcp/abilities/manage-component-ability.php:81
+msgid "action must be one of: create, update, rename, archive, publish."
+msgstr "action は create、update、rename、archive、publish のいずれかである必要があります。"
+
+#: modules/mcp/abilities/manage-component-ability.php:48
+msgid "Manage Elementor Component"
+msgstr "Elementor コンポーネントの管理"
+
+#: modules/mcp/abilities/manage-classes-ability.php:353
+msgid "Delete requires id or label."
+msgstr "削除には id または label が必要です。"
+
+#: modules/mcp/abilities/manage-classes-ability.php:281
+msgid "Update requires id or label."
+msgstr "更新には id または label が必要です。"
+
+#: modules/mcp/abilities/manage-classes-ability.php:256
+msgid "Create requires label and css."
+msgstr "作成には label と css が必要です。"
+
+#: modules/mcp/abilities/manage-classes-ability.php:251
+msgid "Create requires label."
+msgstr "作成には label が必要です。"
+
+#: modules/mcp/abilities/manage-classes-ability.php:51
+msgid "Manage V4 global CSS classes on the active kit. Bulk create, update, or delete using raw CSS declarations (up to 50 operations). Duplicate labels are auto-renamed with a DUP_ prefix."
+msgstr "有効なキットの V4 グローバル CSS クラスを管理します。生の CSS 宣言を使用して一括で作成、更新、削除します (最大50件の操作)。重複するラベルは、自動的に DUP_ プレフィックスを付けた名前に変更されます。"
+
+#: modules/mcp/abilities/manage-classes-ability.php:50
+msgid "Manage Global Classes"
+msgstr "グローバルクラスの管理"
+
+#: modules/mcp/abilities/list-widget-schemas-ability.php:24
+msgid "List Elementor Widget Schemas"
+msgstr "Elementor ウィジェットスキーマの一覧"
+
+#: modules/mcp/abilities/list-resources-ability.php:28
+msgid "List Elementor Resources"
+msgstr "Elementor リソースの一覧"
+
+#: modules/mcp/abilities/list-posts-ability.php:176
+msgid "Unsupported post type. Allowed values: all, post, page, product."
+msgstr "サポートされていない投稿タイプです。使用できる値: all、post、page、product。"
+
+#: modules/mcp/abilities/list-posts-ability.php:33
+msgid "List WordPress Posts"
+msgstr "WordPress 投稿の一覧"
+
+#: modules/mcp/abilities/list-dynamic-tags-ability.php:25
+msgid "List of available dynamic tags for binding properties to dynamic sources."
+msgstr "プロパティを動的ソースに紐付けるために利用できるダイナミックタグの一覧。"
+
+#: modules/mcp/abilities/list-dynamic-tags-ability.php:24
+msgid "List Elementor Dynamic Tags"
+msgstr "Elementor ダイナミックタグの一覧"
+
+#. translators: %s: comma-separated list of component IDs
+#: modules/mcp/abilities/list-components-ability.php:168
+msgid "Components not found: %s."
+msgstr "コンポーネントが見つかりません: %s。"
+
+#: modules/mcp/abilities/list-components-ability.php:99
+msgid "component_ids must contain positive integers."
+msgstr "component_ids には正の整数を含める必要があります。"
+
+#: modules/mcp/abilities/list-components-ability.php:28
+msgid "List Elementor Components"
+msgstr "Elementor コンポーネントの一覧"
+
+#: modules/mcp/abilities/list-assets-ability.php:124
+msgid "You do not have permission to list media assets."
+msgstr "メディアアセットを一覧表示する権限がありません。"
+
+#: modules/mcp/abilities/list-assets-ability.php:55
+msgid "List Media Library Assets"
+msgstr "メディアライブラリのアセットの一覧"
+
+#: modules/mcp/abilities/interactions-schema-resource-ability.php:31
+msgid "Interaction item shape, enums, and defaults for build-composition."
+msgstr "build-composition 用のインタラクション項目の形式、列挙値、デフォルト値。"
+
+#: modules/mcp/abilities/interactions-schema-resource-ability.php:22
+msgid "Native interaction item schema: shape, allowed enums, and defaults for build-composition."
+msgstr "ネイティブのインタラクション項目のスキーマ: build-composition 用の形式、使用できる列挙値、デフォルト値。"
+
+#: modules/mcp/abilities/interactions-schema-resource-ability.php:21
+msgid "Interactions Schema"
+msgstr "インタラクションのスキーマ"
+
+#: modules/mcp/abilities/global-variables-resource-ability.php:24
+#: modules/mcp/abilities/global-variables-resource-ability.php:33
+msgid "Design tokens (colors, fonts, sizes) from the active kit; check before styling with variables."
+msgstr "有効なキットのデザイントークン (色、フォント、サイズ)。変数でスタイルを設定する前に確認してください。"
+
+#: modules/mcp/abilities/global-variables-resource-ability.php:23
+msgid "Global Variables"
+msgstr "グローバル変数"
+
+#: modules/mcp/abilities/global-classes-resource-ability.php:54
+msgid "Classes are ordered from highest to lowest priority. When classes on the same element set the same CSS property, the earlier class overrides the later one."
+msgstr "クラスは優先順位の高い順に並んでいます。同じエレメント上のクラスが同じ CSS プロパティを設定している場合、前のクラスが後のクラスを上書きします。"
+
+#: modules/mcp/abilities/global-classes-resource-ability.php:28
+#: modules/mcp/abilities/global-classes-resource-ability.php:37
+msgid "Reusable CSS classes from the active kit, ordered from highest to lowest CSS priority. Check first before adding inline styles."
+msgstr "有効なキットの再利用可能な CSS クラス (CSS の優先順位の高い順)。インラインスタイルを追加する前に、まず確認してください。"
+
+#: modules/mcp/abilities/build-composition/widget-type-resolver.php:141
+#: modules/mcp/abilities/build-composition/widget-type-resolver.php:174
+#: modules/mcp/abilities/get-widget-schema-ability.php:129
+msgid "This is a legacy V3 widget and cannot be modified through this MCP. Edit V3 widgets directly in the Elementor editor."
+msgstr "これは従来の V3 ウィジェットのため、この MCP では変更できません。V3 ウィジェットは Elementor エディターで直接編集してください。"
+
+#. translators: %s: widget type
+#: modules/mcp/abilities/get-widget-schema-ability.php:154
+msgid "Unknown widget type: %s."
+msgstr "不明なウィジェットタイプ: %s。"
+
+#: modules/mcp/abilities/get-widget-schema-ability.php:145
+msgid "widget_type is required."
+msgstr "widget_type が必要です。"
+
+#: modules/mcp/abilities/get-widget-schema-ability.php:21
+msgid "Get Elementor Widget Schema"
+msgstr "Elementor ウィジェットスキーマの取得"
+
+#: modules/mcp/abilities/get-structure-ability.php:129
+msgid "Element not found in this document."
+msgstr "このドキュメントにエレメントが見つかりません。"
+
+#: modules/mcp/abilities/get-structure-ability.php:116
+msgid "include_content requires element_id."
+msgstr "include_content には element_id が必要です。"
+
+#: modules/mcp/abilities/get-default-styles-ability.php:79
+msgid "The provided tag is not an allowed HTML wrapper tag."
+msgstr "指定されたタグは、許可されている HTML ラッパータグではありません。"
+
+#: modules/mcp/abilities/get-default-styles-ability.php:71
+msgid "A tag is required."
+msgstr "タグが必要です。"
+
+#: modules/mcp/abilities/get-default-styles-ability.php:27
+msgid "Returns the active kit's site-wide default styles for a single HTML wrapper tag (h1..h6, p, a, section, div, button, ...) as a raw CSS string. Includes selectors, @media(--breakpoint) blocks, and &:hover/&:focus/&:active pseudo-states as the frontend renders them. Widget-specific base styles are NOT included — this is only the kit's site-wide default layer."
+msgstr "1つの HTML ラッパータグ (h1..h6、p、a、section、div、button など) について、有効なキットのサイト全体のデフォルトのスタイルを生の CSS 文字列として返します。フロントエンドでのレンダリングと同じ形で、セレクター、@media(--breakpoint) ブロック、&:hover/&:focus/&:active の疑似状態を含みます。ウィジェット固有のベーススタイルは含まれません。これはキットのサイト全体のデフォルトレイヤーのみです。"
 
 #. translators: %s: XML parse error message
 #: modules/mcp/abilities/build-composition/xml-parser.php:29
@@ -657,6 +1750,140 @@ msgstr "ウィジェットをエレメントに挿入できません。"
 #: core/utils/document/document-mutator.php:550
 msgid "Element type not allowed as child of this parent."
 msgstr "この親の子要素としてエレメントタイプは許可されていません。"
+
+#: modules/mcp/abilities/get-default-styles-ability.php:26
+msgid "Get Default Styles"
+msgstr "デフォルトのスタイルの取得"
+
+#: modules/mcp/abilities/create-preview-link-ability.php:166
+msgid "Could not create a revision snapshot for this post."
+msgstr "この投稿のリビジョンのスナップショットを作成できませんでした。"
+
+#: modules/mcp/abilities/create-preview-link-ability.php:138
+msgid "Sorry, you are not allowed to share a preview of this post."
+msgstr "この投稿のプレビューを共有する権限がありません。"
+
+#: modules/mcp/abilities/create-preview-link-ability.php:27
+msgid "Create Elementor Public Preview Link"
+msgstr "Elementor 公開プレビューリンクの作成"
+
+#: modules/mcp/abilities/create-page-ability.php:185
+msgid "Page created."
+msgstr "ページを作成しました。"
+
+#. translators: 1: parent tag 2: required child tag
+#: modules/mcp/abilities/build-composition/widget-type-resolver.php:256
+msgid "\"%1$s\" requires a direct child \"%2$s\"."
+msgstr "「%1$s」には直接の子要素として「%2$s」が必要です。"
+
+#. translators: 1: child tag 2: parent tag 3: allowed types
+#: modules/mcp/abilities/build-composition/widget-type-resolver.php:229
+msgid "\"%1$s\" is not allowed as a child of \"%2$s\". Allowed: %3$s."
+msgstr "「%1$s」は「%2$s」の子要素として許可されていません。許可されているもの: %3$s。"
+
+#. translators: 1: parent tag 2: child tag
+#: modules/mcp/abilities/build-composition/widget-type-resolver.php:222
+msgid "\"%1$s\" is a leaf widget and cannot have children. \"%2$s\" is not allowed as a child of \"%1$s\"."
+msgstr "「%1$s」はリーフウィジェットのため、子要素を持てません。「%2$s」を「%1$s」の子要素にすることはできません。"
+
+#. translators: %s: element type
+#: modules/mcp/abilities/build-composition/widget-type-resolver.php:205
+msgid "Unknown element type: %s."
+msgstr "不明なエレメントタイプ: %s。"
+
+#. translators: 1: Provided mode value, 2: List of valid modes
+#: modules/mcp/abilities/build-composition-ability.php:373
+msgid "Invalid mode \"%1$s\". Must be one of: %2$s"
+msgstr "無効なモード「%1$s」。次のいずれかである必要があります: %2$s"
+
+#: modules/mcp/abilities/build-composition-ability.php:361
+msgid "xml_structure is required and must be a string."
+msgstr "xml_structure は必須で、文字列である必要があります。"
+
+#: modules/mcp/abilities/build-composition-ability.php:81
+#: modules/mcp/abilities/manage-elements-ability.php:216
+#: modules/mcp/abilities/manage-elements-ability.php:232
+msgid "You do not have permission to edit this post."
+msgstr "この投稿を編集する権限がありません。"
+
+#: modules/mcp/abilities/build-composition-ability.php:46
+msgid "Build Composition"
+msgstr "構成の作成"
+
+#: modules/default-styles/default-styles-rest-api.php:146
+#: modules/mcp/abilities/manage-default-styles-ability.php:252
+msgid "Failed to save default style."
+msgstr "デフォルトのスタイルの保存に失敗しました。"
+
+#: modules/default-styles/default-style-post-type.php:20 assets/js/app.js:16787
+#: assets/js/app.js:16984 assets/js/app.js:17866 assets/js/app.js:19550
+msgid "Default Styles"
+msgstr "デフォルトのスタイル"
+
+#: modules/default-styles/default-style-post-type.php:18
+#: modules/default-styles/default-style-post-type.php:21
+#: assets/js/packages/editor-default-styles/editor-default-styles.js:453
+#: assets/js/packages/editor-default-styles/editor-default-styles.strings.js:1
+msgid "Default Style"
+msgstr "デフォルトのスタイル"
+
+#: modules/components/module.php:147
+msgid "Component Variants"
+msgstr "コンポーネントのバリアント"
+
+#: modules/audits/module.php:51
+msgid "Scan the current page for SEO, accessibility, performance, and best-practice issues directly from the editor."
+msgstr "エディターから直接、現在のページの SEO、アクセシビリティ、パフォーマンス、ベストプラクティスに関する問題をスキャンします。"
+
+#: modules/atomic-widgets/module.php:270
+msgid "Icon Button"
+msgstr "アイコンボタン"
+
+#: modules/atomic-widgets/elements/atomic-list/atomic-list-item-marker/atomic-list-item-marker.php:49
+msgid "List item marker"
+msgstr "リスト項目のマーカー"
+
+#: modules/atomic-widgets/elements/atomic-list/atomic-list-item-content/atomic-list-item-content.php:96
+#: modules/atomic-widgets/elements/atomic-list/atomic-list-item/atomic-list-item.php:50
+msgid "List item"
+msgstr "リスト項目"
+
+#: modules/atomic-widgets/elements/atomic-list/atomic-list-item-content/atomic-list-item-content.php:43
+msgid "List item content"
+msgstr "リスト項目のコンテンツ"
+
+#: modules/atomic-widgets/elements/atomic-background-video/atomic-background-video.php:146
+msgid "Show Controls"
+msgstr "コントロールを表示"
+
+#. translators: %s: widget type
+#: core/utils/document/document-mutator.php:521
+msgid "\"%s\" is a widget and cannot be a direct child of the document. Wrap it in a container element such as e-flexbox or e-div-block."
+msgstr "「%s」はウィジェットのため、ドキュメントの直接の子要素にはできません。e-flexbox や e-div-block などのコンテナーエレメントで囲んでください。"
+
+#: core/experiments/manager.php:450
+msgid "Keeps external CSS files available and consistent for sites behind page caching or a CDN."
+msgstr "ページキャッシュや CDN を使用しているサイトで、外部 CSS ファイルを利用可能かつ一貫した状態に保ちます。"
+
+#: core/experiments/manager.php:448
+msgid "Optimized CSS Files"
+msgstr "最適化された CSS ファイル"
+
+#: core/admin/admin.php:226 modules/gutenberg/module.php:100
+msgid "Edit with WordPress"
+msgstr "WordPress で編集"
+
+#: modules/components/module.php:148
+msgid "Enable per-instance class variants on components."
+msgstr "コンポーネントでインスタンスごとのクラスバリアントを有効化します。"
+
+#: modules/atomic-widgets/module.php:282
+msgid "Enable the V4 Accordion element."
+msgstr "V4 のアコーディオンエレメントを有効化します。"
+
+#: modules/atomic-widgets/module.php:271
+msgid "Enable the V4 Icon Button element."
+msgstr "V4 のアイコンボタンエレメントを有効化します。"
 
 #. translators: %d is the index of the email action.
 #: modules/atomic-widgets/elements/atomic-form/atomic-form.php:597
@@ -1189,6 +2416,11 @@ msgstr "循環依存が検出されました: コンポーネント「%1$s」は
 #: modules/components/circular-dependency-validator.php:156
 msgid "Circular dependency detected: Component \"%s\" references itself."
 msgstr "循環依存が検出されました: コンポーネント「%s」が自分自身を参照しています。"
+
+#: modules/mcp/abilities/manage-component-ability.php:170
+#: modules/mcp/abilities/manage-component-ability.php:237
+msgid "Component not found."
+msgstr "コンポーネントが見つかりません。"
 
 #: modules/editor-one/components/top-bar-handler.php:66
 msgid "website builder"
@@ -2227,6 +3459,15 @@ msgstr "サイトを Site Planner に接続するには、アプリのパスワ�
 msgid "Connect to Site Planner"
 msgstr "Site Planner に接続"
 
+#: modules/mcp/abilities/manage-classes-ability.php:288
+#: modules/mcp/abilities/manage-classes-ability.php:304
+#: modules/mcp/abilities/manage-classes-ability.php:310
+#: modules/mcp/abilities/manage-classes-ability.php:360
+#: modules/mcp/abilities/manage-classes-ability.php:366
+#: modules/mcp/abilities/manage-classes-ability.php:372
+msgid "Global class not found"
+msgstr "グローバルクラスが見つかりません"
+
 #: modules/promotions/promotion-data.php:68
 msgid "Apply rotating effects to text."
 msgstr "テキストに回転効果を適用します。"
@@ -2560,6 +3801,14 @@ msgstr "商品アーカイブなのにショップページを編集しようと
 #: modules/atomic-widgets/module.php:252
 msgid "Enable atomic widgets."
 msgstr "Atomic ウィジェットを有効化します。"
+
+#: modules/checklist/module.php:82
+msgid "Launchpad Checklist feature to boost productivity and deliver your site faster"
+msgstr "生産性を高め、サイトをより早く公開するための Launchpad チェックリスト機能"
+
+#: modules/checklist/module.php:81
+msgid "Launchpad Checklist"
+msgstr "Launchpad チェックリスト"
 
 #: modules/link-in-bio/base/widget-link-in-bio-base.php:285
 #: assets/js/packages/editor-controls/editor-controls.js:38153
@@ -7770,6 +9019,11 @@ msgstr "文書"
 #: assets/js/packages/editor-site-navigation/editor-site-navigation.strings.js:17
 msgid "Add New"
 msgstr "新規追加"
+
+#: modules/mcp/abilities/build-composition-ability.php:353
+#: modules/mcp/abilities/manage-elements-ability.php:179
+msgid "post_id is required."
+msgstr "post_id が必要です。"
 
 #: includes/widgets/image-carousel.php:204
 msgid "Set how many slides are scrolled per swipe."
