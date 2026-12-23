@@ -5,7 +5,7 @@ Tags: social icons, social media icons, share buttons, click to chat, whatsapp
 Requires at least: 6.5
 Requires PHP: 7.4
 Tested up to: 7.2
-Stable tag: 5.0.6
+Stable tag: 5.0.7
 License: GNU General Public License v2.0 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -229,7 +229,7 @@ AI Chat turns the floating chat button into an assistant that answers visitors f
 
 = Can the AI see my customers' orders and licenses? =
 
-If you run Easy Digital Downloads or WooCommerce, yes — turn on *Show customer data in my Yamidoo inbox* in the AI Chat tab. Only your own workspace can request it, not Yamidoo the company or anyone else. Your team sees the customer's record next to the conversation. The AI does not see it unless you turn on *Let the AI answer account questions* in the dashboard, and then only for visitors who are logged in to your site (the plugin signs their identity, so nobody can ask about someone else's orders). Your workspace fetches the record from your site when needed and does not store it. Developers can add data from other plugins with the `wpzoom_ai_chat_customer_sections` filter.
+If you run Easy Digital Downloads or WooCommerce, yes — turn on *Show customer data in my Yamidoo inbox* in the AI Chat tab. Only your own workspace can request it, not Yamidoo the company or anyone else. Your team sees the customer's record next to the conversation. The AI does not see it unless you turn on *Let the AI answer account questions* in the dashboard, and then only for visitors who are logged in to your site (the plugin signs their identity, so nobody can ask about someone else's orders). Your workspace fetches the record from your site when needed and does not store it. Developers can add data from other plugins with the `wpzoom_ai_chat_customer_sections` filter (inbox) and `wpzoom_ai_chat_customer_account_sections` (AI, data linked to the customer's account only).
 
 = Does AI Chat replace my WhatsApp button? =
 
@@ -294,6 +294,9 @@ Floating Buttons is a PRO feature that displays your social sharing icons as a f
 12. Icon library: browse and search 2,400+ icons
 
 == Changelog ==
+
+= 5.0.7 =
+* Security fix: AI Chat only uses orders and purchases linked to the customer's own account
 
 = 5.0.6 =
 * Security fix for saved icon sets

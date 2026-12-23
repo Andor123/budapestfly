@@ -3,7 +3,7 @@
  * Plugin Name:       Elementor Addons by WPZOOM
  * Plugin URI:        https://www.wpzoom.com/plugins/wpzoom-elementor-addons/
  * Description:       A plugin that provides a collection of Elementor Templates and advanced widgets created by the WPZOOM team
- * Version:           1.4.25
+ * Version:           1.5.0
  * Author:            WPZOOM
  * Author URI:        https://www.wpzoom.com/
  * Text Domain:       wpzoom-elementor-addons
@@ -161,6 +161,7 @@ final class WPZOOM_Elementor_Addons {
 		include_once WPZOOM_EL_ADDONS_PATH . 'includes/wpzoom-elementor-motion.php';
 		include_once WPZOOM_EL_ADDONS_PATH . 'includes/wpzoom-template-manager.php';
 		include_once WPZOOM_EL_ADDONS_PATH . 'includes/wpzoom-elementor-ajax-posts-grid.php';
+		include_once WPZOOM_EL_ADDONS_PATH . 'includes/header-footer/header-footer.php';
 
 	}
 
@@ -207,7 +208,13 @@ final class WPZOOM_Elementor_Addons {
 		$sections_json = WPZOOM_EL_ADDONS_PATH . 'includes/data/sections/json/info.json';
 		if ( file_exists( $sections_json ) ) {
 			$data = json_decode( file_get_contents( $sections_json ), true );
-			if ( is_array( $data ) ) { $sections_count = count( $data ); }
+			if ( is_array( $data ) ) {
+				// Sections made for another theme are not listed (see sections_for_active_theme()).
+				$theme          = get_template();
+				$sections_count = count( array_filter( $data, function( $item ) use ( $theme ) {
+					return empty( $item['for_themes'] ) || in_array( $theme, (array) $item['for_themes'], true );
+				} ) );
+			}
 		}
 
 		// Count wireframes

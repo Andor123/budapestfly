@@ -1005,6 +1005,12 @@ class WPZOOM_AI_Chat {
 	 * the standalone Yamidoo plugin's yamidoo_identity_signature() must match.
 	 */
 	public static function identity_signature( $email, $secret ) {
+		// Not for an account whose email EDD still wants confirmed: EDD has
+		// already attached a guest buyer's purchases to it.
+		$user = get_user_by( 'email', $email );
+		if ( $user && class_exists( 'WPZOOM_AI_Chat_Customer' ) && WPZOOM_AI_Chat_Customer::pending_verification( $user->ID ) ) {
+			return '';
+		}
 		return hash_hmac( 'sha256', 'identify:' . strtolower( trim( (string) $email ) ), (string) $secret );
 	}
 
@@ -1039,7 +1045,10 @@ class WPZOOM_AI_Chat {
 					$data['signature'] = $sig;
 				}
 			} elseif ( '' !== $conn['lookup_secret'] && $conn['share_customer_data'] ) {
-				$data['signature'] = self::identity_signature( $user->user_email, $conn['lookup_secret'] );
+				$sig = self::identity_signature( $user->user_email, $conn['lookup_secret'] );
+				if ( '' !== $sig ) {
+					$data['signature'] = $sig;
+				}
 			}
 			$js .= 'try{var u=' . wp_json_encode( $uid, $flags ) . ";if(localStorage.getItem('yamidoo_wp_uid')!==u){window.yamidoo('logout');localStorage.setItem('yamidoo_wp_uid',u);}}catch(e){}";
 			$js .= 'window.yamidoo(' . wp_json_encode( 'identify', $flags ) . ',' . wp_json_encode( $data, $flags ) . ');';
